@@ -2119,3 +2119,10 @@
 {"level":"INFO","msg":"LOGGED reserve_below_20k Grok 4.8 / SOL D2EC43mfMD9f6MewVuFoMormBBUGDiwa1WGzoCwaJDiD venue=pumpswap mc=160075201.5 reserve=9.699922151e-07","ts":1795906657.5921347}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795906667.1991289}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795906723.3228328}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 1, \"pools_seen\": 80, \"pump_events\": 94, \"run_log\": 8, \"wallet_events\": 0, \"watch_closed\": 0, \"watch_snapshots\": 217} pools_total=154397","ts":1795906753.6789238}
+{"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-11-28T22:56:03Z","ts":1795906763.7366743}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795906768.7114577}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1795906814.0944579}
+{"level":"INFO","msg":"CANDIDATE KarenBench / SOL DS17bfsCiJ5Yf8AENDZrUikDt3RNmWYZtaMSF6N968oG venue=pumpswap age=0.57h mc=341587 ath=461423 tx24=20277 reserve=36011.878 src=trending_5m","ts":1795906844.389023}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1795906859.1270862}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795906914.1596208}
