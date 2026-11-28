@@ -2216,3 +2216,10 @@
 {"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-11-28T23:45:05Z","ts":1795909603.3946867}
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1795909620.0030382}
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1795909675.0392604}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 3, \"pools_seen\": 137, \"pump_events\": 116, \"run_log\": 9, \"wallet_events\": 0, \"watch_closed\": 0, \"watch_snapshots\": 113} pools_total=155557","ts":1795909675.4063113}
+{"level":"INFO","msg":"new_pools pages=2 reached_prev=1 newest=2026-11-28T23:47:00Z","ts":1795909715.441042}
+{"level":"INFO","msg":"CANDIDATE MoonBoy / SOL CtC1SerRMjScHAtNjEGZ6mUzQiVnZaMEShDFD4UqLSf3 venue=pumpswap age=4.02h mc=409289 ath=409289 tx24=31396 reserve=117614.4239 src=trending_5m","ts":1795909720.475149}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795909725.435895}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795909770.466931}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795909815.49764}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795909855.5256073}
