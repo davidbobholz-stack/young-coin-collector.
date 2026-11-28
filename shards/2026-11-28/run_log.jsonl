@@ -2140,3 +2140,9 @@
 {"level":"INFO","msg":"new_pools pages=7 reached_prev=1 newest=2026-11-28T23:06:03Z","ts":1795907253.2279835}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795907280.5418525}
 {"level":"INFO","msg":"CANDIDATE Huang / SOL Ertc11yd1gyGho8PHYti3WQftdBWrbLC84ZiUupJfebW venue=pumpswap age=4.33h mc=442842712 ath=442842712 tx24=1821 reserve=41844.1578 src=watch_refresh","ts":1795907310.9272742}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 1, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 3, \"pools_seen\": 143, \"pump_events\": 119, \"run_log\": 9, \"wallet_events\": 1, \"watch_closed\": 0, \"watch_snapshots\": 121} pools_total=154646","ts":1795907322.980119}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795907335.5714688}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795907385.6006484}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795907430.6363904}
+{"level":"INFO","msg":"new_pools pages=8 reached_prev=1 newest=2026-11-28T23:09:12Z","ts":1795907465.6886508}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795907494.8087475}
