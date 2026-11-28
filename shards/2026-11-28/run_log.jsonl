@@ -2146,3 +2146,10 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795907430.6363904}
 {"level":"INFO","msg":"new_pools pages=8 reached_prev=1 newest=2026-11-28T23:09:12Z","ts":1795907465.6886508}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795907494.8087475}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 2, \"pools_seen\": 78, \"pump_events\": 66, \"run_log\": 6, \"wallet_events\": 4, \"watch_closed\": 0, \"watch_snapshots\": 133} pools_total=154724","ts":1795907525.128435}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795907535.1665013}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795907580.1943643}
+{"level":"INFO","msg":"new_pools pages=8 reached_prev=1 newest=2026-11-28T23:12:07Z","ts":1795907630.2473621}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795907649.8196027}
+{"level":"INFO","msg":"LOGGED reserve_below_20k PLANIMAL / SOL 3tBwX3PHQuxXHNPW9CXfnWVS6KSe93Thxd7xzxi4A5za venue=pumpswap mc=243437.3955 reserve=0.0071","ts":1795907685.1920426}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795907699.8522463}
