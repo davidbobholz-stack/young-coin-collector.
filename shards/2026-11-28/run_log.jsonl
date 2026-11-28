@@ -2019,3 +2019,10 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795903825.2601354}
 {"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-11-28T22:09:09Z","ts":1795903860.3208702}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795903873.0724235}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 5, \"pools_seen\": 141, \"pump_events\": 100, \"run_log\": 9, \"wallet_events\": 0, \"watch_closed\": 0, \"watch_snapshots\": 71} pools_total=153311","ts":1795903903.3939188}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795903918.4282975}
+{"level":"ERROR","msg":"aux feed error: AttributeError: 'NoneType' object has no attribute 'execute'","ts":1795903956.202748}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Huang / SOL 7DMMF5fkAmzFNhpwHqyu5BH26BALnRNJWWUgKehwoWH1 venue=pumpswap mc=4220249363.8405 reserve=0.0492","ts":1795903956.6100702}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795903966.2371275}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795904016.264974}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795904061.299153}
