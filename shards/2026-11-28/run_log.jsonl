@@ -1753,3 +1753,8 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795896236.3987713}
 {"level":"INFO","msg":"new_pools pages=7 reached_prev=1 newest=2026-11-28T20:02:05Z","ts":1795896266.4289362}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795896287.6202412}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 136, \"pump_events\": 98, \"run_log\": 9, \"wallet_events\": 0, \"watch_closed\": 0, \"watch_snapshots\": 43} pools_total=149838","ts":1795896288.107104}
+{"level":"INFO","msg":"CANDIDATE nelson / SOL FZsPseBWGkQemi36frSk6iyQKS56sqfK8jDdsb9yxAZ2 venue=pumpswap age=2.94h mc=407422 ath=407422 tx24=27837 reserve=46666.3083 src=trending_1h","ts":1795896323.1376486}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795896338.133406}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795896383.1599514}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795896452.6876082}
