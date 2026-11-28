@@ -1860,3 +1860,12 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795899656.42924}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795899706.4540288}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795899756.4825356}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 132, \"pump_events\": 77, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 0, \"watch_snapshots\": 99} pools_total=151470","ts":1795899786.8757186}
+{"level":"WARN","msg":"new_pools /new_pools?page=11 -> 401","ts":1795899792.0936234}
+{"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-11-28T20:55:43Z)","ts":1795899792.0937743}
+{"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-11-28T21:00:05Z","ts":1795899792.093893}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795899801.8998766}
+{"level":"INFO","msg":"LOGGED reserve_below_20k nelson / SOL CDL9We7K1n3x5XVboaBv4ReKShnfMqbWTB4Zv7rCzDrM venue=meteora mc=415191.9225 reserve=16907.8523","ts":1795899837.0078764}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795899846.9241295}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795899896.9504192}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795899958.6530898}
