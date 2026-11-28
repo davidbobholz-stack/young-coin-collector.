@@ -1891,3 +1891,13 @@
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795900448.2817998}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795900498.306433}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795900548.3313174}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 2, \"pools_seen\": 85, \"pump_events\": 72, \"run_log\": 8, \"wallet_events\": 2, \"watch_closed\": 0, \"watch_snapshots\": 68} pools_total=151847","ts":1795900578.83964}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795900598.8633556}
+{"level":"WARN","msg":"new_pools /new_pools?page=11 -> 401","ts":1795900633.9895043}
+{"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-11-28T21:10:28Z)","ts":1795900633.9896348}
+{"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-11-28T21:13:34Z","ts":1795900633.98978}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Artcoin / SOL 7f1hPZEFagsFZvHFu2aLyTPWvT5EhXdm1SkhDXQypKkZ venue=pumpswap mc=192453403.6 reserve=0.003009812738","ts":1795900639.272432}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795900643.8868954}
+{"level":"INFO","msg":"LOGGED reserve_below_20k ZK6900 / SOL 9iyc8Z9Q1jJSTYodiYzs71vAvZTQAfuPh9aQ74Eis84j venue=pumpswap mc=10260040940.7 reserve=0.1339","ts":1795900674.3543355}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795900688.9121552}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795900738.9409053}
