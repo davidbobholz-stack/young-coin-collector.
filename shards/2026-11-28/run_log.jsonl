@@ -2153,3 +2153,11 @@
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795907649.8196027}
 {"level":"INFO","msg":"LOGGED reserve_below_20k PLANIMAL / SOL 3tBwX3PHQuxXHNPW9CXfnWVS6KSe93Thxd7xzxi4A5za venue=pumpswap mc=243437.3955 reserve=0.0071","ts":1795907685.1920426}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795907699.8522463}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 4, \"pools_seen\": 114, \"pump_events\": 122, \"run_log\": 7, \"wallet_events\": 0, \"watch_closed\": 0, \"watch_snapshots\": 98} pools_total=154838","ts":1795907730.1868281}
+{"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-11-28T23:14:08Z","ts":1795907745.2437923}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795907755.223954}
+{"level":"INFO","msg":"CANDIDATE KarenBench / SOL 8GhU9seoX3SkwthDMDz9gLnR8tasbsZjfYcMfXZtyUyL venue=pumpswap age=0.66h mc=2036011 ath=2036011 tx24=17501 reserve=106734.5606 src=trending_5m","ts":1795907785.3340049}
+{"level":"INFO","msg":"CANDIDATE USAID / SOL 8YPUKVt5CUsfuMUzQnhtS3McK2rUyTfDn4L1HJS8veDi venue=pumpswap age=3.44h mc=413932 ath=413932 tx24=47227 reserve=210804.5314 src=trending_5m","ts":1795907785.3344233}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795907805.2628763}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795907850.2954714}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795907895.3270478}
