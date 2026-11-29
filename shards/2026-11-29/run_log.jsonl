@@ -766,3 +766,11 @@
 {"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-11-29T06:48:42Z","ts":1795935014.2612402}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795935029.217015}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795935081.9497163}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 2, \"pools_seen\": 94, \"pump_events\": 76, \"run_log\": 6, \"wallet_events\": 4, \"watch_closed\": 0, \"watch_snapshots\": 154} pools_total=164557","ts":1795935112.6420228}
+{"level":"INFO","msg":"new_pools pages=3 reached_prev=1 newest=2026-11-29T06:51:29Z","ts":1795935122.6615143}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795935127.6613023}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795935189.352449}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795935239.3703122}
+{"level":"INFO","msg":"new_pools pages=2 reached_prev=1 newest=2026-11-29T06:52:33Z","ts":1795935274.390808}
+{"level":"INFO","msg":"LOGGED reserve_below_20k PHROG / SOL J8zUr7sUgpBxmhTuzv8hPoJLQh8VCqrntg63EwLuZhSm venue=pumpswap mc=28369564024.9 reserve=0.0851","ts":1795935279.795262}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795935294.390407}
