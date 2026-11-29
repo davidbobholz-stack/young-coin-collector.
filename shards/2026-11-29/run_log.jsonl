@@ -343,3 +343,9 @@
 {"level":"INFO","msg":"new_pools pages=7 reached_prev=1 newest=2026-11-29T02:49:58Z","ts":1795920759.7131965}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795920792.978483}
 {"level":"ERROR","msg":"aux feed error: AttributeError: 'NoneType' object has no attribute 'execute'","ts":1795920831.0220892}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 3, \"pools_seen\": 73, \"pump_events\": 106, \"run_log\": 9, \"wallet_events\": 1, \"watch_closed\": 0, \"watch_snapshots\": 156} pools_total=159676","ts":1795920831.541107}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795920836.584517}
+{"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-11-29T02:52:14Z","ts":1795920876.6543386}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1795920888.910728}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1795920941.4513006}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795920988.0708292}
