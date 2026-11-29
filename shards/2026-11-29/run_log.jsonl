@@ -1561,3 +1561,11 @@
 {"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-11-29T13:27:25Z","ts":1795959040.3167996}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795959056.7217057}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795959106.740267}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 2, \"pools_seen\": 105, \"pump_events\": 54, \"run_log\": 8, \"wallet_events\": 0, \"watch_closed\": 0, \"watch_snapshots\": 49} pools_total=172063","ts":1795959137.2873337}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795959157.3106718}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795959202.334036}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795959247.3587425}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Suki / SOL 43rF3QMZdMeNxJYqUoFWxsaEUM2Kj4ect5NfcuU5sz4U venue=pumpswap mc=136094315.9 reserve=0.0072","ts":1795959282.390447}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Suki / SOL 61YonAurns2AUehMuzmUv8ouEFAAB5C16bQLt4KN4KeK venue=pumpswap mc=21247636208.0 reserve=0.0007584263317","ts":1795959292.8585234}
+{"level":"INFO","msg":"CANDIDATE NPR / SOL 8JsTBeXRM9Jak3K4732CdSAj8cdDSYXzMi47RYTbaZ7H venue=pumpswap age=11.63h mc=20069812 ath=20069812 tx24=3946 reserve=317040.8571 src=trending_1h","ts":1795959292.8590722}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795959297.381423}
