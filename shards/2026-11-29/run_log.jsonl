@@ -2560,3 +2560,8 @@
 {"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-11-29T21:28:22Z","ts":1795987904.326925}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795987926.655356}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795987976.6743066}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 122, \"pump_events\": 51, \"run_log\": 8, \"wallet_events\": 0, \"watch_closed\": 0, \"watch_snapshots\": 54} pools_total=184254","ts":1795987977.2714896}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795988027.291787}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795988077.3067734}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795988122.321929}
+{"level":"INFO","msg":"LOGGED reserve_below_20k SOLBRO / SOL 8FHyQPoYth2BBACANyckZQnJasv5kDMgsEvUYbd2miFG venue=pumpswap mc=21285314363.5 reserve=0.002859452945","ts":1795988152.3477657}
