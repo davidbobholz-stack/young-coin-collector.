@@ -1860,3 +1860,11 @@
 {"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-11-29T15:49:01Z)","ts":1795967782.0341306}
 {"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-11-29T15:53:15Z","ts":1795967782.034205}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795967802.2567291}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 1, \"pools_seen\": 142, \"pump_events\": 102, \"run_log\": 8, \"wallet_events\": 0, \"watch_closed\": 0, \"watch_snapshots\": 14} pools_total=175671","ts":1795967832.8050878}
+{"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-11-29T15:55:19Z","ts":1795967842.8300693}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795967847.8234224}
+{"level":"INFO","msg":"LOGGED reserve_below_20k opengoat / SOL 4QUAiiKzzjy922TbFrHebUuZ15bEvQ75BdzZMzKghEnJ venue=meteora-damm-v2 mc=558503.9429 reserve=0.0002560005598","ts":1795967878.1726239}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795967892.8452923}
+{"level":"ERROR","msg":"aux feed error: AttributeError: 'NoneType' object has no attribute 'execute'","ts":1795967935.9353633}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795967937.9680908}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795967987.98927}
