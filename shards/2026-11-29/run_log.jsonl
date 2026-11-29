@@ -2780,3 +2780,11 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795994295.8749833}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795994335.8930001}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795994385.913193}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 4, \"ohlcv\": 26, \"pool_swaps\": 1, \"pools_seen\": 84, \"pump_events\": 32, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 1, \"watch_snapshots\": 11} pools_total=186875","ts":1795994386.5010889}
+{"level":"INFO","msg":"new_pools pages=8 reached_prev=1 newest=2026-11-29T23:17:31Z","ts":1795994416.538347}
+{"level":"INFO","msg":"CANDIDATE Dogetimus / SOL J7znZSqy7CMn5sTQFY7B4Ds58iSwdPUb7ihLw3TyC7iq venue=pumpswap age=0.53h mc=443240 ath=562982 tx24=7557 reserve=46894.254 src=trending_5m","ts":1795994421.5257924}
+{"level":"INFO","msg":"CANDIDATE USD / SOL F1AET2XHofasnyUVjeaDtR53U9A5QsYfMgh84FXxzNGj venue=pumpswap age=0.50h mc=226644 ath=565458 tx24=15055 reserve=45315.3101 src=trending_5m","ts":1795994426.6660285}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1795994436.521182}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795994481.5409434}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795994526.5680826}
+{"level":"INFO","msg":"LOGGED reserve_below_20k AVREN / SOL EYLmcypyneCRupZKEEXzYy44FC19SGApzgrBZu7orek1 venue=pumpswap mc=3852863501.2 reserve=0.1194","ts":1795994566.6201904}
