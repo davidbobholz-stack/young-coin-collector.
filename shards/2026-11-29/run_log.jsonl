@@ -2760,3 +2760,9 @@
 {"level":"WARN","msg":"429 on ohlcv_1m; backoff 30s","ts":1795993739.6459677}
 {"level":"INFO","msg":"LOGGED reserve_below_20k Greg / SOL fuLBRXTnCWxw5fW2LECWMwHsSfGJz3NCTaa89Zi1hRg venue=pumpswap mc=137208736.0 reserve=0.0071","ts":1795993785.0171654}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795993794.6695347}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 2, \"ohlcv\": 53, \"pool_swaps\": 5, \"pools_seen\": 125, \"pump_events\": 128, \"run_log\": 6, \"wallet_events\": 3, \"watch_closed\": 1, \"watch_snapshots\": 120} pools_total=186552","ts":1795993830.3003337}
+{"level":"INFO","msg":"new_pools pages=3 reached_prev=1 newest=2026-11-29T23:07:41Z","ts":1795993840.3248968}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795993845.3247216}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1795993898.5262527}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795993944.6900568}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795993989.707363}
