@@ -1612,3 +1612,12 @@
 {"level":"INFO","msg":"new_pools pages=1 reached_prev=1 newest=2026-11-29T13:53:03Z","ts":1795960567.432702}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795960572.4363008}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795960618.8462832}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 3, \"pools_seen\": 4, \"pump_events\": 57, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 0, \"watch_snapshots\": 316} pools_total=172565","ts":1795960649.4815845}
+{"level":"INFO","msg":"LOGGED reserve_below_20k SHELLSWAP / USDC vkcNoAWt3SP25bmd4e2HUeGNKxSHQiX6Wyn9AAAWp2i venue=raydium mc=500749.8251 reserve=12247.2394","ts":1795960654.9424515}
+{"level":"INFO","msg":"LOGGED reserve_below_20k KarenBench / SOL DueBffUSdgaZ82QNq4rjZiRQHnMwpNfPakq2cJnviN4K venue=pumpswap mc=259012149.418024 reserve=0.0072","ts":1795960654.9430547}
+{"level":"INFO","msg":"LOGGED reserve_below_20k GORP / SOL EmuH18c29KT1nDwvEC1AGwSe3JW6EujfBnMYukanDGBW venue=pumpswap mc=566761817.766762 reserve=0.002761659326","ts":1795960659.7959154}
+{"level":"INFO","msg":"LOGGED reserve_below_20k HATL / SOL FmxGiYHxATLgQJCVezYapHcEpmCm5JKGikcA5sevkoqn venue=raydium-clmm mc=53866529.255 reserve=1881.0196","ts":1795960664.8174777}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795960674.5002525}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795960724.5230794}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795960769.540941}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795960814.561545}
