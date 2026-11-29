@@ -786,3 +786,9 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795935584.2970693}
 {"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-11-29T06:58:20Z","ts":1795935619.323727}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795935640.6265743}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 1, \"pools_seen\": 41, \"pump_events\": 50, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 0, \"watch_snapshots\": 163} pools_total=164709","ts":1795935671.1635346}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795935686.1832776}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Duckcat / SOL DdZ6zHmdDv8YVMxL2TT63HiEYseXhGhAvqBW6uz2jREz venue=pumpswap mc=318165.457018165 reserve=0.0071","ts":1795935726.3866503}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795935731.202348}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795935776.2204142}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795935826.236251}
