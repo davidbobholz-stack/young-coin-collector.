@@ -2855,3 +2855,12 @@
 {"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-11-29T23:45:04Z)","ts":1795996410.0952857}
 {"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-11-29T23:48:29Z","ts":1795996410.0953443}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795996453.4007833}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 89, \"pump_events\": 51, \"run_log\": 8, \"wallet_events\": 0, \"watch_closed\": 0, \"watch_snapshots\": 18} pools_total=187654","ts":1795996483.9921231}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795996499.0088847}
+{"level":"WARN","msg":"new_pools /new_pools?page=11 -> 401","ts":1795996544.101351}
+{"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-11-29T23:48:29Z)","ts":1795996544.101415}
+{"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-11-29T23:52:47Z","ts":1795996544.1015213}
+{"level":"INFO","msg":"CANDIDATE GROKTIMUS / SOL 2ubbtHUHAP2oQd9619SKz3nQCFXWSfLQYn4MoPNYQZJf venue=pumpswap age=1.57h mc=583462 ath=583462 tx24=6502 reserve=54338.0874 src=trending_5m","ts":1795996568.1755598}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795996573.1705449}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795996618.1895597}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795996668.2150126}
