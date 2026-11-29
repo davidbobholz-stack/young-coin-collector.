@@ -453,3 +453,9 @@
 {"level":"INFO","msg":"new_pools pages=10 reached_prev=1 newest=2026-11-29T03:57:03Z","ts":1795924775.6533265}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795924809.9739513}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795924867.141441}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 135, \"pump_events\": 90, \"run_log\": 5, \"wallet_events\": 1, \"watch_closed\": 0, \"watch_snapshots\": 134} pools_total=161187","ts":1795924902.7699516}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795924917.1781914}
+{"level":"INFO","msg":"new_pools pages=10 reached_prev=1 newest=2026-11-29T03:59:57Z","ts":1795924952.2265832}
+{"level":"INFO","msg":"CANDIDATE MemeGuys / SOL 9XC2RS9CDpFxJn7g528bC7RR6Nhe6n5VoW4ZejWzhuii venue=pumpswap age=0.51h mc=758566 ath=824480 tx24=8090 reserve=63438.1153 src=trending_5m","ts":1795924973.462604}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795924993.4184878}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1795925038.4587874}
