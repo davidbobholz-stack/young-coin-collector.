@@ -2658,3 +2658,9 @@
 {"level":"INFO","msg":"LOGGED reserve_below_20k freg / SOL EgTPqDjbWkQ7p8Ui2uHJ3eya8zh8wGiKZL6EWQZ6TbZe venue=meteora-damm-v2 mc=282447.6504 reserve=5.7019","ts":1795990705.3707197}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795990728.790788}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795990778.8138888}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 1, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 4, \"pools_seen\": 114, \"pump_events\": 87, \"run_log\": 8, \"wallet_events\": 7, \"watch_closed\": 1, \"watch_snapshots\": 186} pools_total=185386","ts":1795990779.4352565}
+{"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-11-29T22:17:42Z","ts":1795990814.4541929}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795990845.1263924}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795990890.6815014}
+{"level":"INFO","msg":"CANDIDATE Fortnite2 / SOL AZShfnCvsKPZjZyojdhNoWvGGStWUbGiNtqm4J6XAZV venue=pumpswap age=0.58h mc=2996869 ath=2996869 tx24=2116 reserve=121026.1326 src=trending_5m","ts":1795990920.7024338}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795990935.7075732}
