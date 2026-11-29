@@ -2347,3 +2347,9 @@
 {"level":"INFO","msg":"LOGGED reserve_below_20k SIDOOR / USDC E9rs5Zr4Ap5G7eS4tHLLzU3o3b5CmLrhYMymLhGpBEcu venue=meteora mc=960044.932479507 reserve=5295.6915","ts":1795981564.7746503}
 {"level":"WARN","msg":"429 on multi_followup; backoff 30s","ts":1795981574.3635082}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795981619.3999422}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 2, \"pools_seen\": 68, \"pump_events\": 87, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 0, \"watch_snapshots\": 128} pools_total=181477","ts":1795981667.4205546}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795981686.6192758}
+{"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-11-29T19:46:38Z","ts":1795981716.737345}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795981736.6587312}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795981786.6988165}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795981836.7445006}
