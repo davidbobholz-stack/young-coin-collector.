@@ -2249,3 +2249,11 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795978735.7343984}
 {"level":"INFO","msg":"new_pools pages=9 reached_prev=1 newest=2026-11-29T18:57:20Z","ts":1795978781.4326754}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795978794.0689602}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 1, \"pools_seen\": 142, \"pump_events\": 86, \"run_log\": 5, \"wallet_events\": 0, \"watch_closed\": 0, \"watch_snapshots\": 184} pools_total=180358","ts":1795978839.9427276}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795978844.1202328}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795978889.1589396}
+{"level":"INFO","msg":"new_pools pages=7 reached_prev=1 newest=2026-11-29T18:59:39Z","ts":1795978924.2107549}
+{"level":"INFO","msg":"LOGGED reserve_below_20k ANSEM / SOL 3r5JpyXP5gYuQVcASjZbYcGa4ToVB1Gwp8zsDS6SCAjZ venue=pumpswap mc=29819208350.0 reserve=0.0145","ts":1795978929.6664078}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795978934.197671}
+{"level":"INFO","msg":"CANDIDATE GROKTIMUS / SOL 9zA52sRUCrQXPAuTcuLZ5VfXS4ts2cXECiDQLj2ZmJUu venue=pumpswap age=0.51h mc=252380 ath=970004 tx24=14410 reserve=38519.8173 src=trending_5m","ts":1795978974.3222866}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795978979.246295}
