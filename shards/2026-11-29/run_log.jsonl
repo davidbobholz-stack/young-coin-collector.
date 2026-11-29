@@ -139,3 +139,7 @@
 {"level":"INFO","msg":"CANDIDATE BTCButt / SOL Csb3UFF4D8EwyGWDZHpLBRHGwMrjhhYb8MNi6CVv9wJK venue=pumpswap age=0.53h mc=444480 ath=497933 tx24=10513 reserve=48644.3683 src=trending_5m","ts":1795914342.5162532}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795914357.4904003}
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1795914407.5224423}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 2, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 4, \"pools_seen\": 30, \"pump_events\": 40, \"run_log\": 8, \"wallet_events\": 1, \"watch_closed\": 0, \"watch_snapshots\": 178} pools_total=157328","ts":1795914407.8776991}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795914457.9068658}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795914502.9416184}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795914547.9755197}
