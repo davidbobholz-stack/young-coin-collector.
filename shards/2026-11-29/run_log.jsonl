@@ -1078,3 +1078,4 @@
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795944441.2981012}
 {"level":"INFO","msg":"checkpoint {\"candidates\": 1, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 53, \"pump_events\": 68, \"run_log\": 8, \"wallet_events\": 3, \"watch_closed\": 0, \"watch_snapshots\": 236} pools_total=167395","ts":1795944471.909566}
 {"level":"INFO","msg":"STOP clean","ts":1795944473.3948922}
+{"level":"INFO","msg":"START pid=2382 pending_followups=232 overdue=0 run_seconds=14400.0 data=/home/runner/work/young-coin-collector./young-coin-collector./data-wt (overdue ones run now, flagged late)","ts":1795944502.4398015}
