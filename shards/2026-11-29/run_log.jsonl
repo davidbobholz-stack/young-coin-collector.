@@ -106,3 +106,9 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795913376.197746}
 {"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-11-29T00:48:29Z","ts":1795913411.2608848}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795913421.2379534}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 1, \"pools_seen\": 81, \"pump_events\": 62, \"run_log\": 5, \"wallet_events\": 0, \"watch_closed\": 0, \"watch_snapshots\": 110} pools_total=157044","ts":1795913456.7104785}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1795913466.2787187}
+{"level":"INFO","msg":"CANDIDATE GTAVI / SOL HYFYrxFbLyKqXcMbe79oNDUCUGpQN4XPcZTGdozhmu2U venue=pumpswap age=6.77h mc=395886 ath=400183 tx24=51570 reserve=131381.7924 src=trending_1h","ts":1795913506.441657}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795913516.309935}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795913566.341452}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795913616.9220798}
