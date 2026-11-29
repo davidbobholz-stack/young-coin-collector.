@@ -2810,3 +2810,10 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795995058.2805479}
 {"level":"INFO","msg":"new_pools pages=7 reached_prev=1 newest=2026-11-29T23:28:52Z","ts":1795995093.3066125}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795995119.6478126}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 319, \"pool_swaps\": 4, \"pools_seen\": 95, \"pump_events\": 103, \"run_log\": 9, \"wallet_events\": 0, \"watch_closed\": 0, \"watch_snapshots\": 98} pools_total=187218","ts":1795995150.3134077}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795995175.333495}
+{"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-11-29T23:31:52Z","ts":1795995205.35639}
+{"level":"INFO","msg":"CANDIDATE Kimchi / SOL 6SvGNzBcwTAKcCCHMtRETkHnc2f2UDxCz14trGw4op5E venue=pumpswap age=0.63h mc=442028 ath=571540 tx24=10612 reserve=48048.3282 src=trending_5m","ts":1795995220.084759}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795995235.0796342}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795995285.1045067}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795995330.1225314}
