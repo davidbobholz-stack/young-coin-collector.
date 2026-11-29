@@ -1521,3 +1521,9 @@
 {"level":"INFO","msg":"new_pools pages=7 reached_prev=1 newest=2026-11-29T13:09:42Z","ts":1795957913.5123477}
 {"level":"INFO","msg":"CANDIDATE ABR / SOL 97tNkvK8V15aYg9fSH5pUH7A2zzHP2GC7K4aSRxmWXpB venue=pumpswap age=6.65h mc=2865745 ath=4036570 tx24=1784 reserve=118214.6905 src=watch_refresh","ts":1795957918.8780174}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795957928.509453}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 1, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 2, \"pools_seen\": 93, \"pump_events\": 92, \"run_log\": 7, \"wallet_events\": 1, \"watch_closed\": 1, \"watch_snapshots\": 45} pools_total=171631","ts":1795957958.9885135}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795957979.0162117}
+{"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-11-29T13:12:39Z","ts":1795958029.0513003}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795958034.0458305}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795958084.0768964}
+{"level":"WARN","msg":"429 on multi_watch; backoff 60s","ts":1795958114.1043239}
