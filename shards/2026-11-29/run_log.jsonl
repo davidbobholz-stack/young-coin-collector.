@@ -65,3 +65,10 @@
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795912087.3001032}
 {"level":"INFO","msg":"LOGGED reserve_below_20k Snowball / SOL ErV7kQk1aeUHgAL2HZcf7Ssyj4caQQ1LLh5LRaK8sNNQ venue=pumpswap mc=374783765.549568 reserve=4.7129","ts":1795912122.813706}
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1795912137.331795}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 2, \"pools_seen\": 0, \"pump_events\": 82, \"run_log\": 7, \"wallet_events\": 6, \"watch_closed\": 0, \"watch_snapshots\": 253} pools_total=156619","ts":1795912175.1857553}
+{"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-11-29T00:28:02Z","ts":1795912190.2238827}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795912195.2230594}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795912256.808182}
+{"level":"INFO","msg":"LOGGED reserve_below_20k MoonBoy / SOL 4hwMvmmrMwCApsABgKuws89S38bDbkiNKU5ZuePJoTKL venue=pumpswap mc=5449600060.0 reserve=8.964921783e-08","ts":1795912302.2666125}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795912306.8387659}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795912356.8706617}
