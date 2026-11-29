@@ -2650,3 +2650,11 @@
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795990511.9847598}
 {"level":"INFO","msg":"LOGGED reserve_below_20k ABR / SOL m1SHFuYadMbWBNMZTyfHKQFwYT3RqRxxWCZxnyf23CG venue=pumpswap mc=121477137.8 reserve=0.0071","ts":1795990557.3344593}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795990567.0057461}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 2, \"pools_seen\": 40, \"pump_events\": 77, \"run_log\": 7, \"wallet_events\": 0, \"watch_closed\": 0, \"watch_snapshots\": 231} pools_total=185272","ts":1795990597.614989}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795990620.077795}
+{"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-11-29T22:15:40Z","ts":1795990660.1033854}
+{"level":"INFO","msg":"CANDIDATE SI / USDC CjtcKffpPEHGyqFLW7ZcZ4TqV2j18cmH4ujfWStUUitn venue=raydium-clmm age=2.57h mc=32135471 ath=32231764 tx24=1011 reserve=32057339.522 src=watch_refresh","ts":1795990670.5304527}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1795990675.0959158}
+{"level":"INFO","msg":"LOGGED reserve_below_20k freg / SOL EgTPqDjbWkQ7p8Ui2uHJ3eya8zh8wGiKZL6EWQZ6TbZe venue=meteora-damm-v2 mc=282447.6504 reserve=5.7019","ts":1795990705.3707197}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795990728.790788}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795990778.8138888}
