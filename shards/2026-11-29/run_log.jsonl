@@ -58,3 +58,10 @@
 {"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-11-29T00:22:58Z","ts":1795911932.256771}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795911947.2027063}
 {"level":"INFO","msg":"new_pools pages=3 reached_prev=1 newest=2026-11-29T00:24:44Z","ts":1795911992.2697806}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 3, \"pools_seen\": 190, \"pump_events\": 109, \"run_log\": 8, \"wallet_events\": 4, \"watch_closed\": 0, \"watch_snapshots\": 101} pools_total=156619","ts":1795911994.5376053}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795911997.236975}
+{"level":"INFO","msg":"LOGGED reserve_below_20k YEARHORN / USDC 3JsYX3zroEJgrpgGZW4Asm7M4Jqm261bbterGDKvSh1U venue=raydium mc=438407.8368 reserve=11489.9278","ts":1795912037.628477}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795912042.2685955}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795912087.3001032}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Snowball / SOL ErV7kQk1aeUHgAL2HZcf7Ssyj4caQQ1LLh5LRaK8sNNQ venue=pumpswap mc=374783765.549568 reserve=4.7129","ts":1795912122.813706}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1795912137.331795}
