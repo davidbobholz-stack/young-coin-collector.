@@ -1068,3 +1068,13 @@
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795944210.5754995}
 {"level":"INFO","msg":"LOGGED reserve_below_20k BASKET / SOL 9RRjzXd88qkT4b6qkvbnnFavcigks2JY4LwbxciqPsSC venue=pumpswap mc=6435364.16 reserve=0.002101426381","ts":1795944241.1411746}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795944255.5941308}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 72, \"pump_events\": 66, \"run_log\": 9, \"wallet_events\": 5, \"watch_closed\": 0, \"watch_snapshots\": 281} pools_total=167342","ts":1795944286.2221842}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795944296.24365}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795944346.258666}
+{"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-11-29T09:24:07Z","ts":1795944381.2785308}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795944396.276129}
+{"level":"INFO","msg":"CANDIDATE CHUD / SOL FX52kJ2oKM8sGjQDNjrTGgD6pNygWVEYiB4YkmJAd3dy venue=pumpswap age=2.26h mc=589063 ath=589063 tx24=8625 reserve=52544.9339 src=watch_refresh","ts":1795944436.66092}
+{"level":"ERROR","msg":"aux feed error: AttributeError: 'NoneType' object has no attribute 'execute'","ts":1795944437.1804855}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795944441.2981012}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 1, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 53, \"pump_events\": 68, \"run_log\": 8, \"wallet_events\": 3, \"watch_closed\": 0, \"watch_snapshots\": 236} pools_total=167395","ts":1795944471.909566}
+{"level":"INFO","msg":"STOP clean","ts":1795944473.3948922}
