@@ -2470,3 +2470,10 @@
 {"level":"INFO","msg":"new_pools pages=9 reached_prev=1 newest=2026-11-29T20:43:50Z","ts":1795985204.216924}
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1795985219.2677426}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795985276.3275874}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 4, \"pools_seen\": 150, \"pump_events\": 136, \"run_log\": 9, \"wallet_events\": 0, \"watch_closed\": 0, \"watch_snapshots\": 49} pools_total=182992","ts":1795985277.1881924}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795985327.2278605}
+{"level":"INFO","msg":"new_pools pages=9 reached_prev=1 newest=2026-11-29T20:47:11Z","ts":1795985357.3156736}
+{"level":"INFO","msg":"CANDIDATE JENSEN / SOL HPUprMf26PsJmnogAA4d353suwJ3nRrq38PUdS1WFK3o venue=pumpswap age=4.94h mc=412950 ath=412950 tx24=46038 reserve=146041.7687 src=trending_5m","ts":1795985398.4061275}
+{"level":"INFO","msg":"CANDIDATE GROKTIMUS / SOL 6QwgkPT4uSjj1Pkqxgrat8LoYQFyZm1iqaHWKSNCA4rm venue=pumpswap age=1.24h mc=419256 ath=419256 tx24=7878 reserve=36454.5664 src=trending_5m","ts":1795985408.418875}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795985423.3958008}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795985458.435929}
