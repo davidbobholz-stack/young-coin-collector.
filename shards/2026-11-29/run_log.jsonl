@@ -1417,3 +1417,12 @@
 {"level":"INFO","msg":"CANDIDATE ABR / SOL 5FA1g5ueyAtdGcEUnLxxY2N3EmiHaU2VDKrtDL65Wdd3 venue=pumpswap age=10.56h mc=108851876 ath=108851876 tx24=2616 reserve=734515.7945 src=watch_refresh","ts":1795954624.8355227}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795954644.324973}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795954679.352958}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 1, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 69, \"pump_events\": 55, \"run_log\": 6, \"wallet_events\": 4, \"watch_closed\": 0, \"watch_snapshots\": 108} pools_total=170472","ts":1795954709.8252068}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795954734.8524384}
+{"level":"INFO","msg":"new_pools pages=10 reached_prev=1 newest=2026-11-29T12:16:37Z","ts":1795954764.8881657}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795954784.8804822}
+{"level":"INFO","msg":"new_pools pages=2 reached_prev=1 newest=2026-11-29T12:18:39Z","ts":1795954814.911746}
+{"level":"INFO","msg":"CANDIDATE UGOS / SOL C1QjnPn7HAsevoLB2cxkCzyab399sPkk67ftbSD9ULcx venue=pumpswap age=10.50h mc=265156949 ath=265156949 tx24=2295 reserve=1146187.2046 src=watch_refresh","ts":1795954820.4268777}
+{"level":"INFO","msg":"CANDIDATE ABR / SOL E4dAgtQFfs9pNJz7EMM6c6ViXtMgr7cs4SDFkMAQ9ofa venue=pumpswap age=8.92h mc=27733206 ath=27733206 tx24=3115 reserve=369858.9795 src=watch_refresh","ts":1795954820.427465}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795954830.8422108}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1795954875.8686018}
