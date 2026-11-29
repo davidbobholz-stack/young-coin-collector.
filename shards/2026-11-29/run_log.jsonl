@@ -1715,3 +1715,9 @@
 {"level":"INFO","msg":"new_pools pages=7 reached_prev=1 newest=2026-11-29T14:42:54Z","ts":1795963490.9103231}
 {"level":"WARN","msg":"429 on ohlcv_5m; backoff 30s","ts":1795963495.9062266}
 {"level":"WARN","msg":"429 on ohlcv_1m; backoff 30s","ts":1795963545.9243994}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 2366, \"pool_swaps\": 3, \"pools_seen\": 134, \"pump_events\": 96, \"run_log\": 9, \"wallet_events\": 0, \"watch_closed\": 0, \"watch_snapshots\": 15} pools_total=173765","ts":1795963547.0993578}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795963597.1272733}
+{"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-11-29T14:46:10Z","ts":1795963637.15496}
+{"level":"WARN","msg":"429 on multi_followup; backoff 30s","ts":1795963642.147539}
+{"level":"INFO","msg":"CANDIDATE ZOTH / SOL E7BcKG3qq2DVKHKemVQaf1JNLdQa5hGFzjrEuErVWAG5 venue=pumpswap age=1.08h mc=402808 ath=402808 tx24=6448 reserve=134848.9671 src=trending_5m","ts":1795963682.1742864}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795963687.1695683}
