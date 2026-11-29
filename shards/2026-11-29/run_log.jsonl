@@ -707,3 +707,11 @@
 {"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-11-29T06:19:08Z","ts":1795933230.321403}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795933257.040906}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795933307.0574722}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 3, \"pools_seen\": 101, \"pump_events\": 90, \"run_log\": 9, \"wallet_events\": 0, \"watch_closed\": 0, \"watch_snapshots\": 224} pools_total=163987","ts":1795933337.6254988}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795933357.641206}
+{"level":"INFO","msg":"new_pools pages=2 reached_prev=1 newest=2026-11-29T06:20:37Z","ts":1795933387.6617787}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795933402.6588068}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795933447.6766424}
+{"level":"INFO","msg":"LOGGED reserve_below_20k WOLF21 / SOL Af9AwWKGVcfhY2aGawLmf9M4cK6oXm2bNBENG3SKmiNT venue=pumpswap mc=19853784750.0 reserve=0.0071","ts":1795933478.086511}
+{"level":"ERROR","msg":"aux feed error: AttributeError: 'NoneType' object has no attribute 'execute'","ts":1795933499.8737388}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795933499.8922107}
