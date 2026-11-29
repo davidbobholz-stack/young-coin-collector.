@@ -2491,3 +2491,8 @@
 {"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-11-29T20:54:18Z","ts":1795985786.5891426}
 {"level":"INFO","msg":"LOGGED reserve_below_20k GROKTIMUS / SOL CEXa96NU7YR9HoiQ3Tm3QsoDm4WjeLyQGyhx7RQ9TKJ2 venue=pumpswap mc=194478536.794479 reserve=0.0008571250298","ts":1795985809.001246}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795985817.5212615}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 2, \"pools_seen\": 107, \"pump_events\": 117, \"run_log\": 10, \"wallet_events\": 2, \"watch_closed\": 2, \"watch_snapshots\": 177} pools_total=183258","ts":1795985848.3972583}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Duckcat / SOL 82ah8kyaAw45PMN46VJPGj79BEDCiMU7MtD5bGQWUZvY venue=pumpswap mc=597038837.0 reserve=0.001903469591","ts":1795985858.875364}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795985888.016422}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795985938.0629244}
+{"level":"INFO","msg":"new_pools pages=7 reached_prev=1 newest=2026-11-29T20:57:38Z","ts":1795985973.1201432}
