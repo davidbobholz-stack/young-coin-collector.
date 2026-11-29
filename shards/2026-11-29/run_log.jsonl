@@ -663,3 +663,8 @@
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795931887.943466}
 {"level":"INFO","msg":"CANDIDATE USDC / SOL 6uVCkPAY7mVpHHMeQQGz7YreqmY4Tou6KCpTuYJCFt9P venue=pumpswap age=0.71h mc=231947 ath=427148 tx24=24103 reserve=31712.7459 src=trending_5m","ts":1795931927.965785}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795931937.9626646}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 1, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 1, \"pools_seen\": 33, \"pump_events\": 44, \"run_log\": 7, \"wallet_events\": 0, \"watch_closed\": 0, \"watch_snapshots\": 184} pools_total=163469","ts":1795931968.5119739}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795931988.5280325}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795932038.5447028}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795932102.0715635}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795932147.093568}
