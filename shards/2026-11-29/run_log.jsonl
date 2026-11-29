@@ -1403,3 +1403,11 @@
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795954197.8795042}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795954247.9050603}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795954297.93082}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 1, \"pools_seen\": 62, \"pump_events\": 78, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 0, \"watch_snapshots\": 58} pools_total=170277","ts":1795954328.3953001}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795954343.4293861}
+{"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-11-29T12:10:11Z","ts":1795954378.4634745}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795954388.4643073}
+{"level":"INFO","msg":"LOGGED reserve_below_20k MOSAIC / SOL 79ZB5CHKZDxweRCzoCHcB3drHrbgxXTNDpHtNtRRHayg venue=pumpswap mc=19041013927.7 reserve=0.0493","ts":1795954429.0502827}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795954438.4988549}
+{"level":"INFO","msg":"new_pools pages=3 reached_prev=1 newest=2026-11-29T12:11:39Z","ts":1795954483.7377272}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795954488.7348201}
