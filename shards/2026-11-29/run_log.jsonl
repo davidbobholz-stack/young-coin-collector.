@@ -2410,3 +2410,9 @@
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795983440.97316}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795983491.016852}
 {"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-11-29T20:16:43Z","ts":1795983531.0620506}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 3, \"pools_seen\": 118, \"pump_events\": 106, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 1, \"watch_snapshots\": 94} pools_total=182293","ts":1795983538.958795}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795983539.0013895}
+{"level":"INFO","msg":"CANDIDATE GROKTIMUS / SOL GUzDnnwJWhDoqStuzdtwkmecE3KCFuxdCqiKYFPRsdbs venue=pumpswap age=0.97h mc=705253 ath=705253 tx24=31353 reserve=39655.6158 src=trending_5m","ts":1795983579.0527797}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795983594.0422878}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795983644.0800204}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795983689.1174066}
