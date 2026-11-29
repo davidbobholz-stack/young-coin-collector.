@@ -2481,3 +2481,13 @@
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795985514.2512085}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795985579.104186}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795985634.1457984}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 1, \"pools_seen\": 108, \"pump_events\": 53, \"run_log\": 4, \"wallet_events\": 0, \"watch_closed\": 2, \"watch_snapshots\": 14} pools_total=183151","ts":1795985664.9284754}
+{"level":"WARN","msg":"new_pools /new_pools?page=11 -> 401","ts":1795985670.0829947}
+{"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-11-29T20:47:11Z)","ts":1795985670.083179}
+{"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-11-29T20:51:36Z","ts":1795985670.0833209}
+{"level":"ERROR","msg":"aux feed error: AttributeError: 'NoneType' object has no attribute 'execute'","ts":1795985681.8059392}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795985696.501173}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795985746.5430772}
+{"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-11-29T20:54:18Z","ts":1795985786.5891426}
+{"level":"INFO","msg":"LOGGED reserve_below_20k GROKTIMUS / SOL CEXa96NU7YR9HoiQ3Tm3QsoDm4WjeLyQGyhx7RQ9TKJ2 venue=pumpswap mc=194478536.794479 reserve=0.0008571250298","ts":1795985809.001246}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795985817.5212615}
