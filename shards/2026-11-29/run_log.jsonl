@@ -2398,3 +2398,9 @@
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1795983083.5032177}
 {"level":"INFO","msg":"LOGGED reserve_below_20k TESLASI / SOL GzVQAngAuYCMTXLQLF8E1x6bH3oTAsWLQXS9ehrA5Akf venue=pumpswap mc=8364425905.3 reserve=2.572491034e-06","ts":1795983119.0689716}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795983128.540806}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 1939, \"pool_swaps\": 2, \"pools_seen\": 67, \"pump_events\": 56, \"run_log\": 6, \"wallet_events\": 1, \"watch_closed\": 0, \"watch_snapshots\": 114} pools_total=182093","ts":1795983170.1698086}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795983178.5813158}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795983228.6267083}
+{"level":"INFO","msg":"new_pools pages=10 reached_prev=1 newest=2026-11-29T20:11:47Z","ts":1795983268.6906686}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795983278.6700757}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795983323.7125251}
