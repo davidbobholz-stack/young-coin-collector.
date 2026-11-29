@@ -1680,3 +1680,11 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795962517.9698057}
 {"level":"INFO","msg":"new_pools pages=8 reached_prev=1 newest=2026-11-29T14:27:02Z","ts":1795962552.9971788}
 {"level":"WARN","msg":"429 on ohlcv_1m; backoff 30s","ts":1795962570.7075129}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 2224, \"pool_swaps\": 3, \"pools_seen\": 117, \"pump_events\": 132, \"run_log\": 7, \"wallet_events\": 1, \"watch_closed\": 0, \"watch_snapshots\": 16} pools_total=173481","ts":1795962602.0353575}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795962617.0539575}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795962657.0926452}
+{"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-11-29T14:28:25Z","ts":1795962687.117647}
+{"level":"INFO","msg":"CANDIDATE ELON6900 / SOL 59VusreYpdmr8YR7cyQz18ovcuRunnn3U4wsoVMTx1Lt venue=pumpswap age=0.83h mc=416296 ath=416296 tx24=29129 reserve=39009.2797 src=trending_5m","ts":1795962697.11885}
+{"level":"INFO","msg":"CANDIDATE ELON6900 / SOL 9WRaAdkmTeC314BtJHmB27EVagZFXXRzaAE2JWPm3Noh venue=pumpswap age=0.94h mc=468485 ath=468485 tx24=15174 reserve=51119.0327 src=trending_5m","ts":1795962702.116389}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1795962707.1141555}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795962757.1357052}
