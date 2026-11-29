@@ -1895,3 +1895,9 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795968731.2189817}
 {"level":"INFO","msg":"new_pools pages=7 reached_prev=1 newest=2026-11-29T16:10:51Z","ts":1795968766.2492177}
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1795968776.2435908}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 1, \"pools_seen\": 172, \"pump_events\": 79, \"run_log\": 9, \"wallet_events\": 0, \"watch_closed\": 0, \"watch_snapshots\": 31} pools_total=176141","ts":1795968776.8070781}
+{"level":"INFO","msg":"CANDIDATE Fortnite2 / SOL MsgTYLBYxJgsyqVocYdT3Nf2XnoFh6KSoY8KEK67Rix venue=meteora age=16.44h mc=330276 ath=509597 tx24=3918 reserve=29149.8026 src=watch_refresh","ts":1795968812.21705}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795968826.8303728}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795968876.8556883}
+{"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-11-29T16:13:41Z","ts":1795968916.8819275}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795968923.396587}
