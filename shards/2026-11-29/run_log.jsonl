@@ -459,3 +459,8 @@
 {"level":"INFO","msg":"CANDIDATE MemeGuys / SOL 9XC2RS9CDpFxJn7g528bC7RR6Nhe6n5VoW4ZejWzhuii venue=pumpswap age=0.51h mc=758566 ath=824480 tx24=8090 reserve=63438.1153 src=trending_5m","ts":1795924973.462604}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795924993.4184878}
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1795925038.4587874}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 1, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 2, \"pools_seen\": 22, \"pump_events\": 44, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 0, \"watch_snapshots\": 56} pools_total=161209","ts":1795925084.0489395}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795925088.4952197}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795925153.4727275}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795925203.5198214}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795925248.556761}
