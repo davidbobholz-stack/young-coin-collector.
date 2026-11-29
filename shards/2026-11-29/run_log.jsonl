@@ -1242,3 +1242,10 @@
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795949498.8164055}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795949543.8421192}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795949588.8703296}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 63, \"pump_events\": 52, \"run_log\": 5, \"wallet_events\": 0, \"watch_closed\": 0, \"watch_snapshots\": 37} pools_total=168655","ts":1795949619.3077896}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795949639.336207}
+{"level":"INFO","msg":"new_pools pages=8 reached_prev=1 newest=2026-11-29T10:52:25Z","ts":1795949669.3856118}
+{"level":"INFO","msg":"LOGGED reserve_below_20k SUITPIG / USDC HuVKPWVCZfZPefTLxYjwfLo6jbTUvw5bkUyCchYsM28N venue=raydium mc=509796.4368 reserve=12426.5177","ts":1795949689.5937164}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795949698.919985}
+{"level":"WARN","msg":"429 on new_pools; backoff 60s","ts":1795949728.9483602}
+{"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-11-29T10:54:37Z","ts":1795949803.9812574}
