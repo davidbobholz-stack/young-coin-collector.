@@ -2214,3 +2214,13 @@
 {"level":"WARN","msg":"429 on multi_followup; backoff 30s","ts":1795977732.6295319}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795977787.6716013}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795977837.7568855}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 2, \"ohlcv\": 0, \"pool_swaps\": 1, \"pools_seen\": 128, \"pump_events\": 53, \"run_log\": 5, \"wallet_events\": 0, \"watch_closed\": 0, \"watch_snapshots\": 23} pools_total=179827","ts":1795977868.5168533}
+{"level":"WARN","msg":"new_pools /new_pools?page=11 -> 401","ts":1795977878.6690924}
+{"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-11-29T18:29:55Z)","ts":1795977878.6692855}
+{"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-11-29T18:41:42Z","ts":1795977878.6694157}
+{"level":"INFO","msg":"LOGGED reserve_below_20k CEO / SOL 6XQWBZykBCUaP1eDELn22qvVfkkvnXUW7h1B4yXsshp5 venue=meteora mc=520021.3621 reserve=11759.7988","ts":1795977884.5882277}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795977889.005869}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795977939.0472467}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795977984.0893192}
+{"level":"INFO","msg":"new_pools pages=8 reached_prev=1 newest=2026-11-29T18:44:46Z","ts":1795978019.1568897}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795978029.129284}
