@@ -2584,3 +2584,9 @@
 {"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-11-29T21:28:22Z)","ts":1795988678.6976259}
 {"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-11-29T21:41:15Z","ts":1795988678.6976874}
 {"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-11-29T21:43:16Z","ts":1795988723.2990313}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 1, \"pools_seen\": 191, \"pump_events\": 54, \"run_log\": 8, \"wallet_events\": 0, \"watch_closed\": 0, \"watch_snapshots\": 17} pools_total=184456","ts":1795988726.2462907}
+{"level":"WARN","msg":"429 on ohlcv_5m; backoff 30s","ts":1795988728.2920043}
+{"level":"WARN","msg":"429 on ohlcv_1m; backoff 30s","ts":1795988768.3178482}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795988835.717964}
+{"level":"INFO","msg":"CANDIDATE SOLBRO / SOL HGFwYJ5xui5K41Ca9LxjGBuU589gjhuU8HxADZcFAzd6 venue=pumpswap age=0.92h mc=459525 ath=459525 tx24=32102 reserve=35092.1416 src=trending_1h","ts":1795988865.7409818}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795988875.738211}
