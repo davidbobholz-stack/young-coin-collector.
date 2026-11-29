@@ -131,3 +131,11 @@
 {"level":"INFO","msg":"new_pools pages=2 reached_prev=1 newest=2026-11-29T01:01:36Z","ts":1795914125.1048474}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795914149.6114278}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795914194.6423435}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 7, \"pools_seen\": 40, \"pump_events\": 67, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 0, \"watch_snapshots\": 188} pools_total=157298","ts":1795914225.1087222}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1795914240.143688}
+{"level":"INFO","msg":"new_pools pages=2 reached_prev=1 newest=2026-11-29T01:02:51Z","ts":1795914287.461767}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795914307.459574}
+{"level":"INFO","msg":"CANDIDATE Fortnite2 / SOL 14DejFkUPjarfbKZvj6KJzpSLH2xxir8kyg6g2zn59R9 venue=pumpswap age=1.80h mc=471518 ath=471518 tx24=40230 reserve=51270.311 src=trending_5m","ts":1795914342.5159795}
+{"level":"INFO","msg":"CANDIDATE BTCButt / SOL Csb3UFF4D8EwyGWDZHpLBRHGwMrjhhYb8MNi6CVv9wJK venue=pumpswap age=0.53h mc=444480 ath=497933 tx24=10513 reserve=48644.3683 src=trending_5m","ts":1795914342.5162532}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795914357.4904003}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1795914407.5224423}
