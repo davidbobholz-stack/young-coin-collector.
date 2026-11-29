@@ -36,3 +36,12 @@
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795911347.7256293}
 {"level":"INFO","msg":"LOGGED reserve_below_20k SuperELON / SOL 84ohUe4Wo8Pt8F21n5uDY1mQnj54ebtVAikMw9Nb28Uh venue=pumpswap mc=5596489785.0 reserve=8.994997631e-08","ts":1795911378.1029646}
 {"level":"INFO","msg":"LOGGED reserve_below_20k SuperELON / SOL AkivMGEGhe98yzMDjvEH9FX5wxqn54cU7GwSZvh4qvbM venue=pumpswap mc=162849102.9 reserve=1.010909964e-06","ts":1795911378.1031294}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 6, \"pools_seen\": 99, \"pump_events\": 156, \"run_log\": 10, \"wallet_events\": 1, \"watch_closed\": 0, \"watch_snapshots\": 146} pools_total=156337","ts":1795911418.010306}
+{"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-11-29T00:15:02Z","ts":1795911438.0749824}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795911443.0405536}
+{"level":"ERROR","msg":"aux feed error: AttributeError: 'NoneType' object has no attribute 'execute'","ts":1795911482.741015}
+{"level":"ERROR","msg":"aux feed error: AttributeError: 'NoneType' object has no attribute 'execute'","ts":1795911485.4063644}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795911487.777027}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1795911537.813633}
+{"level":"INFO","msg":"new_pools pages=1 reached_prev=1 newest=2026-11-29T00:15:44Z","ts":1795911572.8628638}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1795911587.8467584}
