@@ -1079,3 +1079,10 @@
 {"level":"INFO","msg":"checkpoint {\"candidates\": 1, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 53, \"pump_events\": 68, \"run_log\": 8, \"wallet_events\": 3, \"watch_closed\": 0, \"watch_snapshots\": 236} pools_total=167395","ts":1795944471.909566}
 {"level":"INFO","msg":"STOP clean","ts":1795944473.3948922}
 {"level":"INFO","msg":"START pid=2382 pending_followups=232 overdue=0 run_seconds=14400.0 data=/home/runner/work/young-coin-collector./young-coin-collector./data-wt (overdue ones run now, flagged late)","ts":1795944502.4398015}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 1, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 0, \"pump_events\": 0, \"run_log\": 1, \"wallet_events\": 0, \"watch_closed\": 0, \"watch_snapshots\": 0} pools_total=167395","ts":1795944502.8412127}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795944512.8690145}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795944547.8948174}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795944587.9262242}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795944622.9529016}
+{"level":"INFO","msg":"new_pools pages=8 reached_prev=1 newest=2026-11-29T09:26:46Z","ts":1795944658.001774}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795944672.9857547}
