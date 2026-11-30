@@ -1259,3 +1259,12 @@
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796034801.4377644}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796034846.4594245}
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796034896.4766178}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 29, \"pump_events\": 36, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 14, \"watch_snapshots\": 74} pools_total=201298","ts":1796034927.4232705}
+{"level":"INFO","msg":"CANDIDATE UGOS / SOL APJpZhuNhUJLXEkf9zpyXdpgKddiwUYuSAX34n1caG9S venue=pumpswap age=14.64h mc=21663541 ath=21663541 tx24=3090 reserve=329222.312 src=trending_1h","ts":1796034942.4651453}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796034947.440548}
+{"level":"INFO","msg":"CANDIDATE USOI / SOL EFyRfj7fdfjy2oHsd87dTUnyeinHiV1USAgF8r2mRnPY venue=pumpswap age=15.25h mc=246264042 ath=246264042 tx24=1779 reserve=1116185.094 src=trending_1h","ts":1796034977.7019837}
+{"level":"INFO","msg":"CANDIDATE UDTF / USDC 2UfVQX41dTGvG41cv493kjtLRD5MkFsc9wMaVFBnBULQ venue=pumpswap age=0.65h mc=4993121 ath=4993121 tx24=1735 reserve=222030.1123 src=trending_1h","ts":1796034982.6399593}
+{"level":"INFO","msg":"LOGGED reserve_below_20k GROKTIMUS / SOL 3kSnNiZZz5SUpsz7A28S9kyBoesJkXTmAEVNjxhWgqJn venue=meteora-damm-v2 mc=665943.8433 reserve=12930.7071","ts":1796034993.1758304}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796034997.4581478}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796035042.4749136}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796035087.4988055}
