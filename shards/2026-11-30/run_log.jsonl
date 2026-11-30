@@ -759,3 +759,7 @@
 {"level":"INFO","msg":"new_pools pages=1 reached_prev=1 newest=2026-11-30T06:15:26Z","ts":1796019495.1967084}
 {"level":"INFO","msg":"CANDIDATE DUCK / SOL DEWDzH9pANJ1thVoEDMh3XBFqDPABbrUWCJ5vNuU1ZAu venue=pumpswap age=0.60h mc=807703 ath=807703 tx24=17540 reserve=55489.6927 src=trending_5m","ts":1796019528.5683696}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796019548.5730813}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 1, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 1, \"pools_seen\": 43, \"pump_events\": 41, \"run_log\": 5, \"wallet_events\": 2, \"watch_closed\": 11, \"watch_snapshots\": 57} pools_total=196417","ts":1796019579.5607016}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796019599.6113992}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796019654.6659234}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796019718.0931532}
