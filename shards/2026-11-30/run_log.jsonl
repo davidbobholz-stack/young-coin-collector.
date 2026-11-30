@@ -1128,3 +1128,10 @@
 {"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-11-30T09:28:49Z","ts":1796031035.2567284}
 {"level":"INFO","msg":"STOP clean","ts":1796031039.2626405}
 {"level":"INFO","msg":"START pid=2452 pending_followups=415 overdue=0 run_seconds=14400.0 data=/home/runner/work/young-coin-collector./young-coin-collector./data-wt (overdue ones run now, flagged late)","ts":1796031074.159152}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 1, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 0, \"pump_events\": 0, \"run_log\": 1, \"wallet_events\": 0, \"watch_closed\": 3, \"watch_snapshots\": 0} pools_total=200030","ts":1796031075.0610576}
+{"level":"INFO","msg":"new_pools pages=1 reached_prev=1 newest=2026-11-30T09:29:26Z","ts":1796031075.1312938}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796031100.0806503}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796031140.0988712}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796031190.1172202}
+{"level":"INFO","msg":"CANDIDATE Fortnite2 / SOL HqKw5PrwDLzzoskn6EUhChAFboeDujRtfPAw1948pmun venue=pumpswap age=0.67h mc=3550450 ath=3550450 tx24=2362 reserve=132562.9375 src=trending_1h","ts":1796031230.1628835}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796031235.1329255}
