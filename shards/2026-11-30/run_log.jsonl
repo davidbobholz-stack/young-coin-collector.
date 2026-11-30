@@ -679,3 +679,11 @@
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796016595.364414}
 {"level":"INFO","msg":"STOP clean","ts":1796016621.3689656}
 {"level":"INFO","msg":"START pid=2413 pending_followups=400 overdue=0 run_seconds=14400.0 data=/home/runner/work/young-coin-collector./young-coin-collector./data-wt (overdue ones run now, flagged late)","ts":1796016648.551584}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 1, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 0, \"pump_events\": 0, \"run_log\": 1, \"wallet_events\": 0, \"watch_closed\": 1, \"watch_snapshots\": 0} pools_total=195451","ts":1796016649.3768592}
+{"level":"INFO","msg":"new_pools pages=1 reached_prev=1 newest=2026-11-30T05:29:45Z","ts":1796016649.4927917}
+{"level":"INFO","msg":"CANDIDATE AIB / SOL 8Yix5Z85c5dqjmYBuTZ2yZ8K4ZYFpqdHfifeC4qdjcwY venue=pumpswap age=0.58h mc=542912 ath=1074063 tx24=10757 reserve=52663.8212 src=trending_5m","ts":1796016682.5414708}
+{"level":"INFO","msg":"CANDIDATE DCTY / SOL CpAXeHsXeyyr2XWn6D6hnu272tuc8GHy8S4JVdjud5yG venue=pumpswap age=0.54h mc=3212348 ath=3212348 tx24=1981 reserve=126603.4607 src=trending_5m","ts":1796016697.8627276}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796016707.538451}
+{"level":"INFO","msg":"LOGGED reserve_below_20k DELTA / SOL 7yo92WnN6JFutyak37YK4m5bDwEsvdfWY6vTaNrUu3PH venue=pumpswap mc=6421311359.2 reserve=6.052","ts":1796016742.62834}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796016752.5873654}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796016797.6360164}
