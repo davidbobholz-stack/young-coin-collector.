@@ -2878,3 +2878,8 @@
 {"level":"INFO","msg":"CANDIDATE Winston / SOL 4iUAv4Pkic2HbrCVvPJBaVkirFFYEQE7fdnNzuXAxpP9 venue=pumpswap age=0.57h mc=469576 ath=469576 tx24=10910 reserve=50179.7908 src=trending_5m","ts":1796081241.9768796}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796081256.9740064}
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796081302.002454}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 1, \"downtime\": 0, \"followup_results\": 5, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 74, \"pump_events\": 29, \"run_log\": 7, \"wallet_events\": 0, \"watch_closed\": 12, \"watch_snapshots\": 43} pools_total=220850","ts":1796081333.5023065}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796081348.5255754}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796081399.3470702}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796081454.3748195}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796081504.4140384}
