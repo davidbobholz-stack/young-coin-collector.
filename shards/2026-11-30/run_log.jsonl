@@ -2203,3 +2203,8 @@
 {"level":"INFO","msg":"new_pools pages=10 reached_prev=1 newest=2026-11-30T18:03:07Z","ts":1796061963.9421484}
 {"level":"INFO","msg":"CANDIDATE HIGGSFIELD / USDC 2iDaxyRLeT48triSUm8E84tdMMVyzzhmG1JS1S4gFGub venue=raydium-clmm age=3.25h mc=400065 ath=400065 tx24=37546 reserve=363419.5242 src=trending_5m","ts":1796061975.2391307}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796061980.2092276}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 1, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 618, \"pool_swaps\": 0, \"pools_seen\": 102, \"pump_events\": 52, \"run_log\": 7, \"wallet_events\": 0, \"watch_closed\": 16, \"watch_snapshots\": 57} pools_total=212245","ts":1796062011.2257571}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796062031.2741272}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796062076.3219929}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796062126.3737202}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796062176.4127288}
