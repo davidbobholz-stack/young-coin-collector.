@@ -1738,3 +1738,11 @@
 {"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-11-30T14:17:17Z)","ts":1796048775.1413326}
 {"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-11-30T14:22:17Z","ts":1796048775.1414993}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796048801.2314107}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 3, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 182, \"pump_events\": 102, \"run_log\": 8, \"wallet_events\": 0, \"watch_closed\": 19, \"watch_snapshots\": 21} pools_total=206637","ts":1796048832.3296204}
+{"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-11-30T14:25:19Z","ts":1796048842.3769407}
+{"level":"WARN","msg":"429 on ohlcv_5m; backoff 30s","ts":1796048886.539907}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Erbao / SOL 4rRGqGRSVFRkC1QpBijGeBQv68pcukEHJ68udQKG3hro venue=pumpswap mc=12804614317.0 reserve=6.27101252072745e-05","ts":1796048927.1518023}
+{"level":"INFO","msg":"LOGGED reserve_below_20k RIFTPAD / SOL HBm1PW6eGi5x7PzbbYNZWYA5QvFcvvN7S58XMFmJn4vR venue=pumpswap mc=13295003815.1 reserve=7.25698505280355e-05","ts":1796048927.1523142}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796048937.4451292}
+{"level":"INFO","msg":"new_pools pages=3 reached_prev=1 newest=2026-11-30T14:28:03Z","ts":1796048982.4800625}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796048987.4769719}
