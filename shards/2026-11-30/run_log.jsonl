@@ -1993,3 +1993,11 @@
 {"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-11-30T16:18:41Z)","ts":1796055912.906411}
 {"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-11-30T16:21:28Z","ts":1796055912.9065835}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796055927.2926118}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 2, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 102, \"pump_events\": 82, \"run_log\": 8, \"wallet_events\": 0, \"watch_closed\": 15, \"watch_snapshots\": 22} pools_total=209535","ts":1796055958.3863733}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796055973.417869}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796056018.4456413}
+{"level":"INFO","msg":"new_pools pages=10 reached_prev=1 newest=2026-11-30T16:24:50Z","ts":1796056063.5132055}
+{"level":"INFO","msg":"CANDIDATE INFINITE / SOL D4vs4bTfSRRPaew5uLSkxbsgSTxYqkGRJiokfNMwSHKt venue=pumpswap age=2.39h mc=489878 ath=489878 tx24=61169 reserve=59027.5853 src=trending_5m","ts":1796056070.7692404}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796056075.7620947}
+{"level":"INFO","msg":"CANDIDATE ZOTH / SOL JBRL23tv8HPjFM9QG2f6zWLjf7cC3upU92m7E3Ju42Wz venue=pumpswap age=1.61h mc=408061 ath=408061 tx24=7982 reserve=136659.0697 src=trending_5m","ts":1796056110.7980208}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796056125.8116038}
