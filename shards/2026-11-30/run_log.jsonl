@@ -557,3 +557,11 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796013045.1035132}
 {"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-11-30T04:28:24Z","ts":1796013080.1785216}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796013090.1384022}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 2, \"pools_seen\": 67, \"pump_events\": 44, \"run_log\": 8, \"wallet_events\": 0, \"watch_closed\": 16, \"watch_snapshots\": 230} pools_total=194244","ts":1796013120.8995054}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796013135.9346228}
+{"level":"INFO","msg":"LOGGED reserve_below_20k KarenBench / SOL G2TbWz3FmsN4CFDVcc1bYKyn2bYb5Aj6igeX4DNHLku8 venue=pumpswap mc=3033493.99010048 reserve=0.0215","ts":1796013166.4823663}
+{"level":"INFO","msg":"LOGGED reserve_below_20k THEDIRTY30 / SOL DZQn9iEfm57tWNke7pQryMeq4WpBGuZk8VQLJAPymHQh venue=pumpswap mc=315606.049 reserve=0.0574","ts":1796013171.0786307}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796013175.966912}
+{"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-11-30T04:32:00Z","ts":1796013221.0293758}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796013226.0010629}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796013277.854639}
