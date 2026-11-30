@@ -2807,3 +2807,9 @@
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796079246.4383228}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796079296.4612772}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796079346.4808106}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 2, \"ohlcv\": 79, \"pool_swaps\": 0, \"pools_seen\": 46, \"pump_events\": 80, \"run_log\": 6, \"wallet_events\": 1, \"watch_closed\": 15, \"watch_snapshots\": 123} pools_total=219870","ts":1796079378.024238}
+{"level":"INFO","msg":"CANDIDATE ISHI-GO / SOL HA4YbLyjPKY56Jt4omUKYkD4gU9Tkr5kMjSACX9icejX venue=pumpswap age=0.56h mc=414456 ath=1046338 tx24=16438 reserve=26985.2148 src=trending_1h","ts":1796079378.054125}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796079398.0460668}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796079443.073472}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796079488.097708}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796079538.119554}
