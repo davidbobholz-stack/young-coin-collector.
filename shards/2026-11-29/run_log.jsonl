@@ -2864,3 +2864,5 @@
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795996573.1705449}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795996618.1895597}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1795996668.2150126}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 1, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 56, \"pump_events\": 51, \"run_log\": 9, \"wallet_events\": 0, \"watch_closed\": 0, \"watch_snapshots\": 44} pools_total=187710","ts":1795996668.8091567}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1795996776.6058002}
