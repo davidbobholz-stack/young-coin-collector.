@@ -2698,3 +2698,10 @@
 {"level":"WARN","msg":"new_pools /new_pools?page=11 -> 401","ts":1796076196.876177}
 {"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-11-30T21:56:06Z)","ts":1796076196.876418}
 {"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-11-30T22:00:22Z","ts":1796076196.8766508}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 5, \"pools_seen\": 164, \"pump_events\": 55, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 9, \"watch_snapshots\": 25} pools_total=218651","ts":1796076273.1640491}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796076281.6093335}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796076321.6482248}
+{"level":"INFO","msg":"new_pools pages=8 reached_prev=1 newest=2026-11-30T22:02:20Z","ts":1796076351.6758773}
+{"level":"INFO","msg":"LOGGED reserve_below_20k ZEC / SOL 2AaazxqDtNvmsmsHgc4bsK3KTKqdM5jRZSYnrSx6vYBs venue=meteora-dlmm-pro mc=88002645.0804818 reserve=10403.6897","ts":1796076367.068186}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796076371.6710267}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796076416.695888}
