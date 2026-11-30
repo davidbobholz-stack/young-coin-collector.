@@ -2083,3 +2083,10 @@
 {"level":"WARN","msg":"429 on ohlcv_5m; backoff 30s","ts":1796058381.293675}
 {"level":"WARN","msg":"429 on ohlcv_1m; backoff 30s","ts":1796058426.3282018}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796058476.9884655}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 3, \"ohlcv\": 193, \"pool_swaps\": 1, \"pools_seen\": 101, \"pump_events\": 96, \"run_log\": 6, \"wallet_events\": 1, \"watch_closed\": 23, \"watch_snapshots\": 19} pools_total=210629","ts":1796058508.1408033}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796058528.1803079}
+{"level":"INFO","msg":"new_pools pages=8 reached_prev=1 newest=2026-11-30T17:06:53Z","ts":1796058563.2224069}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796058578.2156136}
+{"level":"INFO","msg":"LOGGED reserve_below_20k SEL / SOL 5YwMyhwSEQx2NuYVxxc2ZbJMpqfYNVPVCgxgG5ib6WNZ venue=pumpswap mc=1533814.07189146 reserve=0.39","ts":1796058608.7124214}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796058623.8900151}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796058668.9211671}
