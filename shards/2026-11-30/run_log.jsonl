@@ -1111,3 +1111,9 @@
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796030514.0318735}
 {"level":"INFO","msg":"LOGGED reserve_below_20k ATOMIC / SOL 3t3mSAsg8cGmDKZdGnhYAwtXx6aJhTBuZ2vH3Fugawn4 venue=pumpswap mc=21331374757.6 reserve=0.0002675954282","ts":1796030544.2009966}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796030564.0815272}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 55, \"pump_events\": 17, \"run_log\": 8, \"wallet_events\": 0, \"watch_closed\": 11, \"watch_snapshots\": 95} pools_total=199835","ts":1796030595.1098645}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796030617.5349665}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796030662.587654}
+{"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-11-30T09:22:01Z","ts":1796030697.643875}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796030707.6374638}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796030757.6895838}
