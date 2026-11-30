@@ -2514,3 +2514,9 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796070801.6943326}
 {"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-11-30T20:30:23Z","ts":1796070831.766415}
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796070846.7428262}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 83, \"pool_swaps\": 1, \"pools_seen\": 108, \"pump_events\": 128, \"run_log\": 7, \"wallet_events\": 0, \"watch_closed\": 7, \"watch_snapshots\": 44} pools_total=216331","ts":1796070877.6690586}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796070897.7061653}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796070947.7503977}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796070997.7968755}
+{"level":"INFO","msg":"CANDIDATE Cinna / SOL 8Bm4oBfGHG7LspKyDUVj5yt1Nj37A3MwGKfnztKnE5wt venue=pumpswap age=0.51h mc=577939 ath=577939 tx24=14415 reserve=45747.5395 src=trending_1h","ts":1796071032.858263}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796071042.8369434}
