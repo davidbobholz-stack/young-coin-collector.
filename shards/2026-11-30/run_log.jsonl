@@ -2388,3 +2388,8 @@
 {"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-11-30T19:26:39Z)","ts":1796067244.7461593}
 {"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-11-30T19:32:06Z","ts":1796067244.7462318}
 {"level":"WARN","msg":"429 on multi_followup; backoff 30s","ts":1796067249.6893098}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 153, \"pump_events\": 101, \"run_log\": 8, \"wallet_events\": 0, \"watch_closed\": 6, \"watch_snapshots\": 20} pools_total=214735","ts":1796067250.5885189}
+{"level":"INFO","msg":"CANDIDATE BENI / SOL EXQdeRTPesWBWouLdwAyxttbQJQBUo1qcgxhRGRkvPH3 venue=pumpswap age=0.56h mc=490196 ath=490196 tx24=8413 reserve=41063.033 src=trending_5m","ts":1796067295.658484}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796067300.6239023}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796067365.6621594}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796067410.7042172}
