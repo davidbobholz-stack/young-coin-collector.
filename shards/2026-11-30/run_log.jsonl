@@ -2787,3 +2787,10 @@
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796078678.6418827}
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796078723.7068112}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796078768.7289243}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 3, \"pump_events\": 0, \"run_log\": 5, \"wallet_events\": 0, \"watch_closed\": 11, \"watch_snapshots\": 47} pools_total=219653","ts":1796078800.1282}
+{"level":"INFO","msg":"CANDIDATE ILLAMA / SOL 7Y99jdLePEcZHggkou757nhv1KGU4VYzfKqrKkGgtw7c venue=pumpswap age=0.54h mc=406153 ath=432690 tx24=8491 reserve=44165.7185 src=trending_6h","ts":1796078800.185459}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796078820.1492493}
+{"level":"INFO","msg":"CANDIDATE SXSI / SOL 3UQUnRY3ejshLJaoPRfdbFnE78gBnMky6K9kxDrBFCS9 venue=pumpswap age=4.04h mc=2725537128 ath=2725537128 tx24=7612 reserve=469010.7211 src=trending_6h","ts":1796078850.320858}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796078875.1735046}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796078925.1947443}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796078982.344829}
