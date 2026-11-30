@@ -2653,3 +2653,8 @@
 {"level":"INFO","msg":"CANDIDATE WINSTON / SOL 66fcxPY7tGMGXkpggdSGQybDeSBUHDG3L2tLygMBgvZT venue=meteora age=1.43h mc=426372 ath=553252 tx24=2422 reserve=20181.5035 src=trending_1h","ts":1796074906.7483642}
 {"level":"INFO","msg":"CANDIDATE BENI / SOL 66PNkquzfvRbJE3AeN5bCEkXP8Nki5PULus5GGRFdfBE venue=pumpswap age=2.99h mc=404907 ath=404907 tx24=23055 reserve=133333.7292 src=trending_1h","ts":1796074912.6395977}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796074916.711069}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 2, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 12, \"pump_events\": 0, \"run_log\": 7, \"wallet_events\": 0, \"watch_closed\": 14, \"watch_snapshots\": 71} pools_total=218134","ts":1796074947.978305}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796074968.0018327}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796075018.0254142}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796075063.0528817}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796075108.07386}
