@@ -122,3 +122,9 @@
 {"level":"INFO","msg":"new_pools pages=2 reached_prev=1 newest=2026-11-30T00:58:59Z","ts":1796000438.7217515}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796000448.7206936}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796000499.3546033}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 90, \"pump_events\": 101, \"run_log\": 7, \"wallet_events\": 2, \"watch_closed\": 1, \"watch_snapshots\": 258} pools_total=189233","ts":1796000529.9989738}
+{"level":"INFO","msg":"LOGGED reserve_below_20k MoonGirl / SOL 5sUYMK8Z3FEisBzUG75DxwQykpApwx7aRAu7rhwJWseg venue=pumpswap mc=1336814.85578805 reserve=0.4218","ts":1796000535.387927}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796000545.0208027}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796000590.0496202}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796000635.0722816}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796000685.0923498}
