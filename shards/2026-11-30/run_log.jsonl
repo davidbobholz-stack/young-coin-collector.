@@ -1427,3 +1427,11 @@
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796039865.8068871}
 {"level":"INFO","msg":"new_pools pages=1 reached_prev=1 newest=2026-11-30T11:55:34Z","ts":1796039900.8307285}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796039910.8267012}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 2, \"pools_seen\": 84, \"pump_events\": 56, \"run_log\": 7, \"wallet_events\": 2, \"watch_closed\": 9, \"watch_snapshots\": 213} pools_total=203205","ts":1796039941.858137}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796039956.874661}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796039996.934706}
+{"level":"INFO","msg":"CANDIDATE ABR / SOL E2DRoa9YrsMUehyNAyhsgeDodr6mLoB4ESzNGhork5yM venue=pumpswap age=10.12h mc=253150168 ath=253150168 tx24=1005 reserve=1124121.7683 src=watch_refresh","ts":1796040032.2798524}
+{"level":"INFO","msg":"CANDIDATE DCTY / SOL GTiubQubNnEMh1ZR8BemfFdQMim1HdXd9txaTq6ueeHy venue=raydium-clmm age=3.86h mc=32090858 ath=32143690 tx24=1005 reserve=31867264.3755 src=watch_refresh","ts":1796040032.2803864}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Haku / SOL 9t3864bSeq3cVLAMt3xJsn8ozdtregKgm1gN6HU9cg7V venue=pumpswap mc=1189046.287 reserve=0.3276","ts":1796040037.3383179}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796040046.958252}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796040096.9778404}
