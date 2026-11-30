@@ -1659,3 +1659,11 @@
 {"level":"WARN","msg":"429 on ohlcv_5m; backoff 30s","ts":1796046351.7323735}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796046407.8491292}
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796046457.877621}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 2, \"ohlcv\": 868, \"pool_swaps\": 3, \"pools_seen\": 60, \"pump_events\": 89, \"run_log\": 9, \"wallet_events\": 1, \"watch_closed\": 20, \"watch_snapshots\": 112} pools_total=205552","ts":1796046489.3169668}
+{"level":"INFO","msg":"LOGGED reserve_below_20k SMUG / SOL 48TzC5i38tqfPkHQdGJtCAdmy7DSbFQkubmTJANVUN5T venue=pumpswap mc=319951.5451 reserve=17660.2568","ts":1796046489.474415}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796046504.3473577}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796046549.376757}
+{"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-11-30T13:47:00Z","ts":1796046579.4143436}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796046599.4066696}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Snowball / SOL 42q1fmoRUkif14PzLcdraZETAbiuNijUmWpuMXzRLSEd venue=pumpswap mc=220365.7295 reserve=0.2339","ts":1796046629.5551045}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796046654.4357328}
