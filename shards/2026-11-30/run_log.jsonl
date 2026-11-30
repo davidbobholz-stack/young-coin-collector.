@@ -1467,3 +1467,10 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796041019.7547143}
 {"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-11-30T12:15:35Z","ts":1796041054.7895486}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796041074.7733476}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 3, \"ohlcv\": 0, \"pool_swaps\": 3, \"pools_seen\": 70, \"pump_events\": 95, \"run_log\": 7, \"wallet_events\": 0, \"watch_closed\": 13, \"watch_snapshots\": 141} pools_total=203609","ts":1796041105.815137}
+{"level":"INFO","msg":"LOGGED reserve_below_20k JINGWA / SOL DBU1n66xsKbdfxntqHepBP5pZ2Rm7cGLgoqQ8a3JMbNL venue=pumpswap mc=13938698694.8 reserve=87.2482","ts":1796041116.2147655}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796041125.835008}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796041170.8578079}
+{"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-11-30T12:17:53Z","ts":1796041200.8879547}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796041218.093234}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796041258.1542652}
