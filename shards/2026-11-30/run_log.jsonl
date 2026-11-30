@@ -324,3 +324,11 @@
 {"level":"INFO","msg":"new_pools pages=7 reached_prev=1 newest=2026-11-30T02:29:21Z","ts":1796005939.4730036}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796005950.4981577}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796005995.530938}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 2, \"ohlcv\": 0, \"pool_swaps\": 1, \"pools_seen\": 86, \"pump_events\": 75, \"run_log\": 7, \"wallet_events\": 0, \"watch_closed\": 3, \"watch_snapshots\": 142} pools_total=191659","ts":1796006026.2139776}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796006036.2478201}
+{"level":"INFO","msg":"CANDIDATE RKC / SOL BUMdP6P262V5wR3LLkyk4h6pBHcrQQZHdTV9mag82m9q venue=raydium-clmm age=1.87h mc=520902 ath=520902 tx24=1857 reserve=50194.7133 src=trending_5m","ts":1796006082.0548654}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796006086.2920802}
+{"level":"INFO","msg":"CANDIDATE STEADY / SOL 9LSU19a3wbjn7ox7pCxmnqfrLGu5Vv9SBDhRMZCbbMTd venue=raydium-clmm age=2.13h mc=510834 ath=510834 tx24=2092 reserve=51556.9191 src=trending_5m","ts":1796006116.361519}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796006136.3289926}
+{"level":"INFO","msg":"LOGGED reserve_below_20k BEL / SOL BZ6FcrJphVrzwhLQuA5GpP7u5AauizCZcPUESW9FabgB venue=pumpswap mc=21742763255.5 reserve=0.000353046863751373","ts":1796006176.5835028}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796006181.3629696}
