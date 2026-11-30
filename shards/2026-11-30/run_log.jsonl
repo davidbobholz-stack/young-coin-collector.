@@ -1667,3 +1667,8 @@
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796046599.4066696}
 {"level":"INFO","msg":"LOGGED reserve_below_20k Snowball / SOL 42q1fmoRUkif14PzLcdraZETAbiuNijUmWpuMXzRLSEd venue=pumpswap mc=220365.7295 reserve=0.2339","ts":1796046629.5551045}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796046654.4357328}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 1, \"pools_seen\": 74, \"pump_events\": 63, \"run_log\": 8, \"wallet_events\": 0, \"watch_closed\": 21, \"watch_snapshots\": 84} pools_total=205626","ts":1796046685.5086298}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796046705.5399652}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796046750.572599}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796046795.6015577}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796046835.6318715}
