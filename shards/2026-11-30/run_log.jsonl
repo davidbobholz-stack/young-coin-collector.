@@ -1627,3 +1627,10 @@
 {"level":"INFO","msg":"new_pools pages=6 reached_prev=0 newest=2026-11-30T13:28:58Z","ts":1796045474.265381}
 {"level":"INFO","msg":"STOP clean","ts":1796045474.265569}
 {"level":"INFO","msg":"START pid=2439 pending_followups=450 overdue=0 run_seconds=14400.0 data=/home/runner/work/young-coin-collector./young-coin-collector./data-wt (overdue ones run now, flagged late)","ts":1796045506.1126688}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 1, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 0, \"pump_events\": 0, \"run_log\": 1, \"wallet_events\": 0, \"watch_closed\": 2, \"watch_snapshots\": 0} pools_total=205340","ts":1796045507.0973737}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796045537.135831}
+{"level":"INFO","msg":"new_pools pages=8 reached_prev=1 newest=2026-11-30T13:29:48Z","ts":1796045572.1753914}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796045577.1690357}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Stonk Cats / SOL 3SCcH5FRgjpssiMojWU3fj98ScuZnELgtL6PSn7pgdPs venue=pumpswap mc=587522.950687523 reserve=0.0071","ts":1796045617.2063885}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796045627.1992738}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796045677.2301118}
