@@ -1567,3 +1567,10 @@
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796043923.1069016}
 {"level":"INFO","msg":"LOGGED reserve_below_20k Hoe / SOL AMUebQ17YUppGJrzMyZwh3jaTkhot811h1RSMC1rFmYW venue=pumpswap mc=12773574490.6 reserve=0.0008424782369","ts":1796043958.292535}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796043973.125387}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 1, \"pools_seen\": 108, \"pump_events\": 92, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 17, \"watch_snapshots\": 160} pools_total=204699","ts":1796044009.228343}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796044018.146794}
+{"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-11-30T13:05:07Z","ts":1796044048.1741374}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796044068.1643488}
+{"level":"INFO","msg":"CANDIDATE CEO / SOL 5JYEHPhmzo8X1ZojgNhSUWoK4mrrK8Z1xcdmFFAuvzRy venue=pumpswap age=11.70h mc=101869982 ath=101869982 tx24=1698 reserve=714553.0821 src=trending_1h","ts":1796044103.1996953}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796044118.1829422}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796044163.2068408}
