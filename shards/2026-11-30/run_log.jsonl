@@ -2029,3 +2029,10 @@
 {"level":"INFO","msg":"new_pools pages=7 reached_prev=1 newest=2026-11-30T16:37:40Z","ts":1796056850.6908069}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796056874.274097}
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796056919.3067896}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 3, \"ohlcv\": 0, \"pool_swaps\": 3, \"pools_seen\": 90, \"pump_events\": 104, \"run_log\": 9, \"wallet_events\": 0, \"watch_closed\": 11, \"watch_snapshots\": 69} pools_total=210083","ts":1796056950.4174504}
+{"level":"INFO","msg":"CANDIDATE DUCK / SOL 5293sRCfQd33vb5TvTpYtokSyWXsgei5YiWiShSjXeMz venue=pumpswap age=0.97h mc=7162211 ath=7162211 tx24=3229 reserve=188360.856 src=trending_5m","ts":1796056970.4833858}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796056975.4571438}
+{"level":"INFO","msg":"CANDIDATE DELIA / SOL BPmVvksPDAgUmrvgS47VdeaPqCLMSE3SNGXRtUDt4btY venue=pumpswap age=0.54h mc=554281 ath=554281 tx24=14873 reserve=42293.0449 src=trending_1h","ts":1796057020.4933853}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796057025.4872534}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796057070.5307639}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796057115.5621874}
