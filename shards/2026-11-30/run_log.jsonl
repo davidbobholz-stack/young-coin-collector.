@@ -659,3 +659,8 @@
 {"level":"INFO","msg":"CANDIDATE Coin / SOL 5amiPiz4dxLV8aeG6ovGzu18tdQe6Jgvm2mcVj6xTEEb venue=pumpswap age=0.53h mc=399289 ath=1086433 tx24=17401 reserve=38807.4926 src=trending_5m","ts":1796016102.7542331}
 {"level":"INFO","msg":"LOGGED reserve_below_20k Coin / SOL AKDnqhMvuYgUuXRLw9MKv5FJ5Gzx1LdhENpaEw4bvq9y venue=pumpswap mc=206466.1552 reserve=0.002878952955","ts":1796016112.8425426}
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796016117.722609}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 1, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 78, \"pump_events\": 56, \"run_log\": 8, \"wallet_events\": 0, \"watch_closed\": 11, \"watch_snapshots\": 75} pools_total=195220","ts":1796016148.3979928}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796016168.4285004}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796016218.459239}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796016263.4945207}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796016308.5264766}
