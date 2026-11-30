@@ -2142,3 +2142,7 @@
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796060083.1372716}
 {"level":"INFO","msg":"CANDIDATE INFINITE / SOL 9FqgQdGyfc24SNgqQNvD1uiwuZkz5dDyRZVmmouMxou3 venue=meteora age=2.50h mc=337151 ath=548441 tx24=3676 reserve=20039.969 src=trending_5m","ts":1796060113.4347284}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796060123.1751235}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 2, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 115, \"pump_events\": 53, \"run_log\": 7, \"wallet_events\": 0, \"watch_closed\": 12, \"watch_snapshots\": 88} pools_total=211512","ts":1796060124.0187757}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796060174.0569706}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796060219.0992305}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796060279.1333694}
