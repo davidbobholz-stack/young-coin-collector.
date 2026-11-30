@@ -2733,3 +2733,10 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796077138.1961203}
 {"level":"INFO","msg":"new_pools pages=10 reached_prev=1 newest=2026-11-30T22:16:20Z","ts":1796077173.2261574}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796077188.2622688}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 3, \"pools_seen\": 89, \"pump_events\": 105, \"run_log\": 9, \"wallet_events\": 0, \"watch_closed\": 16, \"watch_snapshots\": 44} pools_total=219071","ts":1796077219.793499}
+{"level":"INFO","msg":"LOGGED reserve_below_20k INFINITE / SOL 69jX7r5LXbqZbsE7eZnoRRhD6bPJboi9rBXvvzsEqBKL venue=meteora mc=424712.917741469 reserve=134.7982","ts":1796077220.3091826}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796077239.8180966}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796077284.8426487}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796077329.9059453}
+{"level":"INFO","msg":"new_pools pages=10 reached_prev=1 newest=2026-11-30T22:19:20Z","ts":1796077364.942803}
+{"level":"WARN","msg":"429 on ohlcv_1m; backoff 30s","ts":1796077389.344348}
