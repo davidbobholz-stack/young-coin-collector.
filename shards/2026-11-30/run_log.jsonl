@@ -184,3 +184,10 @@
 {"level":"INFO","msg":"new_pools pages=3 reached_prev=0 newest=2026-11-30T01:28:02Z","ts":1796002194.4877946}
 {"level":"INFO","msg":"STOP clean","ts":1796002194.487846}
 {"level":"INFO","msg":"START pid=2208 pending_followups=340 overdue=0 run_seconds=14400.0 data=/home/runner/work/young-coin-collector./young-coin-collector./data-wt (overdue ones run now, flagged late)","ts":1796002221.1572216}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 1, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 0, \"pump_events\": 0, \"run_log\": 1, \"wallet_events\": 0, \"watch_closed\": 0, \"watch_snapshots\": 0} pools_total=189977","ts":1796002221.6425698}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796002246.681796}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796002291.7174807}
+{"level":"INFO","msg":"new_pools pages=9 reached_prev=1 newest=2026-11-30T01:29:29Z","ts":1796002321.7881958}
+{"level":"INFO","msg":"CANDIDATE MIM / SOL 8NYJDKLGxhNHdSvr5nrEnvvWtMmmCVJgPvNTJa4V9Dee venue=pumpswap age=0.55h mc=427971 ath=427971 tx24=6275 reserve=48452.262 src=trending_5m","ts":1796002327.8052642}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796002337.772733}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796002377.805511}
