@@ -2507,3 +2507,10 @@
 {"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-11-30T20:25:41Z","ts":1796070589.3086555}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796070600.7256687}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796070655.7701411}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 2, \"ohlcv\": 0, \"pool_swaps\": 1, \"pools_seen\": 122, \"pump_events\": 52, \"run_log\": 8, \"wallet_events\": 0, \"watch_closed\": 7, \"watch_snapshots\": 34} pools_total=216223","ts":1796070686.5745635}
+{"level":"INFO","msg":"new_pools pages=9 reached_prev=1 newest=2026-11-30T20:28:39Z","ts":1796070701.6441746}
+{"level":"WARN","msg":"429 on ohlcv_5m; backoff 30s","ts":1796070706.6161366}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796070756.6558466}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796070801.6943326}
+{"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-11-30T20:30:23Z","ts":1796070831.766415}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796070846.7428262}
