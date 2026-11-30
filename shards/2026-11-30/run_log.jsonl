@@ -2001,3 +2001,8 @@
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796056075.7620947}
 {"level":"INFO","msg":"CANDIDATE ZOTH / SOL JBRL23tv8HPjFM9QG2f6zWLjf7cC3upU92m7E3Ju42Wz venue=pumpswap age=1.61h mc=408061 ath=408061 tx24=7982 reserve=136659.0697 src=trending_5m","ts":1796056110.7980208}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796056125.8116038}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 2, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 1, \"pools_seen\": 152, \"pump_events\": 53, \"run_log\": 8, \"wallet_events\": 0, \"watch_closed\": 20, \"watch_snapshots\": 56} pools_total=209687","ts":1796056156.9067144}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796056176.9475362}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796056221.994329}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796056267.0317538}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796056317.072072}
