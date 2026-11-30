@@ -1753,3 +1753,11 @@
 {"level":"INFO","msg":"CANDIDATE EXEN / SOL GPUfrrFMgXYsG9mtuHs9Y9tCmfJjjGE3PBNt2kP32NRF venue=raydium-clmm age=5.36h mc=31912481 ath=32168755 tx24=1005 reserve=31754357.7205 src=watch_refresh","ts":1796049119.3157432}
 {"level":"WARN","msg":"429 on multi_followup; backoff 30s","ts":1796049129.1920607}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796049179.222577}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 2, \"downtime\": 0, \"followup_results\": 4, \"ohlcv\": 0, \"pool_swaps\": 1, \"pools_seen\": 41, \"pump_events\": 83, \"run_log\": 7, \"wallet_events\": 0, \"watch_closed\": 11, \"watch_snapshots\": 148} pools_total=206740","ts":1796049210.2976441}
+{"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-11-30T14:30:23Z","ts":1796049220.5977187}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796049235.3263733}
+{"level":"INFO","msg":"CANDIDATE Decembear / SOL 3PVsjckmZhMvtRGeXYwFyEmMLG6Ab6fWnzDMiBeN96Qc venue=pumpswap age=0.51h mc=521226 ath=521226 tx24=15128 reserve=43809.3873 src=trending_5m","ts":1796049265.366582}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796049285.359522}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796049330.3957844}
+{"level":"INFO","msg":"CANDIDATE INFINITE / SOL DFCiFtVViniCWZcFHksLDUKWeK7xBHwNJvZUmM2NgLkP venue=pumpswap age=0.51h mc=267563 ath=1104506 tx24=33267 reserve=43327.6067 src=trending_1h","ts":1796049370.5453727}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796049375.4303665}
