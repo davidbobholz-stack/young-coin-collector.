@@ -2113,3 +2113,11 @@
 {"level":"WARN","msg":"multi_followup -> 429","ts":1796146523.8788824}
 {"level":"INFO","msg":"STOP clean","ts":1796146523.8789496}
 {"level":"INFO","msg":"START pid=2416 pending_followups=479 overdue=0 run_seconds=14400.0 data=/home/runner/work/young-coin-collector./young-coin-collector./data-wt (overdue ones run now, flagged late)","ts":1796146571.0873108}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 1, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 0, \"pump_events\": 0, \"run_log\": 1, \"wallet_events\": 0, \"watch_closed\": 0, \"watch_snapshots\": 0} pools_total=246105","ts":1796146572.2498949}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796146597.2959065}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796146632.342735}
+{"level":"WARN","msg":"new_pools /new_pools?page=11 -> 401","ts":1796146682.543325}
+{"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-12-01T17:31:47Z)","ts":1796146682.5434437}
+{"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-12-01T17:35:51Z","ts":1796146682.5435836}
+{"level":"INFO","msg":"CANDIDATE TOR / SOL 3U6bg74KjnzmLhRep2wF6avQo37X8TuZUR3Au5tVaFYb venue=pumpswap age=0.78h mc=1078744 ath=1105214 tx24=24416 reserve=43265.7659 src=trending_5m","ts":1796146722.8856285}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796146737.866508}
