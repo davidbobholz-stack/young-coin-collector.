@@ -2586,3 +2586,15 @@
 {"level":"INFO","msg":"new_pools pages=7 reached_prev=1 newest=2026-12-01T21:29:36Z","ts":1796160699.7550223}
 {"level":"WARN","msg":"429 on ohlcv_1m; backoff 30s","ts":1796160714.7275732}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796160765.3119707}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 2, \"ohlcv\": 21, \"pool_swaps\": 2, \"pools_seen\": 83, \"pump_events\": 121, \"run_log\": 9, \"wallet_events\": 1, \"watch_closed\": 10, \"watch_snapshots\": 68} pools_total=252088","ts":1796160796.8714156}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796160816.9875767}
+{"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-12-01T21:32:12Z","ts":1796160852.0629268}
+{"level":"INFO","msg":"CANDIDATE VIDA / SOL CMUtVQkd96VqPWkpLKSXe2jacxemRTH5YKk54q3t1Zog venue=pumpswap age=15.15h mc=119201007 ath=119201007 tx24=6733 reserve=783274.4147 src=watch_refresh","ts":1796160857.5051847}
+{"level":"INFO","msg":"CANDIDATE GoGoGo / SOL EuALFTvNP3yr8k8rqzvMM8w9S1ZKoh6N4adJiGLo9r67 venue=pumpswap age=12.55h mc=753224 ath=753224 tx24=1617 reserve=61184.9421 src=watch_refresh","ts":1796160857.5061228}
+{"level":"INFO","msg":"LOGGED reserve_below_20k GROKLEATHE / SOL 8mGTL6VLQVKELHqQmr6ZYLqGDzGHnwmWMRqdJC4zQhk5 venue=pumpswap mc=330596515.9 reserve=36.455","ts":1796160857.5068662}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796160862.098002}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796160907.1449666}
+{"level":"INFO","msg":"new_pools pages=1 reached_prev=1 newest=2026-12-01T21:32:12Z","ts":1796160942.1911657}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796160957.193663}
+{"level":"WARN","msg":"trending /trending_pools?duration=5m&page=3 -> 429","ts":1796160971.1956275}
+{"level":"INFO","msg":"STOP clean","ts":1796160971.1958241}
