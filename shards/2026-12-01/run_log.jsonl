@@ -525,3 +525,10 @@
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796098869.1730742}
 {"level":"INFO","msg":"CANDIDATE ABR / SOL CTuPaJyUpvGExMjDhwXeXE5oeTwgNxKMEbHhfXh34s7i venue=pumpswap age=11.55h mc=14999261 ath=14999261 tx24=4692 reserve=277780.6803 src=watch_refresh","ts":1796098909.5444467}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796098919.1999485}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 1, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 1, \"pools_seen\": 79, \"pump_events\": 74, \"run_log\": 8, \"wallet_events\": 0, \"watch_closed\": 10, \"watch_snapshots\": 201} pools_total=227988","ts":1796098950.5113237}
+{"level":"INFO","msg":"new_pools pages=2 reached_prev=1 newest=2026-12-01T04:20:37Z","ts":1796098960.5400953}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796098975.5366333}
+{"level":"INFO","msg":"CANDIDATE SICLA / SOL 5ayUtxMZkWNc4zsFJRKteX8A6UdrzMpcFfUDY5UsGDjm venue=pumpswap age=0.69h mc=733182 ath=1306413 tx24=7466 reserve=62365.0199 src=trending_5m","ts":1796099015.669952}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796099025.5582638}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796099070.5805502}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796099115.6042318}
