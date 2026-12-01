@@ -2599,3 +2599,12 @@
 {"level":"WARN","msg":"trending /trending_pools?duration=5m&page=3 -> 429","ts":1796160971.1956275}
 {"level":"INFO","msg":"STOP clean","ts":1796160971.1958241}
 {"level":"INFO","msg":"START pid=2213 pending_followups=478 overdue=0 run_seconds=14400.0 data=/home/runner/work/young-coin-collector./young-coin-collector./data-wt (overdue ones run now, flagged late)","ts":1796161013.5254107}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 1, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 0, \"pump_events\": 0, \"run_log\": 1, \"wallet_events\": 0, \"watch_closed\": 0, \"watch_snapshots\": 0} pools_total=252184","ts":1796161014.6286404}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796161044.6686292}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796161079.7109196}
+{"level":"WARN","msg":"new_pools /new_pools?page=11 -> 401","ts":1796161124.8809059}
+{"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-12-01T21:32:12Z)","ts":1796161124.8810294}
+{"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-12-01T21:35:26Z","ts":1796161124.8811915}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796161134.7534943}
+{"level":"INFO","msg":"LOGGED reserve_below_20k SHEEP / SOL HdXcxVXKbReg2TeuYwQ5Aoi11havntfXx79nUTatrXKM venue=pumpswap mc=376249.2167 reserve=0.022","ts":1796161180.1787755}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796161184.7968802}
