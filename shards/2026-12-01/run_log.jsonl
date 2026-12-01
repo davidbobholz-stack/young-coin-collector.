@@ -266,3 +266,9 @@
 {"level":"INFO","msg":"LOGGED reserve_below_20k WINSTON / SOL FZ6iWKoNNHwt95fMazGYNjwyTsavsg7w3QwFfwsQLCwH venue=meteora-dlmm-pro mc=579483.70895199 reserve=57.5418","ts":1796090650.1427739}
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796090664.731956}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796090709.7528236}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 2, \"ohlcv\": 0, \"pool_swaps\": 2, \"pools_seen\": 90, \"pump_events\": 81, \"run_log\": 7, \"wallet_events\": 5, \"watch_closed\": 20, \"watch_snapshots\": 89} pools_total=224816","ts":1796090741.0087612}
+{"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-12-01T02:03:51Z","ts":1796090761.040228}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796090766.0294123}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796090816.0488212}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796090866.0691402}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796090916.0905347}
