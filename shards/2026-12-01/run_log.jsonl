@@ -2210,3 +2210,11 @@
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796149546.6677923}
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796149619.1823826}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796149688.4532278}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 120, \"pool_swaps\": 1, \"pools_seen\": 110, \"pump_events\": 109, \"run_log\": 5, \"wallet_events\": 1, \"watch_closed\": 13, \"watch_snapshots\": 157} pools_total=247489","ts":1796149720.0661016}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796149740.1086261}
+{"level":"WARN","msg":"new_pools /new_pools?page=11 -> 401","ts":1796149775.2789822}
+{"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-12-01T18:22:56Z)","ts":1796149775.2791407}
+{"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-12-01T18:26:19Z","ts":1796149775.2792523}
+{"level":"INFO","msg":"LOGGED reserve_below_20k BXBL / SOL 9Ap8umkEvzMLG127bi3Y2byotx5to2iRRiAR8trGv7Cd venue=pumpswap mc=279417.2484 reserve=0.000521531686","ts":1796149806.5733054}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796149811.2997947}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796149856.3462567}
