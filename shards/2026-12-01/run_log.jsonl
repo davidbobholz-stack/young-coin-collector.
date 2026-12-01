@@ -910,3 +910,9 @@
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796110679.7686498}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796110734.7908592}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796110784.8391123}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 2, \"ohlcv\": 0, \"pool_swaps\": 1, \"pools_seen\": 48, \"pump_events\": 18, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 11, \"watch_snapshots\": 74} pools_total=231950","ts":1796110816.0905535}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796110836.1111584}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796110881.1277528}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796110926.1448886}
+{"level":"INFO","msg":"LOGGED reserve_below_20k KRUSTY / SOL 8L1uuM513u36LTedsyU4ynHNxHWhVmf5CpCQNXTB72bT venue=pumpswap mc=11412524.02 reserve=16.8987","ts":1796110966.3447158}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796110976.1647592}
