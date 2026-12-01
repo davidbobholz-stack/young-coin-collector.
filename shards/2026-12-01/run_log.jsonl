@@ -1599,3 +1599,10 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796131666.9511695}
 {"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-12-01T13:25:02Z","ts":1796131707.0135417}
 {"level":"WARN","msg":"429 on ohlcv_1m; backoff 30s","ts":1796131718.3618479}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 10, \"pool_swaps\": 2, \"pools_seen\": 95, \"pump_events\": 76, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 7, \"watch_snapshots\": 30} pools_total=239048","ts":1796131749.3605425}
+{"level":"INFO","msg":"LOGGED reserve_below_20k KRUSTY / SOL 7jY74x3v85zSUgpt2F8w9iwFkzNTYsF7t8PdzpEfgxNj venue=pumpswap mc=2058255.47005826 reserve=0.0074","ts":1796131760.110524}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796131764.4046037}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796131809.4462059}
+{"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-12-01T13:27:34Z","ts":1796131854.5052872}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796131859.4856176}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796131914.5276659}
