@@ -2304,3 +2304,7 @@
 {"level":"INFO","msg":"CANDIDATE TOY / SOL 7AGqsSYJHQnnyVFAj16jXMpYi3BuiQ3UYCqdaNs8iYBW venue=pumpswap age=0.77h mc=807733 ath=807733 tx24=7910 reserve=52291.8485 src=trending_5m","ts":1796152475.403959}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796152495.388103}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796152545.429931}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 1, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 25, \"pump_events\": 50, \"run_log\": 7, \"wallet_events\": 0, \"watch_closed\": 4, \"watch_snapshots\": 33} pools_total=248667","ts":1796152576.8842912}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796152629.889156}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796152679.9321134}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796152734.9785225}
