@@ -1621,3 +1621,9 @@
 {"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-12-01T13:27:34Z)","ts":1796132269.1255405}
 {"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-12-01T13:34:22Z","ts":1796132269.1256826}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796132279.0810533}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 2, \"ohlcv\": 0, \"pool_swaps\": 1, \"pools_seen\": 80, \"pump_events\": 50, \"run_log\": 8, \"wallet_events\": 0, \"watch_closed\": 14, \"watch_snapshots\": 38} pools_total=239283","ts":1796132310.366979}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796132335.4267879}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796132385.480331}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796132430.5135627}
+{"level":"INFO","msg":"LOGGED reserve_below_20k capytrade / SOL 2euqPgLQWeshKFxJvmKuxFWpXfE9dr38i32nZUhfAFUc venue=pumpswap mc=556441.9287 reserve=0.0294","ts":1796132465.6001256}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796132475.5717118}
