@@ -1860,3 +1860,8 @@
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796138927.63426}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796138996.9901855}
 {"level":"INFO","msg":"new_pools pages=8 reached_prev=1 newest=2026-12-01T15:27:44Z","ts":1796139042.0729678}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 4, \"pools_seen\": 119, \"pump_events\": 144, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 17, \"watch_snapshots\": 120} pools_total=242660","ts":1796139050.0968618}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796139055.13567}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Bonk / DOG 3LW4JwBSYDjV8BJuXdiT2DS6rkTAw2XMhkDALemWCpjk venue=raydium mc=192401801.889981 reserve=4824.5839","ts":1796139115.2613375}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796139160.1706688}
+{"level":"INFO","msg":"new_pools pages=7 reached_prev=1 newest=2026-12-01T15:29:58Z","ts":1796139210.3012013}
