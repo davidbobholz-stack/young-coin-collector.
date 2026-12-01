@@ -2463,3 +2463,8 @@
 {"level":"INFO","msg":"new_pools pages=8 reached_prev=1 newest=2026-12-01T20:28:31Z","ts":1796157028.6081061}
 {"level":"INFO","msg":"new_pools pages=2 reached_prev=1 newest=2026-12-01T20:29:57Z","ts":1796157059.1248703}
 {"level":"INFO","msg":"LOGGED reserve_below_20k pork / SOL GfSdJnXcazz5z4iqBMpEapcr1y4AUW9EoZhhVJoUqykm venue=pumpswap mc=715809251.231619 reserve=12.1116","ts":1796157089.6732814}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 1, \"pools_seen\": 104, \"pump_events\": 79, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 20, \"watch_snapshots\": 144} pools_total=250584","ts":1796157118.404658}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796157133.4466581}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796157178.5002778}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796157228.542793}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796157285.1683974}
