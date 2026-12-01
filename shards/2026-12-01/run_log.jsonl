@@ -1613,3 +1613,11 @@
 {"level":"INFO","msg":"new_pools pages=9 reached_prev=0 newest=2026-12-01T13:31:37Z","ts":1796132086.8190207}
 {"level":"INFO","msg":"STOP clean","ts":1796132086.8191705}
 {"level":"INFO","msg":"START pid=2202 pending_followups=493 overdue=2 run_seconds=14400.0 data=/home/runner/work/young-coin-collector./young-coin-collector./data-wt (overdue ones run now, flagged late)","ts":1796132122.9257643}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 1, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 0, \"pump_events\": 0, \"run_log\": 1, \"wallet_events\": 0, \"watch_closed\": 5, \"watch_snapshots\": 0} pools_total=239203","ts":1796132123.8931525}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796132148.9290128}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796132193.985998}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796132239.0259898}
+{"level":"WARN","msg":"new_pools /new_pools?page=11 -> 401","ts":1796132269.1254494}
+{"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-12-01T13:27:34Z)","ts":1796132269.1255405}
+{"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-12-01T13:34:22Z","ts":1796132269.1256826}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796132279.0810533}
