@@ -2338,3 +2338,10 @@
 {"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-12-01T19:27:11Z","ts":1796153442.7138221}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796153454.607365}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796153504.654578}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 1, \"pools_seen\": 149, \"pump_events\": 52, \"run_log\": 8, \"wallet_events\": 0, \"watch_closed\": 13, \"watch_snapshots\": 23} pools_total=249214","ts":1796153536.1256442}
+{"level":"INFO","msg":"new_pools pages=8 reached_prev=1 newest=2026-12-01T19:29:11Z","ts":1796153551.1961315}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796153556.1672392}
+{"level":"INFO","msg":"CANDIDATE SWORDCAT / SOL t2SofCiU9V84RwBNsuS3TRjbWRh3TpzcQD8DX14gBE3 venue=pumpswap age=0.97h mc=595281 ath=595281 tx24=14205 reserve=54944.6602 src=trending_5m","ts":1796153591.3864908}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796153601.212712}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796153651.254574}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796153696.2999759}
