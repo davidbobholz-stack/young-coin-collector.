@@ -1059,3 +1059,12 @@
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796115298.1943598}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796115348.2128932}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796115398.2331917}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 1, \"pools_seen\": 20, \"pump_events\": 45, \"run_log\": 5, \"wallet_events\": 6, \"watch_closed\": 14, \"watch_snapshots\": 50} pools_total=233190","ts":1796115429.4918625}
+{"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-12-01T08:55:33Z","ts":1796115439.5229998}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796115444.5126786}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796115489.5338469}
+{"level":"INFO","msg":"LOGGED reserve_below_20k ABR / SOL 7EGFtvVqmzVp7TMSXN46DvxUFKcGWuBChZz3befCECSi venue=pumpswap mc=6257116455.13935 reserve=0.000143201351637732","ts":1796115529.943424}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Inumas / SOL A1dQa2ppfcf4yFY8n5sk7Xf9qLKad7P5XJPNNGVL7KcC venue=pumpswap mc=275819258.3 reserve=0.000315434309312319","ts":1796115535.0043526}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796115539.5525427}
+{"level":"INFO","msg":"new_pools pages=3 reached_prev=1 newest=2026-12-01T08:58:54Z","ts":1796115579.578859}
+{"level":"WARN","msg":"429 on multi_followup; backoff 30s","ts":1796115594.5719573}
