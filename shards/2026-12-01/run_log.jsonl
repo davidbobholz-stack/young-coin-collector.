@@ -90,3 +90,12 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796085671.3614378}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796085716.383193}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796085766.4074407}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 2, \"pools_seen\": 99, \"pump_events\": 52, \"run_log\": 8, \"wallet_events\": 0, \"watch_closed\": 11, \"watch_snapshots\": 15} pools_total=223000","ts":1796085798.0663645}
+{"level":"WARN","msg":"new_pools /new_pools?page=11 -> 401","ts":1796085803.1583557}
+{"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-12-01T00:38:07Z)","ts":1796085803.1586032}
+{"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-12-01T00:40:19Z","ts":1796085803.1588266}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796085818.0866957}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796085863.1079276}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796085908.1310344}
+{"level":"INFO","msg":"LOGGED reserve_below_20k INFINITE / SOL E69ekbiwbbfX27cPe6uMRbMTaBU7Sd4nvAQxWcMhggF4 venue=orca mc=592847.12522012 reserve=53.0365","ts":1796085948.9603262}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796085958.1535656}
