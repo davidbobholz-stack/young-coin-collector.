@@ -1377,3 +1377,9 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796124945.3474705}
 {"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-12-01T11:34:16Z","ts":1796124985.4013069}
 {"level":"WARN","msg":"429 on multi_followup; backoff 30s","ts":1796124990.3833625}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 1, \"downtime\": 0, \"followup_results\": 2, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 55, \"pump_events\": 73, \"run_log\": 7, \"wallet_events\": 0, \"watch_closed\": 7, \"watch_snapshots\": 111} pools_total=236321","ts":1796125021.4171467}
+{"level":"INFO","msg":"CANDIDATE KYBER / SOL CWPqN3XzmoqGZ6nMYT6Zhv8CsdANoB1LNigh9VpCdMxJ venue=pumpswap age=0.86h mc=545849 ath=545849 tx24=25201 reserve=49173.4434 src=trending_5m","ts":1796125026.480014}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796125036.447927}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796125076.4787667}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796125126.5120583}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796125176.5418546}
