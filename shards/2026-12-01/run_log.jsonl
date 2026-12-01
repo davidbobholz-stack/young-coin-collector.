@@ -1990,3 +1990,9 @@
 {"level":"WARN","msg":"429 on ohlcv_5m; backoff 30s","ts":1796142937.7970912}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796142990.5212834}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796143035.5614386}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 3, \"ohlcv\": 3228, \"pool_swaps\": 1, \"pools_seen\": 83, \"pump_events\": 47, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 7, \"watch_snapshots\": 12} pools_total=244474","ts":1796143068.178516}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796143078.224921}
+{"level":"INFO","msg":"new_pools pages=8 reached_prev=1 newest=2026-12-01T16:34:51Z","ts":1796143118.2972047}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796143128.264788}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796143178.304175}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796143223.3606827}
