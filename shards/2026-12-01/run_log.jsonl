@@ -2200,3 +2200,8 @@
 {"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-12-01T18:11:43Z)","ts":1796149237.3232422}
 {"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-12-01T18:17:41Z","ts":1796149237.3233185}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796149306.125977}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 4, \"ohlcv\": 1757, \"pool_swaps\": 1, \"pools_seen\": 114, \"pump_events\": 96, \"run_log\": 7, \"wallet_events\": 0, \"watch_closed\": 10, \"watch_snapshots\": 15} pools_total=247290","ts":1796149308.2391667}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796149353.2822983}
+{"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-12-01T18:20:04Z","ts":1796149388.337122}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Pois / USDC FfuihjSNbeL2sT2Wk5eGtJHEJjmgVee9dXPhpWmn4yRc venue=meteora mc=942490.516135979 reserve=5622.2896","ts":1796149411.8075314}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796149439.95109}
