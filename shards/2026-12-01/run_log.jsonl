@@ -2297,3 +2297,10 @@
 {"level":"WARN","msg":"new_pools /new_pools?page=11 -> 401","ts":1796152289.3059635}
 {"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-12-01T19:03:21Z)","ts":1796152289.306133}
 {"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-12-01T19:08:21Z","ts":1796152289.3062403}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 3, \"pools_seen\": 156, \"pump_events\": 53, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 11, \"watch_snapshots\": 24} pools_total=248642","ts":1796152389.6595514}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796152393.1585019}
+{"level":"INFO","msg":"new_pools pages=8 reached_prev=1 newest=2026-12-01T19:12:02Z","ts":1796152428.2270603}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796152440.3479688}
+{"level":"INFO","msg":"CANDIDATE TOY / SOL 7AGqsSYJHQnnyVFAj16jXMpYi3BuiQ3UYCqdaNs8iYBW venue=pumpswap age=0.77h mc=807733 ath=807733 tx24=7910 reserve=52291.8485 src=trending_5m","ts":1796152475.403959}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796152495.388103}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796152545.429931}
