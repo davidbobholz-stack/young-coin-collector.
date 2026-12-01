@@ -2672,3 +2672,12 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796163039.8195503}
 {"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-12-01T22:09:22Z","ts":1796163074.8711212}
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796163086.900007}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 3, \"pools_seen\": 64, \"pump_events\": 105, \"run_log\": 7, \"wallet_events\": 2, \"watch_closed\": 12, \"watch_snapshots\": 83} pools_total=253023","ts":1796163118.5974474}
+{"level":"INFO","msg":"CANDIDATE cleudia / SOL 3Z67n11eCp4Y68HKxV3NENrpb9rFMMGzpX5hjCSyvaTZ venue=pumpswap age=0.55h mc=322606 ath=491501 tx24=11394 reserve=41244.1501 src=trending_5m","ts":1796163118.7218616}
+{"level":"INFO","msg":"LOGGED reserve_below_20k stonker / SOL Hv67AAP12fmu11EGYZ2N7FaTGJ5tzsb39V3q2PidZG5J venue=pumpswap mc=902563.0665 reserve=0.0073","ts":1796163118.7227845}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796163133.6551926}
+{"level":"INFO","msg":"CANDIDATE HOOD / SOL 6LmTscJBfNjDM1hLZdqGfHghYYS3UVak2kW84DwYQaFT venue=pumpswap age=3.56h mc=453118 ath=453118 tx24=27618 reserve=142576.2634 src=trending_5m","ts":1796163173.7197912}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796163178.6995647}
+{"level":"INFO","msg":"LOGGED reserve_below_20k STONK / LION A7SScTUpHp41arrFQ2TCxUQVFGRybUQQerXzcyphV4Y6 venue=raydium mc=30505194.7014363 reserve=4203.7207","ts":1796163213.7548068}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796163228.7497737}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796163278.7910957}
