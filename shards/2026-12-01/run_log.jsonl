@@ -2734,3 +2734,11 @@
 {"level":"INFO","msg":"new_pools pages=9 reached_prev=1 newest=2026-12-01T22:36:24Z","ts":1796164748.672488}
 {"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-12-01T22:38:15Z","ts":1796164793.271638}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796164821.3230882}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 184, \"pump_events\": 52, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 12, \"watch_snapshots\": 50} pools_total=253719","ts":1796164853.0629807}
+{"level":"INFO","msg":"CANDIDATE DELULU / SOL BoMtQemcHvAWEyrP6n3zrZReN25bgbzeXXzEgQfsRCdS venue=pumpswap age=0.62h mc=458603 ath=556410 tx24=10702 reserve=50775.1495 src=trending_5m","ts":1796164858.1483989}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796164873.1060586}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796164918.2153804}
+{"level":"INFO","msg":"CANDIDATE OFFCUT / SOL Hv5za8Bdjn1y69q8josp8sADE5YsU82AhQXLs589fvbh venue=pumpswap age=0.51h mc=598055 ath=926078 tx24=15799 reserve=34110.5351 src=trending_1h","ts":1796164953.3033571}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796164968.2593536}
+{"level":"INFO","msg":"LOGGED reserve_below_20k SANTAHAT / SOL BkfKawSuQXXF9ejE8NeYqkmQ1ELDVPH2N1ua9uFNXqob venue=pumpswap mc=381552.687387809 reserve=0.002591555279","ts":1796165013.4965067}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796165018.299943}
