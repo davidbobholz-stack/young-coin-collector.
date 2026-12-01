@@ -1782,3 +1782,10 @@
 {"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-12-01T14:49:30Z","ts":1796136730.0778477}
 {"level":"WARN","msg":"429 on multi_followup; backoff 30s","ts":1796136736.291674}
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796136776.3433561}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 2, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 139, \"pump_events\": 52, \"run_log\": 7, \"wallet_events\": 0, \"watch_closed\": 9, \"watch_snapshots\": 25} pools_total=241544","ts":1796136777.592587}
+{"level":"INFO","msg":"CANDIDATE \u041f\u0443\u0442\u0438\u043d / SOL AD9QqykQWTXbEjF6oc4xZSqeJmnwKg8JRqhkmnKWa5YC venue=pumpswap age=0.58h mc=756616 ath=756616 tx24=15393 reserve=44080.7287 src=trending_5m","ts":1796136807.8593652}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796136827.6553853}
+{"level":"INFO","msg":"LOGGED reserve_below_20k PUTIN / SOL HJch9yoUXQL1asLXKNhJbhvkC7bfA4XCvmp8tswk4qX6 venue=pumpswap mc=452799.5368 reserve=0.000322496358538642","ts":1796136867.7591934}
+{"level":"INFO","msg":"CANDIDATE BAG / SOL 4NB24dtqFVta9qhmtXGkSj8LWRx4FsNqtPhJidYVMrkw venue=pumpswap age=1.18h mc=468830 ath=468830 tx24=7983 reserve=39585.2295 src=trending_5m","ts":1796136872.7528775}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796136877.6943877}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796136922.7316005}
