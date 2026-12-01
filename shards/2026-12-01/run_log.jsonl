@@ -672,3 +672,10 @@
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796103174.503858}
 {"level":"INFO","msg":"STOP clean","ts":1796103215.9497805}
 {"level":"INFO","msg":"START pid=2420 pending_followups=511 overdue=1 run_seconds=14400.0 data=/home/runner/work/young-coin-collector./young-coin-collector./data-wt (overdue ones run now, flagged late)","ts":1796103250.3090625}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 1, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 0, \"pump_events\": 0, \"run_log\": 1, \"wallet_events\": 0, \"watch_closed\": 4, \"watch_snapshots\": 0} pools_total=229629","ts":1796103251.4952288}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796103276.5169961}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796103311.5360668}
+{"level":"INFO","msg":"new_pools pages=9 reached_prev=1 newest=2026-12-01T05:32:57Z","ts":1796103356.5622396}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796103372.283816}
+{"level":"INFO","msg":"CANDIDATE TABITHA / SOL DqNYH1W7guoqJpz8DvfxDixE8F4FrC8brV84C2N3CaGA venue=pumpswap age=1.61h mc=700106 ath=700106 tx24=5847 reserve=76658.4901 src=trending_5m","ts":1796103417.5256307}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796103427.3044405}
