@@ -601,3 +601,10 @@
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796101149.055309}
 {"level":"INFO","msg":"CANDIDATE INFINITE / SOL 7uPfw48fbf3aLKR48NJ5GaXrmB9hf2dn99QbymRa7jEJ venue=meteora age=14.59h mc=552118 ath=552118 tx24=3225 reserve=25707.7459 src=watch_refresh","ts":1796101194.5454965}
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796101199.0727844}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 1, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 688, \"pool_swaps\": 0, \"pools_seen\": 68, \"pump_events\": 55, \"run_log\": 7, \"wallet_events\": 1, \"watch_closed\": 4, \"watch_snapshots\": 85} pools_total=228741","ts":1796101233.8393655}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796101254.096649}
+{"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-12-01T04:59:35Z","ts":1796101289.124361}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796101304.7045777}
+{"level":"INFO","msg":"CANDIDATE ABR / SOL 5GvMjk2qWASwSEEfGzZrV6tM1qz6cSKahH4onRqvSiWR venue=pumpswap age=2.89h mc=70732069 ath=70732069 tx24=7552 reserve=603803.0588 src=watch_refresh","ts":1796101340.1239343}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796101349.7262332}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796101416.3340702}
