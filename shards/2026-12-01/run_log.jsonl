@@ -2070,3 +2070,9 @@
 {"level":"WARN","msg":"new_pools /new_pools?page=11 -> 401","ts":1796145311.4137063}
 {"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-12-01T17:08:49Z)","ts":1796145311.4138117}
 {"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-12-01T17:12:02Z","ts":1796145311.41389}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 3, \"pools_seen\": 127, \"pump_events\": 104, \"run_log\": 10, \"wallet_events\": 3, \"watch_closed\": 17, \"watch_snapshots\": 14} pools_total=245451","ts":1796145346.9621537}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796145367.010953}
+{"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-12-01T17:15:09Z","ts":1796145402.0955431}
+{"level":"INFO","msg":"CANDIDATE FORTFINITE / SOL E6G8mkPJ9kguqxEkpDZBv83RwbjGeFyKw1N9rix9e3dM venue=pumpswap age=0.61h mc=960650 ath=960650 tx24=16662 reserve=41502.6187 src=trending_5m","ts":1796145447.0607085}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796145467.0300837}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796145527.069983}
