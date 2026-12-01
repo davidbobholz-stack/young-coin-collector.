@@ -1553,3 +1553,10 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796130313.2421653}
 {"level":"INFO","msg":"new_pools pages=8 reached_prev=1 newest=2026-12-01T13:03:16Z","ts":1796130353.305157}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796130358.2837873}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 2, \"pools_seen\": 101, \"pump_events\": 92, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 12, \"watch_snapshots\": 155} pools_total=238448","ts":1796130389.3040202}
+{"level":"INFO","msg":"LOGGED reserve_below_20k CAGEMITT / USDC 2PeBoBidqxDmuqbjBNA4vVyxRFjCaemGkL6x2njMy41K venue=raydium mc=632149.987 reserve=15260.4267","ts":1796130399.7717233}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796130414.3382864}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796130464.372003}
+{"level":"INFO","msg":"new_pools pages=7 reached_prev=1 newest=2026-12-01T13:06:25Z","ts":1796130499.439474}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796130520.743747}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796130565.778656}
