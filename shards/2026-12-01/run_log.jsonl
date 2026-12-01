@@ -2076,3 +2076,8 @@
 {"level":"INFO","msg":"CANDIDATE FORTFINITE / SOL E6G8mkPJ9kguqxEkpDZBv83RwbjGeFyKw1N9rix9e3dM venue=pumpswap age=0.61h mc=960650 ath=960650 tx24=16662 reserve=41502.6187 src=trending_5m","ts":1796145447.0607085}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796145467.0300837}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796145527.069983}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 1, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 2, \"pools_seen\": 128, \"pump_events\": 52, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 20, \"watch_snapshots\": 58} pools_total=245579","ts":1796145528.368829}
+{"level":"INFO","msg":"new_pools pages=3 reached_prev=1 newest=2026-12-01T17:16:19Z","ts":1796145576.939854}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796145600.190792}
+{"level":"INFO","msg":"CANDIDATE ABR\ud83d\udd25 / SOL Yv7NruHS6FL2Mm9FRHAf7JV5VwSpLyLEkBozY6Vb7cY venue=pumpswap age=12.58h mc=162612372 ath=162612372 tx24=2645 reserve=914698.5841 src=watch_refresh","ts":1796145687.9694445}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796145708.2284372}
