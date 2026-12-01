@@ -394,3 +394,10 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796094719.9412348}
 {"level":"INFO","msg":"new_pools pages=10 reached_prev=1 newest=2026-12-01T03:08:47Z","ts":1796094749.9668806}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796094774.9644053}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 3, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 113, \"pump_events\": 103, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 11, \"watch_snapshots\": 62} pools_total=226389","ts":1796094806.2069948}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796094826.2367716}
+{"level":"INFO","msg":"new_pools pages=7 reached_prev=1 newest=2026-12-01T03:12:11Z","ts":1796094866.2657905}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796094879.0952854}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Christmas / SOL 8ocXKjQgdXHXUouV1uKmjfvigZVoiu1hgJZa47synGPY venue=pumpswap mc=3335403557.84076 reserve=0.0221","ts":1796094914.5113437}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796094924.129565}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796094969.1552582}
