@@ -1045,3 +1045,12 @@
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796114938.1553378}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796115000.3454618}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796115055.3647714}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 4, \"pools_seen\": 95, \"pump_events\": 54, \"run_log\": 5, \"wallet_events\": 0, \"watch_closed\": 11, \"watch_snapshots\": 21} pools_total=233072","ts":1796115056.6559913}
+{"level":"WARN","msg":"new_pools /new_pools?page=11 -> 401","ts":1796115096.7082148}
+{"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-12-01T08:36:40Z)","ts":1796115096.7084098}
+{"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-12-01T08:48:16Z","ts":1796115096.708558}
+{"level":"WARN","msg":"429 on ohlcv_5m; backoff 30s","ts":1796115106.6761646}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796115158.1360826}
+{"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-12-01T08:51:42Z","ts":1796115188.1637032}
+{"level":"WARN","msg":"429 on ohlcv_1m; backoff 30s","ts":1796115203.1541643}
+{"level":"INFO","msg":"CANDIDATE GTA 6 Coin / SOL 2Aa3hoHjT2qAkfQ5A8MdurnwWGDiKsoD7e8D3xwnV3Ze venue=pumpswap age=3.82h mc=401514 ath=401514 tx24=38241 reserve=189896.6985 src=trending_5m","ts":1796115238.1783965}
