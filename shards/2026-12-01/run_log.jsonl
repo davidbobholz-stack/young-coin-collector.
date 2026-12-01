@@ -2665,3 +2665,10 @@
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796162814.9164615}
 {"level":"INFO","msg":"LOGGED reserve_below_20k JUSTICEFOR / SOL Bv581F3jdp36b7Xt7vxoYfJBAtGayirvxe8XGPViZJJJ venue=pumpswap mc=466730.6796 reserve=0.1392","ts":1796162845.5702152}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796162867.6489017}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 2, \"ohlcv\": 259, \"pool_swaps\": 1, \"pools_seen\": 112, \"pump_events\": 76, \"run_log\": 6, \"wallet_events\": 2, \"watch_closed\": 14, \"watch_snapshots\": 132} pools_total=252959","ts":1796162909.4539573}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796162917.6923866}
+{"level":"INFO","msg":"new_pools pages=9 reached_prev=1 newest=2026-12-01T22:06:56Z","ts":1796162952.7410007}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796162985.194579}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796163039.8195503}
+{"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-12-01T22:09:22Z","ts":1796163074.8711212}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796163086.900007}
