@@ -2268,3 +2268,7 @@
 {"level":"INFO","msg":"new_pools pages=2 reached_prev=1 newest=2026-12-01T18:52:00Z","ts":1796151274.3025384}
 {"level":"INFO","msg":"LOGGED reserve_below_20k FOMO / SOL DrTQx7nckSPrPaZtrbjrrLqJXAUQuc6ZUJNqCvdZCK2x venue=pumpswap mc=22954295490.0 reserve=1.4411","ts":1796151353.766451}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796151386.1791832}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 4, \"ohlcv\": 152, \"pool_swaps\": 1, \"pools_seen\": 91, \"pump_events\": 125, \"run_log\": 8, \"wallet_events\": 2, \"watch_closed\": 18, \"watch_snapshots\": 52} pools_total=248141","ts":1796151417.7777472}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796151432.8232262}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796151477.864435}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796151570.795669}
