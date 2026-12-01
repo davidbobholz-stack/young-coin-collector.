@@ -320,3 +320,10 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796092386.7122433}
 {"level":"INFO","msg":"new_pools pages=9 reached_prev=1 newest=2026-12-01T02:30:54Z","ts":1796092431.7412007}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796092448.013861}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 2, \"ohlcv\": 0, \"pool_swaps\": 3, \"pools_seen\": 94, \"pump_events\": 71, \"run_log\": 6, \"wallet_events\": 1, \"watch_closed\": 8, \"watch_snapshots\": 49} pools_total=225575","ts":1796092479.2182305}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796092499.2414067}
+{"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-12-01T02:33:45Z","ts":1796092549.2787375}
+{"level":"WARN","msg":"429 on multi_followup; backoff 30s","ts":1796092554.2680364}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796092604.2886252}
+{"level":"INFO","msg":"CANDIDATE FI / SOL T8Mb3thRLA6TrrVfV1FKpBvKs2pYiuhkvCjY3Y7gxSZ venue=pumpswap age=1.65h mc=526992 ath=526992 tx24=3946 reserve=53283.9894 src=trending_5m","ts":1796092634.333355}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796092649.3100119}
