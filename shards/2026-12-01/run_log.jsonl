@@ -2639,3 +2639,10 @@
 {"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-12-01T21:53:47Z","ts":1796162093.633989}
 {"level":"INFO","msg":"LOGGED reserve_below_20k SHEEP / SOL 4rn319HyKy6FycMK5bs1amHrJQeU61zSBRYrg6UHYsQg venue=pumpswap mc=615378.2983 reserve=0.002137346759","ts":1796162103.5169408}
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796162108.500029}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 2, \"ohlcv\": 1037, \"pool_swaps\": 1, \"pools_seen\": 95, \"pump_events\": 93, \"run_log\": 7, \"wallet_events\": 0, \"watch_closed\": 10, \"watch_snapshots\": 33} pools_total=252573","ts":1796162151.9638898}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796162158.5443952}
+{"level":"INFO","msg":"LOGGED reserve_below_20k STONK / stonker 8aLd3PWZTjMSoLTLdJ1V2SeBE8NtjiHC3UsWN82jLg85 venue=raydium mc=30367124.5240909 reserve=4225.7575","ts":1796162193.593823}
+{"level":"INFO","msg":"LOGGED reserve_below_20k STONK / OPTIMIST HfJdXEjfmxdEUY5dV2Xcdzpv4pQHhEziJvYjquxPStsp venue=raydium mc=30385622.5203657 reserve=9330.1765","ts":1796162198.5977027}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796162208.5865204}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796162258.6368628}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796162308.7071378}
