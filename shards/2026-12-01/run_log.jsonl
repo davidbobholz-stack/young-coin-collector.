@@ -2709,3 +2709,11 @@
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796163959.654987}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796164015.1996121}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796164065.2407486}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 2, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 58, \"pump_events\": 93, \"run_log\": 6, \"wallet_events\": 4, \"watch_closed\": 13, \"watch_snapshots\": 127} pools_total=253389","ts":1796164067.8124118}
+{"level":"WARN","msg":"new_pools /new_pools?page=11 -> 401","ts":1796164112.968849}
+{"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-12-01T22:21:39Z)","ts":1796164112.9689808}
+{"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-12-01T22:25:50Z","ts":1796164112.9690924}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796164136.2425857}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796164186.283078}
+{"level":"INFO","msg":"LOGGED reserve_below_20k STONK / USEFUL DQAEnfeujQBQm44ZSmzpVo9ibXUt1DPzDL6ZFmdrFab1 venue=raydium mc=30115502.1307759 reserve=3303.2814","ts":1796164226.6578724}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796164236.3276548}
