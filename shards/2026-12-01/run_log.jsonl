@@ -843,3 +843,8 @@
 {"level":"INFO","msg":"new_pools pages=3 reached_prev=1 newest=2026-12-01T07:02:12Z","ts":1796108586.7357578}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796108591.7319329}
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796108636.7511706}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 1, \"pools_seen\": 56, \"pump_events\": 31, \"run_log\": 5, \"wallet_events\": 2, \"watch_closed\": 13, \"watch_snapshots\": 220} pools_total=231318","ts":1796108682.334098}
+{"level":"INFO","msg":"LOGGED reserve_below_20k WINSTON / SOL Hi1awYUeC1MBuiytHEmpURneQc1XG31vgh6TFZNhrMoT venue=orca mc=235106.506471947 reserve=144.5987","ts":1796108697.5802164}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796108742.115627}
+{"level":"INFO","msg":"new_pools pages=3 reached_prev=1 newest=2026-12-01T07:04:46Z","ts":1796108777.138635}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796108840.0735605}
