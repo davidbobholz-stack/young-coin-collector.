@@ -2557,3 +2557,10 @@
 {"level":"INFO","msg":"new_pools pages=9 reached_prev=1 newest=2026-12-01T21:15:43Z","ts":1796159912.2240644}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796159938.5061898}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796159988.549814}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 2, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 111, \"pump_events\": 51, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 11, \"watch_snapshots\": 53} pools_total=251766","ts":1796160020.0578396}
+{"level":"INFO","msg":"new_pools pages=9 reached_prev=1 newest=2026-12-01T21:18:30Z","ts":1796160035.1060672}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796160040.10467}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796160085.1550488}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796160130.2022023}
+{"level":"INFO","msg":"LOGGED reserve_below_20k STONK / Inu 39sMepCFVrZzfhryyQKXaYRDZ4CB4PZ4obimiT73qVCW venue=raydium mc=32287543.3399055 reserve=11304.8257","ts":1796160170.6753414}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796160175.2497296}
