@@ -1134,3 +1134,9 @@
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796117626.204703}
 {"level":"INFO","msg":"STOP clean","ts":1796117651.208867}
 {"level":"INFO","msg":"START pid=2210 pending_followups=488 overdue=1 run_seconds=14400.0 data=/home/runner/work/young-coin-collector./young-coin-collector./data-wt (overdue ones run now, flagged late)","ts":1796117686.0759952}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 1, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 0, \"pump_events\": 0, \"run_log\": 1, \"wallet_events\": 0, \"watch_closed\": 0, \"watch_snapshots\": 0} pools_total=233990","ts":1796117687.1133287}
+{"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-12-01T09:33:16Z","ts":1796117707.1722102}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796117717.278775}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796117757.3100874}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796117807.3409185}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796117857.3748097}
