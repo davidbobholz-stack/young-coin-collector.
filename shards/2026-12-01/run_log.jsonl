@@ -640,3 +640,12 @@
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796102308.6193652}
 {"level":"INFO","msg":"CANDIDATE GROKTIMUS / SOL 3im15yhScpFFh2PU5nZDDCF1ZtDRLqTTvfzqNj3pMWVW venue=raydium-clmm age=4.19h mc=252993 ath=455761 tx24=4383 reserve=35953.2454 src=watch_refresh","ts":1796102349.000117}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796102353.6454215}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 1, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 2, \"pools_seen\": 24, \"pump_events\": 96, \"run_log\": 7, \"wallet_events\": 10, \"watch_closed\": 21, \"watch_snapshots\": 235} pools_total=229248","ts":1796102384.9949248}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Musk / SOL 4YfhT9MxcuQNqgAcjwy4hGTX4gmKwooW4mQBihg94xXH venue=pumpswap mc=5160279210.82056 reserve=1746.1451","ts":1796102390.4919484}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796102400.0218904}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796102455.0410528}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796102505.0631514}
+{"level":"WARN","msg":"new_pools /new_pools?page=11 -> 401","ts":1796102540.11487}
+{"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-12-01T05:14:57Z)","ts":1796102540.1150498}
+{"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-12-01T05:18:43Z","ts":1796102540.1152117}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796102550.801411}
