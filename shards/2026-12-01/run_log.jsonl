@@ -2398,3 +2398,8 @@
 {"level":"WARN","msg":"429 on ohlcv_1m; backoff 30s","ts":1796155151.6192925}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796155196.6639805}
 {"level":"INFO","msg":"CANDIDATE CLAUDIA / SOL FxT4qGwquM7wwxCec35YQ4kssx7iyr11d6yNVpJGvYwG venue=pumpswap age=1.30h mc=447237 ath=447237 tx24=8406 reserve=55064.6777 src=trending_5m","ts":1796155226.7324176}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 1, \"downtime\": 0, \"followup_results\": 4, \"ohlcv\": 322, \"pool_swaps\": 0, \"pools_seen\": 68, \"pump_events\": 97, \"run_log\": 9, \"wallet_events\": 6, \"watch_closed\": 8, \"watch_snapshots\": 34} pools_total=249749","ts":1796155233.3926644}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796155246.7304428}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796155296.771885}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796155359.2327356}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796155404.2769773}
