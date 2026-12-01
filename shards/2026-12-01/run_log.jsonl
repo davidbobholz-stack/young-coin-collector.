@@ -703,3 +703,10 @@
 {"level":"WARN","msg":"429 on ohlcv_5m; backoff 30s","ts":1796104119.7621937}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796104164.7897575}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796104209.809113}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 90, \"pool_swaps\": 0, \"pools_seen\": 171, \"pump_events\": 62, \"run_log\": 8, \"wallet_events\": 0, \"watch_closed\": 13, \"watch_snapshots\": 17} pools_total=229970","ts":1796104241.115193}
+{"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-12-01T05:48:06Z","ts":1796104251.13991}
+{"level":"WARN","msg":"429 on ohlcv_1m; backoff 30s","ts":1796104266.963001}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796104316.9859083}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Pikachu / SOL 9Kq2UT6Gz4Gb4XPSB7r9FwP9QYHU2eXDLSLyomMaswLe venue=pumpswap mc=952260595.3 reserve=0.002201994567","ts":1796104357.034233}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796104367.0047414}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796104417.0260122}
