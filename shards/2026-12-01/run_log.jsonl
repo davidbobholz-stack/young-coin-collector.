@@ -2121,3 +2121,9 @@
 {"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-12-01T17:35:51Z","ts":1796146682.5435836}
 {"level":"INFO","msg":"CANDIDATE TOR / SOL 3U6bg74KjnzmLhRep2wF6avQo37X8TuZUR3Au5tVaFYb venue=pumpswap age=0.78h mc=1078744 ath=1105214 tx24=24416 reserve=43265.7659 src=trending_5m","ts":1796146722.8856285}
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796146737.866508}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 1, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 2, \"pools_seen\": 126, \"pump_events\": 54, \"run_log\": 8, \"wallet_events\": 0, \"watch_closed\": 6, \"watch_snapshots\": 42} pools_total=246231","ts":1796146769.3898528}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796146794.4376829}
+{"level":"INFO","msg":"LOGGED reserve_below_20k NVDA / EMMA 47iCaLviZ98GELqcauyy57W8dnEm74QEW7jCEuGNmesn venue=raydium mc=2753997.22224682 reserve=13282.9195","ts":1796146829.565446}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796146844.4827313}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796146889.5356715}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796146934.5916786}
