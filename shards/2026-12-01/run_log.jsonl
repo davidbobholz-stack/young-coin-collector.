@@ -2659,3 +2659,9 @@
 {"level":"INFO","msg":"new_pools pages=10 reached_prev=1 newest=2026-12-01T22:00:55Z","ts":1796162615.879228}
 {"level":"WARN","msg":"429 on ohlcv_1m; backoff 30s","ts":1796162637.550252}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796162695.2120042}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 225, \"pool_swaps\": 0, \"pools_seen\": 119, \"pump_events\": 83, \"run_log\": 6, \"wallet_events\": 1, \"watch_closed\": 18, \"watch_snapshots\": 15} pools_total=252847","ts":1796162727.3990662}
+{"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-12-01T22:03:10Z","ts":1796162732.4498494}
+{"level":"WARN","msg":"429 on ohlcv_1m; backoff 30s","ts":1796162755.398251}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796162814.9164615}
+{"level":"INFO","msg":"LOGGED reserve_below_20k JUSTICEFOR / SOL Bv581F3jdp36b7Xt7vxoYfJBAtGayirvxe8XGPViZJJJ venue=pumpswap mc=466730.6796 reserve=0.1392","ts":1796162845.5702152}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796162867.6489017}
