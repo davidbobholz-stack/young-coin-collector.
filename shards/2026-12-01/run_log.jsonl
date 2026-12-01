@@ -848,3 +848,9 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796108742.115627}
 {"level":"INFO","msg":"new_pools pages=3 reached_prev=1 newest=2026-12-01T07:04:46Z","ts":1796108777.138635}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796108840.0735605}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 2, \"pools_seen\": 37, \"pump_events\": 25, \"run_log\": 5, \"wallet_events\": 4, \"watch_closed\": 13, \"watch_snapshots\": 164} pools_total=231355","ts":1796108871.3262262}
+{"level":"INFO","msg":"CANDIDATE KRUSTY / SOL 9XeL2MXYgi7rLAxVMgyCe8oX9aw1T2TsH3wGVXCyv5pS venue=meteora-damm-v2 age=0.52h mc=2351659 ath=2351659 tx24=2921 reserve=20375.5691 src=trending_5m","ts":1796108881.3521807}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796108891.3457716}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796108936.366861}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796108986.3868902}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796109038.3596735}
