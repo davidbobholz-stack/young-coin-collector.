@@ -1865,3 +1865,10 @@
 {"level":"INFO","msg":"LOGGED reserve_below_20k Bonk / DOG 3LW4JwBSYDjV8BJuXdiT2DS6rkTAw2XMhkDALemWCpjk venue=raydium mc=192401801.889981 reserve=4824.5839","ts":1796139115.2613375}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796139160.1706688}
 {"level":"INFO","msg":"new_pools pages=7 reached_prev=1 newest=2026-12-01T15:29:58Z","ts":1796139210.3012013}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 91, \"pump_events\": 91, \"run_log\": 5, \"wallet_events\": 0, \"watch_closed\": 14, \"watch_snapshots\": 106} pools_total=242751","ts":1796139235.7005312}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796139240.7461843}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796139296.0431268}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796139366.081913}
+{"level":"WARN","msg":"new_pools /new_pools?page=11 -> 401","ts":1796139411.1751018}
+{"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-12-01T15:29:58Z)","ts":1796139411.1752274}
+{"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-12-01T15:34:44Z","ts":1796139411.1753137}
