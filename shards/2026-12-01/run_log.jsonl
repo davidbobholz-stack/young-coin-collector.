@@ -1439,3 +1439,10 @@
 {"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-12-01T12:04:22Z","ts":1796126859.0806818}
 {"level":"WARN","msg":"429 on ohlcv_1m; backoff 30s","ts":1796126874.033355}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796126924.0721796}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 1346, \"pool_swaps\": 0, \"pools_seen\": 139, \"pump_events\": 74, \"run_log\": 8, \"wallet_events\": 0, \"watch_closed\": 14, \"watch_snapshots\": 14} pools_total=237018","ts":1796126955.4743304}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796126970.5045679}
+{"level":"INFO","msg":"new_pools pages=9 reached_prev=1 newest=2026-12-01T12:07:25Z","ts":1796127010.578795}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796127017.3967116}
+{"level":"INFO","msg":"CANDIDATE XTEN / SOL 4tm9bBHZQ6ZxhsYu8dQ45DCFqSw67eJpYuBpaJALJnBL venue=pumpswap age=2.11h mc=474328 ath=474328 tx24=30939 reserve=202874.088 src=trending_5m","ts":1796127047.4429407}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796127057.4309497}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796127107.463036}
