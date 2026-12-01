@@ -2697,3 +2697,9 @@
 {"level":"INFO","msg":"LOGGED reserve_below_20k HIGGSFIELD / SOL AgeTCsCUHLA5StnfFunWxod5qGoCwoVaB7WeX6bEWSsu venue=meteora-dlmm-pro mc=431725.494690144 reserve=2725.4605","ts":1796163637.6509106}
 {"level":"INFO","msg":"LOGGED reserve_below_20k HOOD / SOL 2LyZ13HGqe6GWAkVTNpyanVt8oqFDUqQupQe9kThhUgK venue=pumpswap mc=452537.283 reserve=137.8672","ts":1796163642.9424562}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796163657.9723759}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 109, \"pump_events\": 132, \"run_log\": 11, \"wallet_events\": 0, \"watch_closed\": 14, \"watch_snapshots\": 108} pools_total=253257","ts":1796163689.7242844}
+{"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-12-01T22:19:29Z","ts":1796163704.7803957}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796163714.7683156}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796163779.423495}
+{"level":"INFO","msg":"new_pools pages=2 reached_prev=1 newest=2026-12-01T22:21:39Z","ts":1796163819.47135}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796163852.717823}
