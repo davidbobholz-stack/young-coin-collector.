@@ -2232,3 +2232,11 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796239062.1135159}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796239107.156746}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796239152.1990378}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 2, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 88, \"pump_events\": 0, \"run_log\": 8, \"wallet_events\": 0, \"watch_closed\": 20, \"watch_snapshots\": 3} pools_total=282358","ts":1796239183.548677}
+{"level":"INFO","msg":"new_pools pages=10 reached_prev=1 newest=2026-12-02T19:16:48Z","ts":1796239193.60756}
+{"level":"WARN","msg":"429 on multi_followup; backoff 30s","ts":1796239198.5945227}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796239248.6728084}
+{"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-12-02T19:19:28Z","ts":1796239288.7210004}
+{"level":"INFO","msg":"CANDIDATE BUFFETT / SOL 8FZVQu5jYrabYWYmuJWfUuAb97SftdjMyxMWxAndZdeZ venue=pumpswap age=2.24h mc=1552366 ath=1552366 tx24=48578 reserve=93474.0542 src=trending_5m","ts":1796239293.718416}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796239298.7173548}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796239343.7675679}
