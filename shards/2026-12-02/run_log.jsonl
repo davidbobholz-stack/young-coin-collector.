@@ -856,3 +856,12 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796196251.4011867}
 {"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-12-02T07:23:36Z","ts":1796196291.4201825}
 {"level":"WARN","msg":"429 on ohlcv_5m; backoff 30s","ts":1796196296.4203088}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 1, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 1, \"pools_seen\": 71, \"pump_events\": 48, \"run_log\": 8, \"wallet_events\": 0, \"watch_closed\": 10, \"watch_snapshots\": 136} pools_total=265846","ts":1796196328.519815}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796196348.535013}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796196401.817322}
+{"level":"INFO","msg":"new_pools pages=3 reached_prev=1 newest=2026-12-02T07:25:41Z","ts":1796196431.8424146}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Warren / SOL AbEW6P2kGzT95nC1dKjT82R9MrrPHWRPpVotD5SNBx1S venue=orca mc=2724217.3035 reserve=56.0128","ts":1796196437.1906216}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796196446.8332832}
+{"level":"INFO","msg":"CANDIDATE VIDA / SOL 9b2yh8LchepoBTpTLxM4oxUhKY82hhRYm4qkcD8WRBNR venue=pumpswap age=9.07h mc=530738406 ath=530738406 tx24=2644 reserve=1645450.9652 src=trending_5m","ts":1796196497.679782}
+{"level":"INFO","msg":"CANDIDATE BUFFETTCOI / SOL 7dhYvRaj6fBS2upzmEhpdq49oguiwmsZ4pfnmvTUNsmB venue=pumpswap age=5.48h mc=416384 ath=416384 tx24=45806 reserve=195229.8483 src=trending_5m","ts":1796196502.6768599}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796196507.671918}
