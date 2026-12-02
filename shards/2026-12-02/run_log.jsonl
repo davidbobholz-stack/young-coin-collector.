@@ -1770,3 +1770,9 @@
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796225471.269151}
 {"level":"INFO","msg":"LOGGED reserve_below_20k Jellykit / SOL G4uhCYw4XTAKriaMgUg57oLVeQM3Z6SN34e7c8HrL6nr venue=orca mc=628796.140518943 reserve=107.7539","ts":1796225501.7303035}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796225518.7298343}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 1, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 84, \"pump_events\": 0, \"run_log\": 9, \"wallet_events\": 13, \"watch_closed\": 14, \"watch_snapshots\": 96} pools_total=276264","ts":1796225550.076234}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796225575.0942342}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796225625.1128316}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796225670.1476343}
+{"level":"INFO","msg":"new_pools pages=8 reached_prev=1 newest=2026-12-02T15:32:13Z","ts":1796225700.1755505}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796225715.166906}
