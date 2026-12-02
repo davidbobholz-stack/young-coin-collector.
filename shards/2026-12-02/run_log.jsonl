@@ -1050,3 +1050,8 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796203495.2432299}
 {"level":"INFO","msg":"new_pools pages=7 reached_prev=1 newest=2026-12-02T09:23:46Z","ts":1796203535.2711663}
 {"level":"INFO","msg":"LOGGED reserve_below_20k MONTRA / SOL 9FzFAT8M2PRk2Nn2rTNAMmdZSAwzBjbGTF8kH9xdraNk venue=pumpswap mc=5917692455.0 reserve=0.00148418209457109","ts":1796203553.0250008}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 122, \"pump_events\": 0, \"run_log\": 9, \"wallet_events\": 0, \"watch_closed\": 12, \"watch_snapshots\": 93} pools_total=268295","ts":1796203563.6154222}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796203582.6861591}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796203644.5987365}
+{"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-12-02T09:25:10Z","ts":1796203679.6199021}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796203703.1609313}
