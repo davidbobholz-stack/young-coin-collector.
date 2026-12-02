@@ -1489,3 +1489,10 @@
 {"level":"INFO","msg":"new_pools pages=3 reached_prev=1 newest=2026-12-02T13:08:49Z","ts":1796217005.321557}
 {"level":"WARN","msg":"429 on multi_followup; backoff 30s","ts":1796217010.3225443}
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796217055.3571498}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 2, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 53, \"pump_events\": 0, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 16, \"watch_snapshots\": 117} pools_total=272780","ts":1796217086.810451}
+{"level":"INFO","msg":"CANDIDATE USOI / SOL DSkWF4icjrvdCQGNYzbuEPQmBXHng9hHZLfhFMoiC31V venue=pumpswap age=14.31h mc=5846308 ath=5846308 tx24=1073 reserve=171721.8313 src=watch_refresh","ts":1796217087.0133355}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796217106.8399494}
+{"level":"INFO","msg":"CANDIDATE BPROP / SOL GyjYmTgwN2Wsbuq3jUXeLSVv3DsXJmr2kznqVbR8Ug6e venue=raydium age=0.51h mc=235468 ath=425487 tx24=5396 reserve=36337.4658 src=trending_1h","ts":1796217146.9680498}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796217156.872606}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796217201.9034402}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796217246.9295015}
