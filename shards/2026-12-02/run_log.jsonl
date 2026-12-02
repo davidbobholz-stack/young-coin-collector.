@@ -2728,3 +2728,10 @@
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796252860.1857355}
 {"level":"INFO","msg":"LOGGED reserve_below_20k Warren / USDC 6Tbge4HHCkwbsJRKaLNiXCM9quKWPv97v4GLB35j7xRB venue=meteora-dlmm-pro mc=583629.46404 reserve=6.6655","ts":1796252906.7570858}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796252921.9399524}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 2, \"ohlcv\": 27, \"pool_swaps\": 0, \"pools_seen\": 102, \"pump_events\": 0, \"run_log\": 7, \"wallet_events\": 7, \"watch_closed\": 13, \"watch_snapshots\": 124} pools_total=288634","ts":1796252953.5099206}
+{"level":"INFO","msg":"LOGGED reserve_below_20k BEL-0 / SOL DE7UsWaHk5ikJZHUF3Ttc24NYR431GQTsb3PDz8wHfMu venue=pumpswap mc=1347977965.42863 reserve=0.0072","ts":1796252963.7323222}
+{"level":"INFO","msg":"CANDIDATE ConConAI / SOL BB2rmMbM2Gu2WjQWHWx2xCWzXi8dEnVCuiqHf5XqB5E1 venue=pumpswap age=11.04h mc=2260990 ath=2260990 tx24=2804 reserve=104826.0729 src=watch_refresh","ts":1796252971.0207112}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796252980.3350618}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796253027.382089}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796253072.4458756}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796253117.511366}
