@@ -1290,3 +1290,10 @@
 {"level":"INFO","msg":"new_pools pages=3 reached_prev=1 newest=2026-12-02T11:31:55Z","ts":1796211211.1803937}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796211226.1797128}
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796211276.2115495}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 43, \"pump_events\": 0, \"run_log\": 7, \"wallet_events\": 0, \"watch_closed\": 6, \"watch_snapshots\": 168} pools_total=270790","ts":1796211307.6821523}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796211322.7163112}
+{"level":"INFO","msg":"new_pools pages=3 reached_prev=1 newest=2026-12-02T11:34:49Z","ts":1796211362.7546372}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796211367.7415316}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796211417.7718537}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Warren / FUSE3 BQj2EAiCB55Bz1hKUesV2YXoMZ3oZnPjZbijjGaEs52W venue=meteora-damm-v2 mc=689858.40903 reserve=53.0256","ts":1796211452.927798}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796211467.8080175}
