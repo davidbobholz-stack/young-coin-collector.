@@ -819,3 +819,12 @@
 {"level":"INFO","msg":"LOGGED reserve_below_20k \u80a1\u795e\u5df4\u83f2\u7279 / SOL F4FcCujNawkXXotvTfLYjZskPWMz9WqpPoadn8R89crf venue=meteora-damm-v2 mc=24646312.5546463 reserve=9.553322674e-05","ts":1796195272.9649994}
 {"level":"WARN","msg":"429 on multi_followup; backoff 30s","ts":1796195277.6079118}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796195327.6261911}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 120, \"pump_events\": 50, \"run_log\": 7, \"wallet_events\": 0, \"watch_closed\": 13, \"watch_snapshots\": 142} pools_total=265517","ts":1796195359.2868688}
+{"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-12-02T07:07:34Z","ts":1796195364.3097153}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796195379.3062727}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796195424.3247988}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796195469.3434181}
+{"level":"INFO","msg":"new_pools pages=3 reached_prev=1 newest=2026-12-02T07:09:47Z","ts":1796195504.3674448}
+{"level":"INFO","msg":"LOGGED reserve_below_20k \u5df4\u83f2\u7279 / SOL EE9PLki8htWSmSuDWJoEi31bSVURsUaop1cQBGxihb5e venue=pumpswap mc=30385156.07 reserve=9.462884629e-05","ts":1796195509.7045066}
+{"level":"INFO","msg":"LOGGED reserve_below_20k \u81f4\u656c\u5df4\u83f2\u7279 / SOL 7HXAFvpDjntscssVsVoQoaFhaKRF1Z6YbUQv326ninvr venue=meteora-damm-v2 mc=84340994.81 reserve=0.0001530218496","ts":1796195514.4861422}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796195519.3762026}
