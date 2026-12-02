@@ -453,3 +453,10 @@
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796183169.068175}
 {"level":"INFO","msg":"LOGGED reserve_below_20k Warren / USDC 7TgQvvB3TA84qJajmfQepSr8SAaBHtvgXnGc53hhsoQh venue=meteora mc=1925374.70097 reserve=18627.2404","ts":1796183199.1800523}
 {"level":"INFO","msg":"LOGGED reserve_below_20k Warren / SOL 4y4YYvYM2g5ELJHgFByNU1kYMUxHympYW2pGUBDCF2ft venue=raydium-clmm mc=1921410.86886 reserve=1924.6606","ts":1796183204.4071705}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 570, \"pool_swaps\": 1, \"pools_seen\": 53, \"pump_events\": 34, \"run_log\": 7, \"wallet_events\": 0, \"watch_closed\": 12, \"watch_snapshots\": 55} pools_total=261337","ts":1796183216.0978522}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796183219.0877688}
+{"level":"INFO","msg":"CANDIDATE Warren / SOL GGRC7epA7tiYrQZ8wbvUcmbTdSW8npbaFxyJDY4bxQbA venue=raydium-clmm age=1.90h mc=252816 ath=502104 tx24=2072 reserve=34668.2993 src=trending_5m","ts":1796183264.4801016}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796183274.1104796}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796183324.1260502}
+{"level":"INFO","msg":"CANDIDATE BUFFETT / SOL CP9AJZjQ2t6bREsgmLEW4Gh1kN1bDWBG7AtFwjoPnQ5p venue=pumpswap age=1.53h mc=695022 ath=695022 tx24=6678 reserve=25893.3991 src=trending_1h","ts":1796183364.4622562}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796183369.1545553}
