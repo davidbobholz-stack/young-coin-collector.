@@ -648,3 +648,9 @@
 {"level":"INFO","msg":"new_pools pages=10 reached_prev=1 newest=2026-12-02T05:37:25Z","ts":1796190022.695058}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796190027.6851692}
 {"level":"WARN","msg":"429 on trending; backoff 60s","ts":1796190057.7037313}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 2, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 122, \"pump_events\": 49, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 14, \"watch_snapshots\": 8} pools_total=263984","ts":1796190119.1838088}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Warren / SOL tFcrzSURur2txDxpcHR3XwARQLELXttF8ryVLXbJieL venue=pumpswap mc=407029.0751 reserve=0.00023553836834884","ts":1796190119.2105863}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796190149.2038279}
+{"level":"WARN","msg":"429 on trending; backoff 60s","ts":1796190179.222299}
+{"level":"INFO","msg":"CANDIDATE FI / SOL FuFv6UWjdK22qv1q2WHVh8Ww3QVBEX18wi8qbTUecdgH venue=raydium-clmm age=1.79h mc=460328 ath=460328 tx24=1935 reserve=48015.4255 src=trending_5m","ts":1796190249.2736926}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796190269.2397144}
