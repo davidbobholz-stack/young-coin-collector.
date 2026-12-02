@@ -641,3 +641,4 @@
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796189779.0755067}
 {"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 8, \"pool_swaps\": 3, \"pools_seen\": 33, \"pump_events\": 38, \"run_log\": 4, \"wallet_events\": 1, \"watch_closed\": 16, \"watch_snapshots\": 118} pools_total=263862","ts":1796189810.656247}
 {"level":"INFO","msg":"STOP clean","ts":1796189845.314664}
+{"level":"INFO","msg":"START pid=2308 pending_followups=467 overdue=4 run_seconds=14400.0 data=/home/runner/work/young-coin-collector./young-coin-collector./data-wt (overdue ones run now, flagged late)","ts":1796189881.4565115}
