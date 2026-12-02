@@ -319,3 +319,9 @@
 {"level":"INFO","msg":"new_pools pages=3 reached_prev=1 newest=2026-12-02T02:32:45Z","ts":1796178870.322665}
 {"level":"INFO","msg":"LOGGED reserve_below_20k CATE / SOL CXDXCpdHPc6x6j5xLhRqWb6ihfHTKzaAmqhuodA9BfRL venue=meteora-dlmm-pro mc=20875938.1483579 reserve=500.8863","ts":1796178875.7147384}
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796178908.3690608}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 2, \"ohlcv\": 0, \"pool_swaps\": 1, \"pools_seen\": 43, \"pump_events\": 62, \"run_log\": 5, \"wallet_events\": 0, \"watch_closed\": 7, \"watch_snapshots\": 149} pools_total=259714","ts":1796178967.9394388}
+{"level":"INFO","msg":"CANDIDATE ABR / SOL 67Tdjw9rpWUiYvU8Jxv5fHvDXEwr5EVbbonwkYfgtx8C venue=pumpswap age=11.85h mc=482321 ath=275630557 tx24=2062 reserve=48517.8682 src=watch_refresh","ts":1796178974.0635228}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796178983.6474288}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796179044.7507606}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796179094.7722158}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796179139.7955317}
