@@ -1297,3 +1297,10 @@
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796211417.7718537}
 {"level":"INFO","msg":"LOGGED reserve_below_20k Warren / FUSE3 BQj2EAiCB55Bz1hKUesV2YXoMZ3oZnPjZbijjGaEs52W venue=meteora-damm-v2 mc=689858.40903 reserve=53.0256","ts":1796211452.927798}
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796211467.8080175}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 2, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 51, \"pump_events\": 0, \"run_log\": 7, \"wallet_events\": 0, \"watch_closed\": 12, \"watch_snapshots\": 143} pools_total=270841","ts":1796211499.2690752}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796211519.3005955}
+{"level":"INFO","msg":"new_pools pages=3 reached_prev=1 newest=2026-12-02T11:37:17Z","ts":1796211549.3386}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796211564.3284314}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796211609.3543746}
+{"level":"INFO","msg":"CANDIDATE USFF / SOL C2BH9i5RfRewWuPEd579r2YYXN9vJCbvM2fNs4VzYKuc venue=pumpswap age=3.13h mc=34807486 ath=34807486 tx24=1922 reserve=420022.8117 src=trending_5m","ts":1796211654.6626294}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796211659.3824558}
