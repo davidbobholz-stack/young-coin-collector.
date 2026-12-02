@@ -423,3 +423,7 @@
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796182099.6849508}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796182177.2022128}
 {"level":"INFO","msg":"new_pools pages=3 reached_prev=1 newest=2026-12-02T03:28:53Z","ts":1796182207.2969503}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 2, \"pools_seen\": 113, \"pump_events\": 53, \"run_log\": 5, \"wallet_events\": 0, \"watch_closed\": 15, \"watch_snapshots\": 138} pools_total=260952","ts":1796182239.5237353}
+{"level":"INFO","msg":"CANDIDATE UODF / USDC 2WvEYLksTq8AjxFWJhYNpfgjVT77mhwPp8gMh8QkXoe8 venue=raydium-clmm age=4.38h mc=32168893 ath=32242336 tx24=1008 reserve=32199000.6161 src=watch_refresh","ts":1796182279.3659987}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796182328.965993}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796182378.9911306}
