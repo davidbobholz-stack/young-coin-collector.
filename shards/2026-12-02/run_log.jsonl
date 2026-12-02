@@ -2773,3 +2773,14 @@
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796253989.8038738}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796254050.2738183}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796254099.989999}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 40, \"pump_events\": 0, \"run_log\": 7, \"wallet_events\": 0, \"watch_closed\": 16, \"watch_snapshots\": 258} pools_total=289141","ts":1796254131.5759318}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796254146.6401715}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796254196.7058892}
+{"level":"WARN","msg":"new_pools /new_pools?page=11 -> 401","ts":1796254232.2020118}
+{"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-12-02T23:21:40Z)","ts":1796254232.2021852}
+{"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-12-02T23:27:55Z","ts":1796254232.2023478}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796254255.6118848}
+{"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-12-02T23:29:31Z","ts":1796254290.6917837}
+{"level":"INFO","msg":"CANDIDATE SPCXx / USDC DJHsH1tkdo4LKgoxptBy61dQoyCTSB4hwRwvzVXSY77a venue=meteora age=0.54h mc=82464216 ath=83112900 tx24=1115 reserve=101782.5061 src=trending_5m","ts":1796254309.7105222}
+{"level":"INFO","msg":"LOGGED reserve_below_20k STONK / SOL 31yTUB4NPC2HyuSSqa9CVkHtrdCFYqLrXfXXUjfbkKg3 venue=meteora-dlmm-pro mc=46249943.1926507 reserve=2826.0732","ts":1796254309.7109706}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796254314.6254418}
