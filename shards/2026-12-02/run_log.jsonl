@@ -382,3 +382,8 @@
 {"level":"INFO","msg":"new_pools pages=3 reached_prev=1 newest=2026-12-02T03:04:56Z","ts":1796180801.1038516}
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796180819.7290158}
 {"level":"INFO","msg":"LOGGED reserve_below_20k MarsCoin / SOL GdYQ1S9QM9yXY1ZarSzBVTQRAbNFu3FVaHC35KjNfTwj venue=pumpswap mc=237154.136 reserve=4.846616877e-06","ts":1796180859.9752662}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 1, \"pools_seen\": 60, \"pump_events\": 72, \"run_log\": 9, \"wallet_events\": 0, \"watch_closed\": 9, \"watch_snapshots\": 88} pools_total=260401","ts":1796180876.0460584}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796180891.7031016}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796180947.88505}
+{"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-12-02T03:07:59Z","ts":1796180977.905248}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796181008.8040447}
