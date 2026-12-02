@@ -735,3 +735,11 @@
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796192876.146506}
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796192926.1632829}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796192976.1794062}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 1, \"pools_seen\": 48, \"pump_events\": 63, \"run_log\": 7, \"wallet_events\": 5, \"watch_closed\": 13, \"watch_snapshots\": 273} pools_total=264724","ts":1796193007.6981857}
+{"level":"INFO","msg":"LOGGED reserve_below_20k WARRENCURR / SOL 63Vm5VUz4Lu6WRX72MWMoVzuyKkP91BmnbCo3CaQtnbw venue=pumpswap mc=512636.160631817 reserve=0.3256","ts":1796193012.865996}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796193022.8202567}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796193067.8370874}
+{"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-12-02T06:29:35Z","ts":1796193097.8620584}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796193117.8592618}
+{"level":"INFO","msg":"CANDIDATE LAURA / SOL GLAPp3siaYpoHSuQmseDhRr6qevJUcC5M3mx6jMr2fMe venue=pumpswap age=1.93h mc=311415 ath=408323 tx24=7670 reserve=40758.6742 src=trending_5m","ts":1796193162.9068928}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796193167.8777142}
