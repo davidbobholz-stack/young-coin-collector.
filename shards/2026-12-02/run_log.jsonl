@@ -1360,3 +1360,11 @@
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796213289.7411602}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796213339.7698438}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796213394.8001251}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 65, \"pump_events\": 0, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 15, \"watch_snapshots\": 207} pools_total=271466","ts":1796213426.282468}
+{"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-12-02T12:08:59Z","ts":1796213436.3442066}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796213446.3112838}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Jellykit / SOL 4KWADXLkZVqkATNRhCRjMVkkTug2K8dC6SS7xidftJK9 venue=meteora-dlmm-pro mc=1178181.26484329 reserve=34.3029","ts":1796213476.8158998}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796213496.3373747}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796213541.3702888}
+{"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-12-02T12:11:29Z","ts":1796213581.4006884}
+{"level":"WARN","msg":"429 on multi_followup; backoff 30s","ts":1796213586.3943331}
