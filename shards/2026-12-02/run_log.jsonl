@@ -885,3 +885,9 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796197200.7425823}
 {"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-12-02T07:38:54Z","ts":1796197235.7602148}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796197268.9685392}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 69, \"pump_events\": 46, \"run_log\": 5, \"wallet_events\": 4, \"watch_closed\": 10, \"watch_snapshots\": 136} pools_total=266185","ts":1796197305.6551433}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796197318.9903853}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796197374.0048866}
+{"level":"INFO","msg":"CANDIDATE Warren / SOL Cp9AUKV2SbpMDTcLiFEfrYWDMdSnrYyTsR29YSe54Vs4 venue=pumpswap age=2.00h mc=1230016 ath=1230016 tx24=27175 reserve=49001.097 src=trending_1h","ts":1796197409.0281518}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796197424.0309024}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796197469.048365}
