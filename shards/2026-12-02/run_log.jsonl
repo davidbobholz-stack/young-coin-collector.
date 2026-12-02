@@ -162,3 +162,9 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796174004.0608735}
 {"level":"INFO","msg":"new_pools pages=8 reached_prev=1 newest=2026-12-02T01:11:41Z","ts":1796174039.1250176}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796174052.0832653}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 1, \"pools_seen\": 129, \"pump_events\": 101, \"run_log\": 9, \"wallet_events\": 0, \"watch_closed\": 15, \"watch_snapshots\": 82} pools_total=257809","ts":1796174083.5639575}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796174108.6084523}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796174158.6533866}
+{"level":"INFO","msg":"new_pools pages=9 reached_prev=1 newest=2026-12-02T01:14:00Z","ts":1796174193.7009747}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Putin / SOL 2dmGUmVuRiX4fy6TYonuC1jZtNr9ExLsgC9CE2fj5TH7 venue=pumpswap mc=5223396.517 reserve=0.0073","ts":1796174228.8147023}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796174249.7544653}
