@@ -1178,3 +1178,10 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796207928.3284626}
 {"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-12-02T10:37:28Z","ts":1796207973.362989}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796207978.3588135}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 3, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 77, \"pump_events\": 0, \"run_log\": 7, \"wallet_events\": 3, \"watch_closed\": 6, \"watch_snapshots\": 197} pools_total=269748","ts":1796208009.8773649}
+{"level":"INFO","msg":"CANDIDATE Jellykit / SOL D7DPzy1DjHdHzMN57Kcu3WDu2zT37ffTUdmT7KxApRrA venue=meteora age=1.17h mc=854876 ath=854876 tx24=2625 reserve=51681.4415 src=trending_5m","ts":1796208019.9381294}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796208024.903302}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796208069.9329643}
+{"level":"INFO","msg":"CANDIDATE Warren / SOL CNXGBH7Qic4yqz67aXgEh7MBuki73nKqW58NUhiAtY9Q venue=meteora age=7.80h mc=784276 ath=784276 tx24=3295 reserve=20809.8421 src=trending_5m","ts":1796208110.7381697}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796208119.9606462}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796208174.984904}
