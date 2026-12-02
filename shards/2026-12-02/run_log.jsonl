@@ -812,3 +812,10 @@
 {"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-12-02T07:01:53Z","ts":1796195071.0525641}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796195086.0393014}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796195136.0618947}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 61, \"pump_events\": 56, \"run_log\": 7, \"wallet_events\": 2, \"watch_closed\": 13, \"watch_snapshots\": 272} pools_total=265397","ts":1796195167.5397253}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796195182.5586119}
+{"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-12-02T07:05:07Z","ts":1796195217.6156356}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796195227.590623}
+{"level":"INFO","msg":"LOGGED reserve_below_20k \u80a1\u795e\u5df4\u83f2\u7279 / SOL F4FcCujNawkXXotvTfLYjZskPWMz9WqpPoadn8R89crf venue=meteora-damm-v2 mc=24646312.5546463 reserve=9.553322674e-05","ts":1796195272.9649994}
+{"level":"WARN","msg":"429 on multi_followup; backoff 30s","ts":1796195277.6079118}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796195327.6261911}
