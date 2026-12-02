@@ -33,3 +33,14 @@
 {"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-12-02T00:11:20Z","ts":1796170472.8375123}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796170506.9351141}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796170556.9782386}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 122, \"pump_events\": 50, \"run_log\": 8, \"wallet_events\": 0, \"watch_closed\": 9, \"watch_snapshots\": 21} pools_total=256199","ts":1796170588.4545047}
+{"level":"WARN","msg":"new_pools /new_pools?page=11 -> 401","ts":1796170598.687296}
+{"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-12-02T00:11:20Z)","ts":1796170598.687432}
+{"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-12-02T00:14:25Z","ts":1796170598.687544}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796170608.4949343}
+{"level":"INFO","msg":"CANDIDATE GOAT / SOL 2wMHjwdhnSxnaozXZaCWfyfvD2cQnaTj9HXQ6jNSSoTP venue=pumpswap age=0.75h mc=450107 ath=450107 tx24=14272 reserve=55730.6864 src=trending_5m","ts":1796170638.6295853}
+{"level":"INFO","msg":"LOGGED reserve_below_20k BUFFETT / SOL EysYp36o4q1Qvf4bsYJ5mPERrxdh43Rj9kw74hsBJqx4 venue=pumpswap mc=655495.073774464 reserve=16586.098","ts":1796170653.56615}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796170658.5371673}
+{"level":"INFO","msg":"CANDIDATE Warren / SOL 4jzzmMLGG7Lnz9WpM6UrKqpqxyVzXSW1VJEByjVH1aXH venue=pumpswap age=0.81h mc=5823995 ath=5823995 tx24=1646 reserve=171549.3627 src=trending_1h","ts":1796170698.6218503}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796170703.5799344}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796170748.6200721}
