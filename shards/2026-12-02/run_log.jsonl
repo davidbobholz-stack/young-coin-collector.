@@ -314,3 +314,8 @@
 {"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-12-02T02:27:51Z","ts":1796178637.236996}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796178704.1750908}
 {"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-12-02T02:30:55Z","ts":1796178739.2076075}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 2, \"pools_seen\": 113, \"pump_events\": 75, \"run_log\": 7, \"wallet_events\": 0, \"watch_closed\": 6, \"watch_snapshots\": 11} pools_total=259671","ts":1796178783.9196503}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796178840.2318203}
+{"level":"INFO","msg":"new_pools pages=3 reached_prev=1 newest=2026-12-02T02:32:45Z","ts":1796178870.322665}
+{"level":"INFO","msg":"LOGGED reserve_below_20k CATE / SOL CXDXCpdHPc6x6j5xLhRqWb6ihfHTKzaAmqhuodA9BfRL venue=meteora-dlmm-pro mc=20875938.1483579 reserve=500.8863","ts":1796178875.7147384}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796178908.3690608}
