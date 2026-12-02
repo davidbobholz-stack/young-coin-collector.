@@ -1387,3 +1387,14 @@
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796214126.2077243}
 {"level":"INFO","msg":"LOGGED reserve_below_20k \u5df4\u83f2\u7279 / SOL 7NVBXHhGTwcRGTs98JCMm7cZ1oafcpNFukPT5EtJavBV venue=pumpswap mc=195771436.584431 reserve=0.0145","ts":1796214161.6786876}
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796214176.232758}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 51, \"pump_events\": 0, \"run_log\": 8, \"wallet_events\": 0, \"watch_closed\": 16, \"watch_snapshots\": 143} pools_total=271786","ts":1796214207.7059932}
+{"level":"INFO","msg":"CANDIDATE OTF / SOL 5s4DkfSDqVDCumSZgqYVv3uY1njdnjXxsJ68yBt7Txwe venue=pumpswap age=11.81h mc=3100283 ath=3100283 tx24=1020 reserve=125389.8934 src=watch_refresh","ts":1796214213.208982}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Warren / SOL 1rYDXkJvi34KwjVbAGKj4YYYEJtYDPff68cxgxYLBbu venue=pumpswap mc=1236362.47211904 reserve=0.0073","ts":1796214213.2102108}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Jellykit / SOL EVAxRtvAS3BLLh8ZorVopRBUDrVvHw5CFC31PeXZ6pvY venue=meteora-dlmm-pro mc=1264573.09513864 reserve=1274.5801","ts":1796214218.14069}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Buffett / SOL 39aM1hTR8HqrfYg2xg9ZjqhQpNkQPNK2fdcQo8epkAJG venue=pumpswap mc=680171109.666967 reserve=0.000392053640491612","ts":1796214223.2110927}
+{"level":"INFO","msg":"LOGGED reserve_below_20k \u5df4\u83f2\u7279 / SOL 6e3TkM2BwUDmEGFH8qS6ifkyWPuKfpVpgB6CBf2URVe9 venue=pumpswap mc=332018456.554432 reserve=0.003112650639","ts":1796214223.2114713}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796214227.7364926}
+{"level":"INFO","msg":"new_pools pages=3 reached_prev=1 newest=2026-12-02T12:23:03Z","ts":1796214272.7810564}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796214277.768034}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796214322.8002758}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796214367.826902}
