@@ -2766,3 +2766,10 @@
 {"level":"INFO","msg":"CANDIDATE VIDA / SOL BX46tros75c1U3yJTWMbiMA5PhxmC2W9wwycCPaJ89oR venue=pumpswap age=15.13h mc=770131648 ath=770131648 tx24=4446 reserve=1958306.7585 src=watch_refresh","ts":1796253899.8075929}
 {"level":"INFO","msg":"new_pools pages=1 reached_prev=1 newest=2026-12-02T23:21:40Z","ts":1796253903.0580685}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796253908.0584972}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 2, \"downtime\": 0, \"followup_results\": 4, \"ohlcv\": 596, \"pool_swaps\": 0, \"pools_seen\": 105, \"pump_events\": 0, \"run_log\": 9, \"wallet_events\": 0, \"watch_closed\": 17, \"watch_snapshots\": 86} pools_total=289101","ts":1796253939.8485909}
+{"level":"INFO","msg":"LOGGED reserve_below_20k INUMAS / SOL HdYXFk1ZXWLAotfZYScR2B6EnEFQQd2LvnwG8L3YHx98 venue=pumpswap mc=600421.371088436 reserve=0.0071","ts":1796253966.4419878}
+{"level":"INFO","msg":"LOGGED reserve_below_20k \u5df4\u83f2\u7279 / SOL 74qYh3C8hVWCsb77TfCxGyg7hQDL976EM3RYgGMCU7Ea venue=pumpswap mc=4516927.33811659 reserve=0.8965","ts":1796253981.4086704}
+{"level":"INFO","msg":"LOGGED reserve_below_20k BPROP / SOL 6vnfgWDh7SSaxsiFZNi9WSEujMzErLX99q4Nqam21hUo venue=pumpswap mc=420615.800151729 reserve=0.0142","ts":1796253981.4092023}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796253989.8038738}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796254050.2738183}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796254099.989999}
