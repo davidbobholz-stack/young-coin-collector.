@@ -608,3 +608,7 @@
 {"level":"INFO","msg":"LOGGED reserve_below_20k BRK.Bx / USDC 411qosogNzsx5UoRMwSgfXZV8actjDbC29M8SpJjXZzw venue=orca mc=2572444.48270345 reserve=13982.4126","ts":1796188028.3753123}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796188038.3725848}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796188078.3922796}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 0, \"pump_events\": 51, \"run_log\": 5, \"wallet_events\": 0, \"watch_closed\": 19, \"watch_snapshots\": 26} pools_total=263206","ts":1796188167.1276753}
+{"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-12-02T05:06:54Z","ts":1796188182.1523466}
+{"level":"WARN","msg":"429 on ohlcv_1m; backoff 30s","ts":1796188197.9229774}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796188351.6253288}
