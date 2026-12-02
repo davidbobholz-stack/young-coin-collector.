@@ -1474,3 +1474,12 @@
 {"level":"WARN","msg":"429 on ohlcv_1m; backoff 30s","ts":1796216576.6252935}
 {"level":"WARN","msg":"429 on ohlcv_1m; backoff 30s","ts":1796216626.6625085}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796216676.689288}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 2, \"ohlcv\": 220, \"pool_swaps\": 0, \"pools_seen\": 81, \"pump_events\": 0, \"run_log\": 6, \"wallet_events\": 1, \"watch_closed\": 13, \"watch_snapshots\": 5} pools_total=272636","ts":1796216708.1931279}
+{"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-12-02T13:03:37Z","ts":1796216718.2322004}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796216723.2226562}
+{"level":"ERROR","msg":"aux feed error: AttributeError: 'NoneType' object has no attribute 'execute'","ts":1796216764.4214811}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796216768.260611}
+{"level":"INFO","msg":"CANDIDATE Warren / USDC 8NpTDy3JyNNhBrakbPn8Tu8P83kkYA82oKeUehh1ne4H venue=raydium-clmm age=5.41h mc=32209332 ath=32209332 tx24=1010 reserve=32066446.0175 src=watch_refresh","ts":1796216803.739737}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796216818.2902749}
+{"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-12-02T13:06:29Z","ts":1796216858.342243}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796216868.3183002}
