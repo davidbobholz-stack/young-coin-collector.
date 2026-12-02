@@ -2784,3 +2784,7 @@
 {"level":"INFO","msg":"CANDIDATE SPCXx / USDC DJHsH1tkdo4LKgoxptBy61dQoyCTSB4hwRwvzVXSY77a venue=meteora age=0.54h mc=82464216 ath=83112900 tx24=1115 reserve=101782.5061 src=trending_5m","ts":1796254309.7105222}
 {"level":"INFO","msg":"LOGGED reserve_below_20k STONK / SOL 31yTUB4NPC2HyuSSqa9CVkHtrdCFYqLrXfXXUjfbkKg3 venue=meteora-dlmm-pro mc=46249943.1926507 reserve=2826.0732","ts":1796254309.7109706}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796254314.6254418}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 1, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 145, \"pump_events\": 0, \"run_log\": 11, \"wallet_events\": 0, \"watch_closed\": 12, \"watch_snapshots\": 17} pools_total=289286","ts":1796254316.1613564}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796254366.2251952}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796254416.2895262}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796254465.4283926}
