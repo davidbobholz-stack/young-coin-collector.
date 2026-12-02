@@ -111,3 +111,11 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796172427.0473168}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796172477.0910418}
 {"level":"INFO","msg":"new_pools pages=10 reached_prev=1 newest=2026-12-02T00:45:55Z","ts":1796172522.1640444}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 1, \"pools_seen\": 129, \"pump_events\": 101, \"run_log\": 5, \"wallet_events\": 0, \"watch_closed\": 15, \"watch_snapshots\": 13} pools_total=257247","ts":1796172536.833294}
+{"level":"INFO","msg":"CANDIDATE CatBoy / SOL EvsNVnUzckXUndTwga3bDmKygQLbYDARAjHz6DikQp6b venue=pumpswap age=0.52h mc=473989 ath=540807 tx24=5957 reserve=49643.3857 src=trending_5m","ts":1796172541.8828723}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796172546.875066}
+{"level":"INFO","msg":"CANDIDATE BUFFETT / SOL Bn1GqMYadQJGL1e8AGhycarsiJGKni8tgdbzjDGvLzCE venue=meteora age=1.16h mc=727891 ath=951879 tx24=5783 reserve=21910.7283 src=trending_5m","ts":1796172592.2119517}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796172596.9181705}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796172647.067154}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Warren / SOL Gid2K2J9153mTxpq9H9Hby9tURi3DHtkbw8DBmn7aM9K venue=meteora-dlmm-pro mc=477397.68678 reserve=1253.4549","ts":1796172677.23329}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796172697.1432757}
