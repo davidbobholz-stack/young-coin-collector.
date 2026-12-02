@@ -1,20 +1,20 @@
 {
-  "candidates_total": 981,
+  "candidates_total": 982,
   "counts": {
-    "candidates": 0,
+    "candidates": 1,
     "downtime": 0,
-    "followup_results": 1,
-    "ohlcv": 40,
-    "pool_swaps": 0,
-    "pools_seen": 150,
+    "followup_results": 0,
+    "ohlcv": 0,
+    "pool_swaps": 1,
+    "pools_seen": 110,
     "pump_events": 0,
-    "run_log": 9,
+    "run_log": 5,
     "wallet_events": 0,
-    "watch_closed": 19,
-    "watch_snapshots": 8
+    "watch_closed": 7,
+    "watch_snapshots": 174
   },
-  "followups_pending": 461,
-  "iso": "2026-12-02T18:30:39Z",
-  "pools_total": 281032,
-  "ts": 1796236239.4339514
+  "followups_pending": 468,
+  "iso": "2026-12-02T18:33:57Z",
+  "pools_total": 281142,
+  "ts": 1796236437.4271805
 }
