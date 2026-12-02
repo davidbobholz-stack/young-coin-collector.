@@ -1205,3 +1205,10 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796208714.480553}
 {"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-12-02T10:51:13Z","ts":1796208749.5251622}
 {"level":"WARN","msg":"429 on ohlcv_5m; backoff 30s","ts":1796208764.504398}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 2, \"ohlcv\": 111, \"pool_swaps\": 0, \"pools_seen\": 159, \"pump_events\": 0, \"run_log\": 9, \"wallet_events\": 12, \"watch_closed\": 15, \"watch_snapshots\": 8} pools_total=269950","ts":1796208796.0668478}
+{"level":"WARN","msg":"429 on ohlcv_1m; backoff 30s","ts":1796208816.092669}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796208861.119292}
+{"level":"INFO","msg":"new_pools pages=3 reached_prev=1 newest=2026-12-02T10:53:09Z","ts":1796208896.2095773}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796208906.1460154}
+{"level":"INFO","msg":"CANDIDATE \u5df4\u83f2\u7279 / SOL GfMVfGG7LrjHsN7x65LHhEYRxASAtMctsnTUWL3M4CH5 venue=pumpswap age=1.39h mc=398447 ath=408932 tx24=21373 reserve=87658.5581 src=trending_5m","ts":1796208936.3690217}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796208956.171909}
