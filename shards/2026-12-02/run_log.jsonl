@@ -297,3 +297,9 @@
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796178128.9112325}
 {"level":"INFO","msg":"LOGGED reserve_below_20k STONK / MEMES GYfaESjLnqTqiLr6AeLbajJ6ACRrWpxTbeiVnAcnbsr2 venue=raydium mc=30794896.3941586 reserve=3199.2977","ts":1796178159.163858}
 {"level":"INFO","msg":"new_pools pages=1 reached_prev=1 newest=2026-12-02T02:20:19Z","ts":1796178172.8952308}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 1, \"pools_seen\": 97, \"pump_events\": 91, \"run_log\": 8, \"wallet_events\": 0, \"watch_closed\": 14, \"watch_snapshots\": 152} pools_total=259465","ts":1796178179.4346585}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796178195.488852}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796178254.6891792}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796178299.7077513}
+{"level":"INFO","msg":"CANDIDATE XmAss / SOL 7vRjtrXYfUmfvzn4Jra7c66dE5NjsPBvS9N7J8fCJZ8o venue=pumpswap age=1.94h mc=265517 ath=564242 tx24=11239 reserve=36511.3945 src=trending_1h","ts":1796178345.0786939}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796178354.7260313}
