@@ -1512,3 +1512,11 @@
 {"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-12-02T13:16:31Z","ts":1796217575.203836}
 {"level":"WARN","msg":"429 on ohlcv_1m; backoff 30s","ts":1796217585.113947}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796217630.1454816}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 68, \"pool_swaps\": 0, \"pools_seen\": 124, \"pump_events\": 0, \"run_log\": 8, \"wallet_events\": 2, \"watch_closed\": 14, \"watch_snapshots\": 0} pools_total=273034","ts":1796217661.6104486}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796217676.6444926}
+{"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-12-02T13:19:32Z","ts":1796217711.6854665}
+{"level":"WARN","msg":"429 on multi_followup; backoff 30s","ts":1796217716.6754997}
+{"level":"INFO","msg":"CANDIDATE A\u200aB\u200aR / SOL y2SHoRTqhfjQJDaoP2VkjtnimmtjcpUwBnHS58DSUAq venue=pumpswap age=14.16h mc=341708878 ath=341708878 tx24=2459 reserve=1318926.7123 src=watch_refresh","ts":1796217756.9225247}
+{"level":"INFO","msg":"LOGGED reserve_below_20k pengi / SOL C9xT4XuYwUiGwBBT8ATX8AVPqCUgUCpN2QtwNdgF2d98 venue=pumpswap mc=321932.637660027 reserve=0.1227","ts":1796217762.1939783}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796217771.7071524}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796217816.7394314}
