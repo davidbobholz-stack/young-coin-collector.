@@ -564,3 +564,9 @@
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796186531.9006827}
 {"level":"INFO","msg":"LOGGED reserve_below_20k CLAUDIA / SOL 6Tn2WF3rKy1QGDjuNikvhFNTCJMGa9NnruT56XWDh5v3 venue=meteora mc=15019306.1438807 reserve=2381.159","ts":1796186567.117359}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796186608.8412004}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 85, \"pump_events\": 48, \"run_log\": 5, \"wallet_events\": 0, \"watch_closed\": 14, \"watch_snapshots\": 143} pools_total=262695","ts":1796186640.44396}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796186655.472723}
+{"level":"INFO","msg":"new_pools pages=7 reached_prev=1 newest=2026-12-02T04:42:12Z","ts":1796186685.5033176}
+{"level":"WARN","msg":"429 on ohlcv_5m; backoff 30s","ts":1796186695.4898705}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796186768.1364393}
+{"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-12-02T04:44:49Z","ts":1796186808.1608508}
