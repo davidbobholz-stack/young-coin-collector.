@@ -44,3 +44,10 @@
 {"level":"INFO","msg":"CANDIDATE Warren / SOL 4jzzmMLGG7Lnz9WpM6UrKqpqxyVzXSW1VJEByjVH1aXH venue=pumpswap age=0.81h mc=5823995 ath=5823995 tx24=1646 reserve=171549.3627 src=trending_1h","ts":1796170698.6218503}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796170703.5799344}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796170748.6200721}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 2, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 6, \"pump_events\": 52, \"run_log\": 11, \"wallet_events\": 1, \"watch_closed\": 24, \"watch_snapshots\": 47} pools_total=256205","ts":1796170780.3983245}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796170801.0087852}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796170856.1138928}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796170906.155291}
+{"level":"WARN","msg":"new_pools /new_pools?page=11 -> 401","ts":1796170941.319798}
+{"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-12-02T00:14:25Z)","ts":1796170941.319935}
+{"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-12-02T00:19:24Z","ts":1796170941.3200502}
