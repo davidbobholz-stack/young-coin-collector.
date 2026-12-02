@@ -782,3 +782,14 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796194255.3060715}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796194305.3301396}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796194350.3490562}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 4, \"ohlcv\": 0, \"pool_swaps\": 2, \"pools_seen\": 143, \"pump_events\": 53, \"run_log\": 5, \"wallet_events\": 0, \"watch_closed\": 12, \"watch_snapshots\": 10} pools_total=265113","ts":1796194381.8480332}
+{"level":"WARN","msg":"new_pools /new_pools?page=11 -> 401","ts":1796194381.9886293}
+{"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-12-02T06:37:34Z)","ts":1796194381.9887857}
+{"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-12-02T06:49:22Z","ts":1796194381.988904}
+{"level":"INFO","msg":"CANDIDATE EXEN / USDC AxtqA6oa6C7okoDbspfygkoceutYVJoLUdCRS9voE52o venue=raydium-clmm age=4.83h mc=32152480 ath=32152480 tx24=1007 reserve=32139307.351 src=watch_refresh","ts":1796194391.9872565}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796194396.8638735}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796194436.8863094}
+{"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-12-02T06:52:43Z","ts":1796194476.9124687}
+{"level":"INFO","msg":"LOGGED reserve_below_20k \u5df4\u83f2\u7279 / SOL 9xtLBtaarW4SZzw4ELeYfCkron5aUCxAmrg7CJ8EuKnN venue=pumpswap mc=5096759.56 reserve=0.001456506129","ts":1796194482.3392212}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796194486.9058683}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796194536.923913}
