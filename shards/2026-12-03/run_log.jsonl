@@ -1738,3 +1738,8 @@
 {"level":"INFO","msg":"new_pools pages=9 reached_prev=1 newest=2026-12-03T14:13:45Z","ts":1796307426.1060472}
 {"level":"INFO","msg":"CANDIDATE QI / ANTHRP GUC5PKEEn8YDGHhPzhPDg6ZyNjquWWN5Yoh2ZdmEBpsh venue=raydium age=2.63h mc=355183 ath=449814 tx24=5102 reserve=41849.6135 src=trending_5m","ts":1796307436.284894}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796307441.0919335}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 1, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 90, \"pump_events\": 0, \"run_log\": 7, \"wallet_events\": 2, \"watch_closed\": 15, \"watch_snapshots\": 126} pools_total=309466","ts":1796307472.3389127}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796307487.371593}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796307537.4114468}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796307587.4546819}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796307637.492604}
