@@ -870,3 +870,8 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796281366.7586415}
 {"level":"INFO","msg":"new_pools pages=7 reached_prev=1 newest=2026-12-03T07:00:48Z","ts":1796281401.8301983}
 {"level":"WARN","msg":"429 on ohlcv_1m; backoff 30s","ts":1796281462.2738276}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 849, \"pool_swaps\": 0, \"pools_seen\": 95, \"pump_events\": 0, \"run_log\": 4, \"wallet_events\": 1, \"watch_closed\": 9, \"watch_snapshots\": 12} pools_total=299969","ts":1796281494.0865872}
+{"level":"INFO","msg":"new_pools pages=1 reached_prev=1 newest=2026-12-03T07:01:28Z","ts":1796281518.439887}
+{"level":"INFO","msg":"LOGGED reserve_below_20k TERMINUS / SOL FipxZChGsWMyHo2irWkouLqy8FPgcr5pmFwEBTdSDmMi venue=pumpswap mc=1145423.2189089 reserve=0.0068","ts":1796281573.028838}
+{"level":"INFO","msg":"CANDIDATE NOF / SOL 3LNc2XQhbEnYDrFZSttpbhm6znKaD62MrNMvmaX1qnPQ venue=pumpswap age=9.55h mc=19920796 ath=20447357 tx24=4920 reserve=305915.1176 src=watch_refresh","ts":1796281573.0295975}
+{"level":"INFO","msg":"LOGGED reserve_below_20k LickCat / SOL 9gpENopE7dMYvDvUZTT2FWVJZLZMm1wcABFkhjA3hSjH venue=pumpswap mc=401441.820870294 reserve=0.0068","ts":1796281599.624116}

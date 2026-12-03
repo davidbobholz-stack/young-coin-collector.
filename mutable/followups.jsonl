@@ -537,6 +537,13 @@
 {"attempts":1,"done_ts":1795338146.8776536,"due_ts":1795338079.4127727,"kind":"snapshot","label":"4h","next_try":1795338079.4127727,"pool":"3GigR5hajjQWVjTQ8WTmp82kPMdHNGpM5dTNftGq97Dn","state":"done"}
 {"attempts":1,"done_ts":1795410438.9533362,"due_ts":1795410379.4127727,"kind":"ohlcv","label":"ohlcv24","next_try":1795410379.4127727,"pool":"3GigR5hajjQWVjTQ8WTmp82kPMdHNGpM5dTNftGq97Dn","state":"done"}
 {"attempts":1,"done_ts":1795503233.3416257,"due_ts":1795496779.4127727,"kind":"ohlcv","label":"ohlcv48","next_try":1795496779.4127727,"pool":"3GigR5hajjQWVjTQ8WTmp82kPMdHNGpM5dTNftGq97Dn","state":"done"}
+{"attempts":0,"done_ts":null,"due_ts":1796282467.602767,"kind":"snapshot","label":"15m","next_try":1796282467.602767,"pool":"3LNc2XQhbEnYDrFZSttpbhm6znKaD62MrNMvmaX1qnPQ","state":"pending"}
+{"attempts":0,"done_ts":null,"due_ts":1796285167.602767,"kind":"snapshot","label":"1h","next_try":1796285167.602767,"pool":"3LNc2XQhbEnYDrFZSttpbhm6znKaD62MrNMvmaX1qnPQ","state":"pending"}
+{"attempts":0,"done_ts":null,"due_ts":1796367967.602767,"kind":"snapshot","label":"24h","next_try":1796367967.602767,"pool":"3LNc2XQhbEnYDrFZSttpbhm6znKaD62MrNMvmaX1qnPQ","state":"pending"}
+{"attempts":0,"done_ts":null,"due_ts":1796454367.602767,"kind":"snapshot","label":"48h","next_try":1796454367.602767,"pool":"3LNc2XQhbEnYDrFZSttpbhm6znKaD62MrNMvmaX1qnPQ","state":"pending"}
+{"attempts":0,"done_ts":null,"due_ts":1796295967.602767,"kind":"snapshot","label":"4h","next_try":1796295967.602767,"pool":"3LNc2XQhbEnYDrFZSttpbhm6znKaD62MrNMvmaX1qnPQ","state":"pending"}
+{"attempts":0,"done_ts":null,"due_ts":1796368267.602767,"kind":"ohlcv","label":"ohlcv24","next_try":1796368267.602767,"pool":"3LNc2XQhbEnYDrFZSttpbhm6znKaD62MrNMvmaX1qnPQ","state":"pending"}
+{"attempts":0,"done_ts":null,"due_ts":1796454667.602767,"kind":"ohlcv","label":"ohlcv48","next_try":1796454667.602767,"pool":"3LNc2XQhbEnYDrFZSttpbhm6znKaD62MrNMvmaX1qnPQ","state":"pending"}
 {"attempts":1,"done_ts":1796050253.1134062,"due_ts":1796050165.3656545,"kind":"snapshot","label":"15m","next_try":1796050165.3656545,"pool":"3PVsjckmZhMvtRGeXYwFyEmMLG6Ab6fWnzDMiBeN96Qc","state":"done"}
 {"attempts":1,"done_ts":1796052973.388313,"due_ts":1796052865.3656545,"kind":"snapshot","label":"1h","next_try":1796052865.3656545,"pool":"3PVsjckmZhMvtRGeXYwFyEmMLG6Ab6fWnzDMiBeN96Qc","state":"done"}
 {"attempts":1,"done_ts":1796135680.547565,"due_ts":1796135665.3656545,"kind":"snapshot","label":"24h","next_try":1796135665.3656545,"pool":"3PVsjckmZhMvtRGeXYwFyEmMLG6Ab6fWnzDMiBeN96Qc","state":"done"}
@@ -3748,7 +3755,7 @@
 {"attempts":1,"done_ts":1796280832.9181952,"due_ts":1796280783.3412714,"kind":"snapshot","label":"24h","next_try":1796280783.3412714,"pool":"AxtqA6oa6C7okoDbspfygkoceutYVJoLUdCRS9voE52o","state":"done"}
 {"attempts":0,"done_ts":null,"due_ts":1796367183.3412714,"kind":"snapshot","label":"48h","next_try":1796367183.3412714,"pool":"AxtqA6oa6C7okoDbspfygkoceutYVJoLUdCRS9voE52o","state":"pending"}
 {"attempts":1,"done_ts":1796208797.8864133,"due_ts":1796208783.3412714,"kind":"snapshot","label":"4h","next_try":1796208783.3412714,"pool":"AxtqA6oa6C7okoDbspfygkoceutYVJoLUdCRS9voE52o","state":"done"}
-{"attempts":0,"done_ts":null,"due_ts":1796281083.3412714,"kind":"ohlcv","label":"ohlcv24","next_try":1796281083.3412714,"pool":"AxtqA6oa6C7okoDbspfygkoceutYVJoLUdCRS9voE52o","state":"pending"}
+{"attempts":1,"done_ts":1796281535.892068,"due_ts":1796281083.3412714,"kind":"ohlcv","label":"ohlcv24","next_try":1796281083.3412714,"pool":"AxtqA6oa6C7okoDbspfygkoceutYVJoLUdCRS9voE52o","state":"done"}
 {"attempts":0,"done_ts":null,"due_ts":1796367483.3412714,"kind":"ohlcv","label":"ohlcv48","next_try":1796367483.3412714,"pool":"AxtqA6oa6C7okoDbspfygkoceutYVJoLUdCRS9voE52o","state":"pending"}
 {"attempts":1,"done_ts":1796046150.005798,"due_ts":1796045885.3824,"kind":"snapshot","label":"15m","next_try":1796045885.3824,"pool":"AzKLMeUXFja4XPw5KCcKd4Mk1NrW8fRhUphSinpnNPL2","state":"done"}
 {"attempts":1,"done_ts":1796048628.1713717,"due_ts":1796048585.3824,"kind":"snapshot","label":"1h","next_try":1796048585.3824,"pool":"AzKLMeUXFja4XPw5KCcKd4Mk1NrW8fRhUphSinpnNPL2","state":"done"}
@@ -4392,7 +4399,7 @@
 {"attempts":1,"done_ts":1796280832.9181952,"due_ts":1796280256.252153,"kind":"snapshot","label":"24h","next_try":1796280256.252153,"pool":"CVrsyBPvNN5iNhtSo6e6NJfR6gHBXFko5iXQzwYzwTWy","state":"done"}
 {"attempts":0,"done_ts":null,"due_ts":1796366656.252153,"kind":"snapshot","label":"48h","next_try":1796366656.252153,"pool":"CVrsyBPvNN5iNhtSo6e6NJfR6gHBXFko5iXQzwYzwTWy","state":"pending"}
 {"attempts":1,"done_ts":1796208509.3436944,"due_ts":1796208256.252153,"kind":"snapshot","label":"4h","next_try":1796208256.252153,"pool":"CVrsyBPvNN5iNhtSo6e6NJfR6gHBXFko5iXQzwYzwTWy","state":"done"}
-{"attempts":0,"done_ts":null,"due_ts":1796280556.252153,"kind":"ohlcv","label":"ohlcv24","next_try":1796280556.252153,"pool":"CVrsyBPvNN5iNhtSo6e6NJfR6gHBXFko5iXQzwYzwTWy","state":"pending"}
+{"attempts":1,"done_ts":1796281452.2100933,"due_ts":1796280556.252153,"kind":"ohlcv","label":"ohlcv24","next_try":1796280556.252153,"pool":"CVrsyBPvNN5iNhtSo6e6NJfR6gHBXFko5iXQzwYzwTWy","state":"done"}
 {"attempts":0,"done_ts":null,"due_ts":1796366956.252153,"kind":"ohlcv","label":"ohlcv48","next_try":1796366956.252153,"pool":"CVrsyBPvNN5iNhtSo6e6NJfR6gHBXFko5iXQzwYzwTWy","state":"pending"}
 {"attempts":1,"done_ts":1796125940.630235,"due_ts":1796125926.4789321,"kind":"snapshot","label":"15m","next_try":1796125926.4789321,"pool":"CWPqN3XzmoqGZ6nMYT6Zhv8CsdANoB1LNigh9VpCdMxJ","state":"done"}
 {"attempts":1,"done_ts":1796128639.686351,"due_ts":1796128626.4789321,"kind":"snapshot","label":"1h","next_try":1796128626.4789321,"pool":"CWPqN3XzmoqGZ6nMYT6Zhv8CsdANoB1LNigh9VpCdMxJ","state":"done"}
