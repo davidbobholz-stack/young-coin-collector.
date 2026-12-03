@@ -820,3 +820,10 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796279638.139608}
 {"level":"INFO","msg":"new_pools pages=7 reached_prev=1 newest=2026-12-03T06:30:31Z","ts":1796279673.2536488}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796279730.0091412}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 4, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 72, \"pump_events\": 0, \"run_log\": 5, \"wallet_events\": 1, \"watch_closed\": 14, \"watch_snapshots\": 129} pools_total=299382","ts":1796279761.5570388}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796279776.6225257}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796279816.687213}
+{"level":"INFO","msg":"new_pools pages=7 reached_prev=1 newest=2026-12-03T06:34:06Z","ts":1796279851.7605217}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796279875.986155}
+{"level":"INFO","msg":"LOGGED reserve_below_20k PAYROLL / SOL 6tqwQumQJEZPtJxMAVZgNQ2ksGAExdriQsBDoAb7fgYr venue=pumpswap mc=394233588.4 reserve=2.7583431781033e-07","ts":1796279906.4677641}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796279926.052162}
