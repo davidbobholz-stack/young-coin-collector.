@@ -989,3 +989,10 @@
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796285230.2107775}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796285275.297115}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796285325.3617642}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 2, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 89, \"pump_events\": 0, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 14, \"watch_snapshots\": 90} pools_total=301218","ts":1796285356.9235573}
+{"level":"INFO","msg":"new_pools pages=7 reached_prev=1 newest=2026-12-03T08:06:14Z","ts":1796285372.03342}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796285381.9880655}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796285427.051282}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Buffett / SOL jxg6Q3cBrp2by3KLhds5aGaJQn1LSbNxp1Mo3cvrmbj venue=pumpswap mc=547213297.301177 reserve=3.9238432855607e-07","ts":1796285462.326028}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796285472.114906}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796285517.1790464}
