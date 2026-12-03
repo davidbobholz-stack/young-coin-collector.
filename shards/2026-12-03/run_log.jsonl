@@ -2933,3 +2933,9 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796339998.6890435}
 {"level":"INFO","msg":"new_pools pages=8 reached_prev=1 newest=2026-12-03T23:17:41Z","ts":1796340033.7523842}
 {"level":"INFO","msg":"LOGGED reserve_below_20k NVDA / SC 6pUDJ6q91B2qrNTDzppvpiJ3oHWLewMWBrmmuCokq2Q4 venue=raydium mc=2751599.76005959 reserve=11431.7063","ts":1796340054.0005782}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 2, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 90, \"pump_events\": 0, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 6, \"watch_snapshots\": 115} pools_total=324271","ts":1796340055.2911997}
+{"level":"INFO","msg":"CANDIDATE PQC / SOL 9hLnsqqMmEHzA2mz9kiBDFKmTQu15ZTXsRtC6cPefEVQ venue=meteora-damm-v2 age=0.73h mc=713833 ath=713833 tx24=5023 reserve=20430.4862 src=trending_5m","ts":1796340059.0301876}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796340068.9923441}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796340119.0231054}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796340174.0513554}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796340224.0831606}
