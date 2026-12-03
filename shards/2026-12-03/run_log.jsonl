@@ -365,3 +365,11 @@
 {"level":"INFO","msg":"LOGGED reserve_below_20k STONK / STONKCAT 8HQQcxLM7k4nDkswXK5myuBEejaX9jqhe8byzjzPAP81 venue=raydium mc=56096368.587359 reserve=7053.1641","ts":1796266762.2598119}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796266777.2544475}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796266822.2749863}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 3, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 74, \"pump_events\": 0, \"run_log\": 7, \"wallet_events\": 0, \"watch_closed\": 14, \"watch_snapshots\": 31} pools_total=294539","ts":1796266853.7969334}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796266868.8124666}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796266918.8318462}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796266968.8473976}
+{"level":"WARN","msg":"new_pools /new_pools?page=11 -> 401","ts":1796267008.9406536}
+{"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-12-03T02:55:32Z)","ts":1796267008.940793}
+{"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-12-03T02:59:52Z","ts":1796267008.9409246}
+{"level":"WARN","msg":"429 on ohlcv_1m; backoff 30s","ts":1796267018.865498}
