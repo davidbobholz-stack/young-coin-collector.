@@ -502,3 +502,16 @@
 {"level":"WARN","msg":"429 on multi_followup; backoff 30s","ts":1796270639.7712967}
 {"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-12-03T04:03:11Z","ts":1796270689.7955449}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796270694.787126}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 189, \"pump_events\": 0, \"run_log\": 7, \"wallet_events\": 0, \"watch_closed\": 13, \"watch_snapshots\": 9} pools_total=296275","ts":1796270726.3403413}
+{"level":"INFO","msg":"LOGGED reserve_below_20k BUFFETT / SOL DbvQ1Nvoxp2bZQkTfP7d2MSwGj93gk6ShQEwqNd4HtSD venue=pumpswap mc=240768323.768752 reserve=7.14112345603483e-06","ts":1796270726.760087}
+{"level":"INFO","msg":"LOGGED reserve_below_20k JEW / SOL 4Jz5MZnrbeJ2HBtiTGJUgPLEZ18Q1inEQpcPyk9Ujd4h venue=pumpswap mc=781895.54656483 reserve=0.0071","ts":1796270726.7609768}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796270746.3578517}
+{"level":"INFO","msg":"LOGGED reserve_below_20k JEW / SOL 9thws5vVK3WrbfYZu183UHANwzF4kfeSpDb1P4FLb9ue venue=pumpswap mc=427951.664862461 reserve=0.0071","ts":1796270786.6536062}
+{"level":"INFO","msg":"CANDIDATE \u5df4\u83f2\u7279 / SOL 3TJjoWdAknmBGMAkuY4KfJNEV8guqqcVeZf6o65MyuBK venue=pumpswap age=6.97h mc=1272896370 ath=1272896370 tx24=4658 reserve=62619.1312 src=watch_refresh","ts":1796270786.6546795}
+{"level":"INFO","msg":"LOGGED reserve_below_20k JEW / SOL 2boDrbvRVCdFdVHcd4i4rNbewMKaqvntndmzhKg4MQ7L venue=pumpswap mc=1137466.39031206 reserve=0.0713","ts":1796270786.6551569}
+{"level":"INFO","msg":"LOGGED reserve_below_20k wINU / SOL DKWXCbsCs1mYkyuJ2dYWdjCsnxzEuUD7MKNEXHs48e6L venue=pumpswap mc=7446991.28632657 reserve=0.0071","ts":1796270786.655498}
+{"level":"INFO","msg":"LOGGED reserve_below_20k JEW / SOL baHSQj3GfdE2LvvY6rZhaY6poQMYZ8kjoZsTw5KqWoo venue=pumpswap mc=3382798442.11257 reserve=0.0071","ts":1796270791.7078297}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796270796.3844423}
+{"level":"INFO","msg":"LOGGED reserve_below_20k TERMINUS / SOL H5hM48ZVxXZRGfTDBrA2dCasQWCnFG7RzYWUQUdPD7HZ venue=pumpswap mc=260863.26432007 reserve=4.025419502e-05","ts":1796270826.5309865}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796270841.4036016}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796270886.42344}
