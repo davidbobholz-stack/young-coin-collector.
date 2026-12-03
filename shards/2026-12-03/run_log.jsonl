@@ -358,3 +358,10 @@
 {"level":"WARN","msg":"429 on ohlcv_5m; backoff 30s","ts":1796266524.6887107}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796266569.7088706}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796266619.7298715}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 4, \"ohlcv\": 2647, \"pool_swaps\": 0, \"pools_seen\": 59, \"pump_events\": 0, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 15, \"watch_snapshots\": 7} pools_total=294465","ts":1796266652.1943338}
+{"level":"INFO","msg":"new_pools pages=9 reached_prev=1 newest=2026-12-03T02:55:32Z","ts":1796266672.218304}
+{"level":"WARN","msg":"429 on multi_followup; backoff 30s","ts":1796266677.2205865}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796266727.2370658}
+{"level":"INFO","msg":"LOGGED reserve_below_20k STONK / STONKCAT 8HQQcxLM7k4nDkswXK5myuBEejaX9jqhe8byzjzPAP81 venue=raydium mc=56096368.587359 reserve=7053.1641","ts":1796266762.2598119}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796266777.2544475}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796266822.2749863}
