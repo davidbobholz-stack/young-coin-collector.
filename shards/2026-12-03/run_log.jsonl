@@ -1546,3 +1546,9 @@
 {"level":"INFO","msg":"CANDIDATE FODF / SOL 9Pp1szzPFJmzEimscWpG65gScb28DBmBPaieEPHH9WVN venue=pumpswap age=12.12h mc=34571301 ath=38212250 tx24=2051 reserve=391479.204 src=trending_5m","ts":1796301990.9696293}
 {"level":"INFO","msg":"LOGGED reserve_below_20k QTC / PQI 5coVwBt9CdeNJ6hrhLh1tttArjiyckGjGhaC5Yc6aPAB venue=raydium mc=24417356.2107858 reserve=14196.4276","ts":1796301990.9699247}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796302015.052633}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 2, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 1, \"pump_events\": 0, \"run_log\": 8, \"wallet_events\": 0, \"watch_closed\": 1, \"watch_snapshots\": 81} pools_total=307310","ts":1796302046.079145}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796302066.1051636}
+{"level":"INFO","msg":"CANDIDATE EXEN / SOL Ekk8EbBdA29ZmN44j8Hc1adTaXTxBj1EnZxbC5TJX6yZ venue=pumpswap age=12.38h mc=167972801 ath=167972801 tx24=3247 reserve=864162.7618 src=trending_1h","ts":1796302111.8294876}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796302116.1301808}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796302161.1563911}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796302206.1841505}
