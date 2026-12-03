@@ -2069,3 +2069,10 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796316537.8430018}
 {"level":"INFO","msg":"new_pools pages=9 reached_prev=1 newest=2026-12-03T16:47:35Z","ts":1796316582.9047954}
 {"level":"WARN","msg":"429 on multi_followup; backoff 30s","ts":1796316587.8953674}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 3, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 134, \"pump_events\": 0, \"run_log\": 9, \"wallet_events\": 0, \"watch_closed\": 23, \"watch_snapshots\": 13} pools_total=313717","ts":1796316619.1087704}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796316639.1458912}
+{"level":"INFO","msg":"CANDIDATE QMEOW / SOL GjvWM2qfHjgkUUkgQUnYxMz7NzJ4oTpEXfqvvvmiuscb venue=pumpswap age=0.72h mc=306498 ath=414649 tx24=5936 reserve=37962.1721 src=trending_5m","ts":1796316669.4792793}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796316684.1825225}
+{"level":"INFO","msg":"LOGGED reserve_below_20k HONEY / SOL 8ZTJHYqh6XBvRjdsq4hpiEB1RqPsMnGsZW9v1iRVwL9e venue=pumpswap mc=1817262.814 reserve=0.0618","ts":1796316714.2699263}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796316729.2182481}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796316779.2512882}
