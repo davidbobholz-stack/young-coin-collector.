@@ -166,3 +166,15 @@
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796261238.9366868}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796261289.932468}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796261339.998403}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 119, \"pump_events\": 0, \"run_log\": 5, \"wallet_events\": 0, \"watch_closed\": 9, \"watch_snapshots\": 147} pools_total=292276","ts":1796261391.7113206}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796261395.0627959}
+{"level":"WARN","msg":"new_pools /new_pools?page=11 -> 401","ts":1796261426.8299491}
+{"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-12-03T01:21:52Z)","ts":1796261426.8301291}
+{"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-12-03T01:27:03Z","ts":1796261426.830276}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Wishmas / SOL 5uFsRVqhAYWB4MmAfjhVegK2SihdN7S311s8M8Sd82Hb venue=pumpswap mc=524723.577013656 reserve=0.0071","ts":1796261435.567376}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Galcremie / SOL HY5w8Rc2Yasp5irqHbWyqodeLodMLBV3dEgktgj3Chxy venue=pumpswap mc=427110.084566738 reserve=0.0071","ts":1796261435.5677109}
+{"level":"INFO","msg":"LOGGED reserve_below_20k SusanAlice / SOL HGZpnK1tAsjaiUB1WoH6Mqnd6W9cvWkgr6At2ypXJD7D venue=pumpswap mc=293570.420964594 reserve=0.0071","ts":1796261446.7913823}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796261448.002732}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796261498.0686886}
+{"level":"INFO","msg":"new_pools pages=7 reached_prev=1 newest=2026-12-03T01:30:20Z","ts":1796261538.177374}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796261543.1342}
