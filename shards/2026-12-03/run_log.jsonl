@@ -1765,3 +1765,11 @@
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796308118.7280538}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796308163.770664}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796308208.809567}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 84, \"pump_events\": 0, \"run_log\": 8, \"wallet_events\": 0, \"watch_closed\": 8, \"watch_snapshots\": 42} pools_total=309846","ts":1796308240.031476}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796308260.0720625}
+{"level":"INFO","msg":"new_pools pages=10 reached_prev=1 newest=2026-12-03T14:27:37Z","ts":1796308290.1440668}
+{"level":"INFO","msg":"LOGGED reserve_below_20k BEASTPAY / USDC 3ZR5uyqqHRYoGWfzn8xCPKZEkbtbXUDfR1js2Exhsk9u venue=raydium mc=673271.6802 reserve=15651.6889","ts":1796308300.6355758}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796308315.1078231}
+{"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-12-03T14:29:55Z","ts":1796308360.186737}
+{"level":"WARN","msg":"429 on multi_followup; backoff 30s","ts":1796308365.1476605}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796308410.188514}
