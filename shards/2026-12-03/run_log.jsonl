@@ -2770,3 +2770,7 @@
 {"level":"INFO","msg":"CANDIDATE 2FA / SOL FBhAWjsLeBQEy1FXAX38tQnqUDCw9YeWACffva9NJsuz venue=pumpswap age=0.74h mc=515262 ath=515262 tx24=10590 reserve=38943.2322 src=trending_5m","ts":1796335332.1183257}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796335342.1070461}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796335387.1346257}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 1, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 104, \"pump_events\": 0, \"run_log\": 7, \"wallet_events\": 0, \"watch_closed\": 12, \"watch_snapshots\": 66} pools_total=322084","ts":1796335388.39331}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796335438.4291065}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796335509.090745}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796335559.1237972}
