@@ -2010,3 +2010,9 @@
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796314945.4090583}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796314990.4494586}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796315035.4987047}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 112, \"pump_events\": 0, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 8, \"watch_snapshots\": 145} pools_total=312841","ts":1796315066.7428522}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796315086.7838752}
+{"level":"INFO","msg":"new_pools pages=7 reached_prev=1 newest=2026-12-03T16:22:28Z","ts":1796315131.8623755}
+{"level":"WARN","msg":"429 on multi_followup; backoff 30s","ts":1796315136.8248715}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796315181.8568754}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796315226.899449}
