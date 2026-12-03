@@ -161,3 +161,8 @@
 {"level":"INFO","msg":"LOGGED reserve_below_20k Blueberry / SOL FsQBSpzETCWEaJeScPvCUSfYgg7EbGMfaynmGUwQoe3m venue=pumpswap mc=560675.051197147 reserve=0.0071","ts":1796261126.0367773}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796261134.44431}
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796261174.511493}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 93, \"pump_events\": 0, \"run_log\": 11, \"wallet_events\": 3, \"watch_closed\": 19, \"watch_snapshots\": 114} pools_total=292157","ts":1796261206.0854704}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Buffett / SOL CAozJ9Xh9qMpGNG89VoCvB8NHZChy8fu8cx34RWV6XDJ venue=pumpswap mc=4631945.97638551 reserve=0.002276392303","ts":1796261221.910114}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796261238.9366868}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796261289.932468}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796261339.998403}
