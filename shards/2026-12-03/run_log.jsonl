@@ -2840,3 +2840,13 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796337228.1744156}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796337278.2030795}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796337323.2323523}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 116, \"pump_events\": 0, \"run_log\": 5, \"wallet_events\": 0, \"watch_closed\": 18, \"watch_snapshots\": 110} pools_total=323130","ts":1796337354.5249002}
+{"level":"WARN","msg":"new_pools /new_pools?page=11 -> 401","ts":1796337354.6659997}
+{"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-12-03T22:29:06Z)","ts":1796337354.666125}
+{"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-12-03T22:32:14Z","ts":1796337354.6662352}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796337369.55883}
+{"level":"INFO","msg":"LOGGED reserve_below_20k QPC / SOL 4i5EVMMtGPH4Q1r9gxRURxSbXw1GmNSEdKCu93p7gASv venue=pumpswap mc=42588301.95 reserve=0.0141","ts":1796337399.8204677}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796337419.589299}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796337474.6210735}
+{"level":"INFO","msg":"new_pools pages=10 reached_prev=1 newest=2026-12-03T22:35:29Z","ts":1796337509.6567655}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796337526.1599631}
