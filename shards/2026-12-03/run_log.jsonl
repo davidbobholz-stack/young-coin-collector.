@@ -932,3 +932,10 @@
 {"level":"INFO","msg":"LOGGED reserve_below_20k QTC / QI DDVVh2Y3sDLePzm8DeGt72NFAcwKsLhZ9TFrpwKJqwX1 venue=raydium mc=16286055.5343235 reserve=13089.2566","ts":1796283529.2840366}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796283538.8392158}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796283588.9033017}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 350, \"pool_swaps\": 0, \"pools_seen\": 54, \"pump_events\": 0, \"run_log\": 7, \"wallet_events\": 0, \"watch_closed\": 9, \"watch_snapshots\": 132} pools_total=300689","ts":1796283620.597968}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796283640.660751}
+{"level":"INFO","msg":"new_pools pages=7 reached_prev=1 newest=2026-12-03T07:38:55Z","ts":1796283680.7309923}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796283685.7272563}
+{"level":"INFO","msg":"LOGGED reserve_below_20k PQC / SOL 7hgSTxE79FGaf4rpkgy5tETfP2qMSsmiZnYY9fenhvXo venue=meteora mc=266344.230126274 reserve=15897.0482","ts":1796283720.9321039}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796283730.8126004}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796283775.8769178}
