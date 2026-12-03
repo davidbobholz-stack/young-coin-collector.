@@ -1793,3 +1793,10 @@
 {"level":"INFO","msg":"new_pools pages=1 reached_prev=1 newest=2026-12-03T14:39:29Z","ts":1796308924.305636}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796308929.2764056}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796308979.323891}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 30, \"pump_events\": 0, \"run_log\": 7, \"wallet_events\": 10, \"watch_closed\": 11, \"watch_snapshots\": 150} pools_total=310234","ts":1796309010.559264}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796309035.6023185}
+{"level":"INFO","msg":"CANDIDATE BUFFETTINU / SOL 5W6CGq7jiewkQke8wjH6iL5ZSFCmJ6ycUxkCbrUSMhVt venue=pumpswap age=3.47h mc=465357 ath=465357 tx24=46626 reserve=164728.2881 src=trending_5m","ts":1796309075.9780126}
+{"level":"INFO","msg":"CANDIDATE LaBRADOR / SOL ughggqsAJEYCpTcAcHzcZEDPB71HpwC9ebe1kcwRKZS venue=pumpswap age=0.59h mc=501566 ath=501566 tx24=9395 reserve=49464.1072 src=trending_5m","ts":1796309080.9889455}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796309085.961631}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796309131.004688}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796309176.0414999}
