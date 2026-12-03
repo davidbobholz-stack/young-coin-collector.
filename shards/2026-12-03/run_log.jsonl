@@ -2589,3 +2589,12 @@
 {"level":"INFO","msg":"new_pools pages=7 reached_prev=1 newest=2026-12-03T20:43:16Z","ts":1796330677.4839182}
 {"level":"WARN","msg":"429 on ohlcv_5m; backoff 30s","ts":1796330687.4757938}
 {"level":"WARN","msg":"429 on ohlcv_5m; backoff 30s","ts":1796330737.5031872}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 3, \"ohlcv\": 350, \"pool_swaps\": 0, \"pools_seen\": 102, \"pump_events\": 0, \"run_log\": 9, \"wallet_events\": 0, \"watch_closed\": 10, \"watch_snapshots\": 31} pools_total=320174","ts":1796330768.6141062}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796330783.6479256}
+{"level":"INFO","msg":"new_pools pages=3 reached_prev=1 newest=2026-12-03T20:46:17Z","ts":1796330823.6821163}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796330828.6773925}
+{"level":"INFO","msg":"CANDIDATE QEPE / SOL HcnmUwDt3bFLAQSyBbkaw7rN72KGH1pd6UnjxYjGiqjN venue=pumpswap age=0.58h mc=419351 ath=425294 tx24=12019 reserve=45376.9461 src=trending_5m","ts":1796330858.7105742}
+{"level":"INFO","msg":"CANDIDATE ACR / SOL 6rXMfWy4MrMPbAj6ts4YAoAf4VJLPWAmV6VD9hft22tj venue=pumpswap age=4.60h mc=291085426 ath=291085426 tx24=1571 reserve=1181009.8585 src=trending_5m","ts":1796330858.7111783}
+{"level":"INFO","msg":"LOGGED reserve_below_20k TERMINUS / SOL BrgFhvWenXhtoX4sZYnSeEkmw3Xf3sb1BMGYWxPd9NpD venue=pumpswap mc=441425882.141426 reserve=0.0006281969697","ts":1796330868.7989178}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796330878.713138}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796330928.7491186}
