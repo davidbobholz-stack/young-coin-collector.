@@ -1345,3 +1345,10 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796296008.2916749}
 {"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-12-03T11:05:34Z","ts":1796296053.3230524}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796296058.3184948}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 3, \"ohlcv\": 183, \"pool_swaps\": 0, \"pools_seen\": 94, \"pump_events\": 0, \"run_log\": 8, \"wallet_events\": 4, \"watch_closed\": 7, \"watch_snapshots\": 48} pools_total=305057","ts":1796296089.390573}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796296104.418776}
+{"level":"INFO","msg":"LOGGED reserve_below_20k cbBTC / SOL AhSTBCBQZhW4DeGXwCnc4c21jV6asLdkogDGtdQnti5r venue=meteora mc=5749209780.81339 reserve=6720.4197","ts":1796296144.739167}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796296149.449359}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796296199.4761949}
+{"level":"INFO","msg":"new_pools pages=7 reached_prev=1 newest=2026-12-03T11:08:18Z","ts":1796296244.5094106}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796296254.50583}
