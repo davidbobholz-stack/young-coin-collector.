@@ -272,3 +272,10 @@
 {"level":"INFO","msg":"LOGGED reserve_below_20k OSHI / SOL DZ5kbNGz5W8QXXfu9jQWiTH8gz5pea3Jq3GHREL5LEfY venue=pumpswap mc=8035029.472 reserve=62.4728","ts":1796264295.5612504}
 {"level":"INFO","msg":"LOGGED reserve_below_20k KAERU / SOL 441BMvpZdVo6U9owEEHMgsrjJAenjo1uQ6hJfzjoyyS4 venue=pumpswap mc=1475002.85178314 reserve=126.5305","ts":1796264295.5617914}
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796264310.238749}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 89, \"pump_events\": 0, \"run_log\": 9, \"wallet_events\": 1, \"watch_closed\": 9, \"watch_snapshots\": 85} pools_total=293449","ts":1796264341.7828138}
+{"level":"INFO","msg":"LOGGED reserve_below_20k pumpv2 / SOL D387m4GossYdYWNYg7eStMrRuWyWbt1BFMhc9CF3byrT venue=pumpswap mc=380545.674306618 reserve=1.137042143e-06","ts":1796264347.0693402}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796264356.8026516}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796264396.8213885}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796264446.842932}
+{"level":"INFO","msg":"new_pools pages=8 reached_prev=1 newest=2026-12-03T02:19:03Z","ts":1796264481.8645587}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796264496.8621268}
