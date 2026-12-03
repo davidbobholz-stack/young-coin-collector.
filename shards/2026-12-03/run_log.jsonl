@@ -2927,3 +2927,9 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796339777.9675665}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796339817.9949}
 {"level":"INFO","msg":"new_pools pages=8 reached_prev=1 newest=2026-12-03T23:14:32Z","ts":1796339848.1282482}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 1986, \"pool_swaps\": 0, \"pools_seen\": 90, \"pump_events\": 0, \"run_log\": 4, \"wallet_events\": 0, \"watch_closed\": 17, \"watch_snapshots\": 61} pools_total=324181","ts":1796339871.4617262}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796339913.6333427}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796339953.6584918}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796339998.6890435}
+{"level":"INFO","msg":"new_pools pages=8 reached_prev=1 newest=2026-12-03T23:17:41Z","ts":1796340033.7523842}
+{"level":"INFO","msg":"LOGGED reserve_below_20k NVDA / SC 6pUDJ6q91B2qrNTDzppvpiJ3oHWLewMWBrmmuCokq2Q4 venue=raydium mc=2751599.76005959 reserve=11431.7063","ts":1796340054.0005782}
