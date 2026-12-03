@@ -1644,3 +1644,12 @@
 {"level":"INFO","msg":"CANDIDATE jobcat / SOL 5JPasRAgCEYT3RDvis6DM2N9dn4kQUGs3RTKmz7FC7dw venue=pumpswap age=0.73h mc=784993 ath=784993 tx24=21594 reserve=23047.5864 src=trending_1h","ts":1796304824.6159122}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796304839.5481973}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796304894.5758457}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 1, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 23, \"pump_events\": 0, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 14, \"watch_snapshots\": 37} pools_total=308404","ts":1796304925.6243877}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796304945.6544607}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796304990.6805735}
+{"level":"WARN","msg":"new_pools /new_pools?page=11 -> 401","ts":1796305030.7955346}
+{"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-12-03T13:28:15Z)","ts":1796305030.7956014}
+{"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-12-03T13:33:19Z","ts":1796305030.795669}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796305038.4862432}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Kibo / SOL 52PSW6Q7rFHW1nnPSxtGPgMVk97mWYp3mQVM6xFACd8u venue=pumpswap mc=188270569.0 reserve=0.1856","ts":1796305069.032557}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796305078.5157993}
