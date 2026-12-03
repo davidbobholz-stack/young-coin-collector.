@@ -1731,3 +1731,10 @@
 {"level":"INFO","msg":"new_pools pages=3 reached_prev=1 newest=2026-12-03T14:10:09Z","ts":1796307184.6046574}
 {"level":"WARN","msg":"429 on multi_followup; backoff 30s","ts":1796307189.6021142}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796307239.6517646}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 3, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 94, \"pump_events\": 0, \"run_log\": 8, \"wallet_events\": 4, \"watch_closed\": 10, \"watch_snapshots\": 130} pools_total=309376","ts":1796307270.9178562}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796307295.9638958}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796307346.0074222}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796307396.0481145}
+{"level":"INFO","msg":"new_pools pages=9 reached_prev=1 newest=2026-12-03T14:13:45Z","ts":1796307426.1060472}
+{"level":"INFO","msg":"CANDIDATE QI / ANTHRP GUC5PKEEn8YDGHhPzhPDg6ZyNjquWWN5Yoh2ZdmEBpsh venue=raydium age=2.63h mc=355183 ath=449814 tx24=5102 reserve=41849.6135 src=trending_5m","ts":1796307436.284894}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796307441.0919335}
