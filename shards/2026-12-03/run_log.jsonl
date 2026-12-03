@@ -1371,3 +1371,9 @@
 {"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-12-03T11:18:43Z","ts":1796296786.5753186}
 {"level":"WARN","msg":"429 on ohlcv_1m; backoff 30s","ts":1796296796.5723155}
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796296846.603898}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 2, \"ohlcv\": 207, \"pool_swaps\": 0, \"pools_seen\": 78, \"pump_events\": 0, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 12, \"watch_snapshots\": 42} pools_total=305389","ts":1796296877.6914954}
+{"level":"INFO","msg":"new_pools pages=2 reached_prev=1 newest=2026-12-03T11:20:13Z","ts":1796296898.0730789}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796296905.8356483}
+{"level":"INFO","msg":"LOGGED reserve_below_20k QTC / QOOMER 9yFkJKekRtuNnhR7tkUrSgk4jZixtmBS2SPpLkTnuR8o venue=raydium mc=23280143.4284031 reserve=11867.082","ts":1796296936.437356}
+{"level":"WARN","msg":"429 on ohlcv_5m; backoff 30s","ts":1796296961.3160062}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796297024.8555903}
