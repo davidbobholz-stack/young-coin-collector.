@@ -150,3 +150,14 @@
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796260679.1950197}
 {"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 10, \"pump_events\": 0, \"run_log\": 4, \"wallet_events\": 0, \"watch_closed\": 10, \"watch_snapshots\": 29} pools_total=291978","ts":1796260815.6785498}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796260992.7249048}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 86, \"pump_events\": 0, \"run_log\": 2, \"wallet_events\": 0, \"watch_closed\": 16, \"watch_snapshots\": 5} pools_total=292064","ts":1796261024.2479644}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796261039.312916}
+{"level":"WARN","msg":"new_pools /new_pools?page=11 -> 401","ts":1796261116.556068}
+{"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-12-03T01:14:54Z)","ts":1796261116.5562594}
+{"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-12-03T01:21:36Z","ts":1796261116.5564697}
+{"level":"INFO","msg":"new_pools pages=1 reached_prev=1 newest=2026-12-03T01:21:52Z","ts":1796261119.4511902}
+{"level":"INFO","msg":"LOGGED reserve_below_20k WRAPPED / SOL 3zXnGvw6GPt3CkpY7nCe2wasPkbqefXzD9K9GD5dRycw venue=pumpswap mc=3716435.88811015 reserve=0.0071","ts":1796261126.0354905}
+{"level":"INFO","msg":"LOGGED reserve_below_20k EPEP / SOL 6Wz2vf9rWYppstxyiHtBxdzDJw8TC7gP498T1rm2CHGS venue=pumpswap mc=274224205.584265 reserve=0.0568","ts":1796261126.0357792}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Blueberry / SOL FsQBSpzETCWEaJeScPvCUSfYgg7EbGMfaynmGUwQoe3m venue=pumpswap mc=560675.051197147 reserve=0.0071","ts":1796261126.0367773}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796261134.44431}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796261174.511493}
