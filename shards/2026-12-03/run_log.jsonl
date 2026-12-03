@@ -314,3 +314,12 @@
 {"level":"INFO","msg":"LOGGED reserve_below_20k RKC / Warren 2CdqgNNqf5FtymXgrwzRD77uSHgKzmCWnGXXVzwmjPqM venue=raydium mc=1180339.25778606 reserve=8916.0786","ts":1796265410.5388613}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796265415.0229368}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796265465.0412507}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 135, \"pump_events\": 0, \"run_log\": 8, \"wallet_events\": 8, \"watch_closed\": 3, \"watch_snapshots\": 141} pools_total=294091","ts":1796265496.633519}
+{"level":"INFO","msg":"new_pools pages=8 reached_prev=1 newest=2026-12-03T02:36:15Z","ts":1796265511.6549647}
+{"level":"WARN","msg":"429 on multi_followup; backoff 30s","ts":1796265516.6578982}
+{"level":"INFO","msg":"LOGGED reserve_below_20k ishoespeed / SOL BdVYpmCHsCt6gG9tvx7QZ2YE76ZB79snJixUJBgDwZ8c venue=pumpswap mc=637859058.6 reserve=0.00102","ts":1796265552.0566325}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Imagine / SOL 6YPjYzR7ws8fR2zw2R6kdoPTC7vd8v9xmcc2h4CdHKf8 venue=pumpswap mc=758161.345374778 reserve=0.0071","ts":1796265557.0741704}
+{"level":"INFO","msg":"LOGGED reserve_below_20k TRUMP / SOL 7HEQianVYJYG7kaRkfKrjhpxNeUgmKqFYTfUazYuGf1P venue=pumpswap mc=1448530763.37008 reserve=36.5428","ts":1796265557.0748122}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796265561.6756263}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796265606.6952207}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796265656.7107449}
