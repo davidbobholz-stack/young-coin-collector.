@@ -2345,3 +2345,11 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796323948.3333614}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796323993.366268}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796324038.3986728}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 530, \"pool_swaps\": 0, \"pools_seen\": 103, \"pump_events\": 0, \"run_log\": 5, \"wallet_events\": 0, \"watch_closed\": 6, \"watch_snapshots\": 65} pools_total=317307","ts":1796324069.562725}
+{"level":"INFO","msg":"new_pools pages=10 reached_prev=1 newest=2026-12-03T18:51:42Z","ts":1796324074.604725}
+{"level":"INFO","msg":"CANDIDATE STONK / PQS 9uH78g5Wfz3TvQQnBHjcJ5nn4SMoCoR18gVPdCVeCn5T venue=raydium age=0.62h mc=44059237 ath=44059237 tx24=8429 reserve=26675.2457 src=trending_5m","ts":1796324084.8371632}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796324099.8369114}
+{"level":"INFO","msg":"LOGGED reserve_below_20k PQC / SOL 4oVv2SyFjPTKwEK7QpkP3wDnCbJgDB1UZxU6qNWqjy8k venue=meteora-damm-v2 mc=879565.7543 reserve=17931.689","ts":1796324134.9803143}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796324154.8673437}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796324204.8978941}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796324249.9294796}
