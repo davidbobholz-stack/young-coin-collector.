@@ -2728,3 +2728,12 @@
 {"level":"INFO","msg":"new_pools pages=5 reached_prev=0 newest=2026-12-03T21:41:36Z","ts":1796334185.0402765}
 {"level":"INFO","msg":"STOP clean","ts":1796334185.0403256}
 {"level":"INFO","msg":"START pid=2225 pending_followups=442 overdue=0 run_seconds=14400.0 data=/home/runner/work/young-coin-collector./young-coin-collector./data-wt (overdue ones run now, flagged late)","ts":1796334225.758355}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 1, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 0, \"pump_events\": 0, \"run_log\": 1, \"wallet_events\": 0, \"watch_closed\": 1, \"watch_snapshots\": 0} pools_total=321665","ts":1796334227.122286}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796334257.152256}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796334297.1827655}
+{"level":"WARN","msg":"new_pools /new_pools?page=11 -> 401","ts":1796334337.3597577}
+{"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-12-03T21:38:13Z)","ts":1796334337.359883}
+{"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-12-03T21:43:27Z","ts":1796334337.3600538}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796334347.2120326}
+{"level":"INFO","msg":"CANDIDATE PQC / SOL 4ig9QFU3jm8NwLBHwERfzwJMqedkYSGyAbWXv1EVRKq1 venue=meteora-damm-v2 age=0.81h mc=1998508 ath=1998508 tx24=4675 reserve=34927.6096 src=trending_5m","ts":1796334377.2500083}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796334397.2434244}
