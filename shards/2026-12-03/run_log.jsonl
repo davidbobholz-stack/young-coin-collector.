@@ -306,3 +306,11 @@
 {"level":"INFO","msg":"new_pools pages=9 reached_prev=1 newest=2026-12-03T02:30:56Z","ts":1796265213.340383}
 {"level":"WARN","msg":"429 on ohlcv_5m; backoff 30s","ts":1796265218.329947}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796265263.348437}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 296, \"pool_swaps\": 0, \"pools_seen\": 146, \"pump_events\": 0, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 12, \"watch_snapshots\": 4} pools_total=293956","ts":1796265294.9716027}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796265309.988478}
+{"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-12-03T02:33:59Z","ts":1796265350.0095947}
+{"level":"INFO","msg":"LOGGED reserve_below_20k ishoespeed / SOL FwEosW9FLyPupzUWUN699iPn1LgVss34CRKKtkfrDUuo venue=pumpswap mc=606171.995334699 reserve=5.745788087e-05","ts":1796265355.42995}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796265360.0058486}
+{"level":"INFO","msg":"LOGGED reserve_below_20k RKC / Warren 2CdqgNNqf5FtymXgrwzRD77uSHgKzmCWnGXXVzwmjPqM venue=raydium mc=1180339.25778606 reserve=8916.0786","ts":1796265410.5388613}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796265415.0229368}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796265465.0412507}
