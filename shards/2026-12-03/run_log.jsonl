@@ -700,3 +700,10 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796276024.1372206}
 {"level":"INFO","msg":"new_pools pages=8 reached_prev=1 newest=2026-12-03T05:31:36Z","ts":1796276059.1682732}
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796276069.1531694}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 98, \"pump_events\": 0, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 6, \"watch_snapshots\": 29} pools_total=298154","ts":1796276100.6922429}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796276115.7096713}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796276155.7283974}
+{"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-12-03T05:34:07Z","ts":1796276195.7531662}
+{"level":"INFO","msg":"LOGGED reserve_below_20k THANKLATE / USDC PAA3FbDDjbUmyG4u2BjaZJYnSGgDf48u9DRMkLdSZZb venue=raydium mc=2585902.8 reserve=5.4773","ts":1796276201.0768175}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796276205.7467387}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796276250.766528}
