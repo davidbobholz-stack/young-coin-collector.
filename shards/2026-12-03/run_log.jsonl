@@ -90,3 +90,9 @@
 {"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-12-03T00:44:44Z","ts":1796258800.0733545}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796258807.6079223}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796258857.676807}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 3, \"ohlcv\": 512, \"pool_swaps\": 0, \"pools_seen\": 127, \"pump_events\": 0, \"run_log\": 7, \"wallet_events\": 6, \"watch_closed\": 2, \"watch_snapshots\": 33} pools_total=291330","ts":1796258889.3997855}
+{"level":"INFO","msg":"CANDIDATE GOTF / SOL FMbbwaEtHP2raGz8nSYznnc587JWdqkn951JzcSWSY9T venue=pumpswap age=9.23h mc=3364274208 ath=3364274208 tx24=5334 reserve=4101514.5906 src=trending_5m","ts":1796258895.0135863}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796258904.4653292}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796258949.5287538}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796258999.5955794}
+{"level":"INFO","msg":"CANDIDATE TERMINUS / SPCXx 4a4WEZF5XQoRYBW7JDUcHiGUP4dhSBd5VrgWoTbg1fQB venue=raydium age=3.89h mc=297175 ath=400634 tx24=24846 reserve=41026.1369 src=trending_1h","ts":1796259039.2118359}
