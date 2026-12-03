@@ -1653,3 +1653,9 @@
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796305038.4862432}
 {"level":"INFO","msg":"LOGGED reserve_below_20k Kibo / SOL 52PSW6Q7rFHW1nnPSxtGPgMVk97mWYp3mQVM6xFACd8u venue=pumpswap mc=188270569.0 reserve=0.1856","ts":1796305069.032557}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796305078.5157993}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 136, \"pump_events\": 0, \"run_log\": 9, \"wallet_events\": 0, \"watch_closed\": 8, \"watch_snapshots\": 53} pools_total=308540","ts":1796305109.575771}
+{"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-12-03T13:35:12Z","ts":1796305124.6060371}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796305134.601737}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796305184.6291354}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796305229.6604073}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796305274.6925964}
