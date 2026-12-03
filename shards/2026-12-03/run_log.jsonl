@@ -2218,3 +2218,10 @@
 {"level":"WARN","msg":"429 on trending; backoff 60s","ts":1796320437.707044}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796320527.7410421}
 {"level":"WARN","msg":"429 on trending; backoff 60s","ts":1796320557.7720258}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 7, \"pump_events\": 0, \"run_log\": 4, \"wallet_events\": 0, \"watch_closed\": 11, \"watch_snapshots\": 37} pools_total=315614","ts":1796320618.8132737}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796320648.8499932}
+{"level":"WARN","msg":"429 on trending; backoff 60s","ts":1796320678.8808925}
+{"level":"INFO","msg":"LOGGED reserve_below_20k QRL / SOL 2D9n2p9NeLbAXFkYFmLBmsR7dRCq7VBkWFX4LJZS1yU4 venue=pumpswap mc=109061603.5 reserve=0.0205","ts":1796320754.0441432}
+{"level":"INFO","msg":"LOGGED reserve_below_20k SQL / SOL 9sE1AcVnn8pawu3HVDhKUK5KarhREMPEZ8Ninr1daZhR venue=pumpswap mc=2241317.197 reserve=0.0068","ts":1796320758.9825094}
+{"level":"INFO","msg":"CANDIDATE \u5df4\u83f2\u7279 / SOL Gbgp34FsRiBpZiXVXNukQp8KdUWVGrU7NA7Eq7LcjAwE venue=pumpswap age=0.52h mc=1827653 ath=1827653 tx24=3200 reserve=24995.0639 src=trending_1h","ts":1796320763.9796085}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796320768.9216387}
