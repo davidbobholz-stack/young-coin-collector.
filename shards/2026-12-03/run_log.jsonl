@@ -925,3 +925,10 @@
 {"level":"INFO","msg":"new_pools pages=8 reached_prev=1 newest=2026-12-03T07:32:07Z","ts":1796283341.7659373}
 {"level":"WARN","msg":"429 on ohlcv_5m; backoff 30s","ts":1796283346.7106402}
 {"level":"WARN","msg":"429 on ohlcv_1m; backoff 30s","ts":1796283396.7750432}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 866, \"pool_swaps\": 0, \"pools_seen\": 88, \"pump_events\": 0, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 13, \"watch_snapshots\": 2} pools_total=300635","ts":1796283428.6423233}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796283443.7062564}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796283488.7742054}
+{"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-12-03T07:34:46Z","ts":1796283523.905371}
+{"level":"INFO","msg":"LOGGED reserve_below_20k QTC / QI DDVVh2Y3sDLePzm8DeGt72NFAcwKsLhZ9TFrpwKJqwX1 venue=raydium mc=16286055.5343235 reserve=13089.2566","ts":1796283529.2840366}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796283538.8392158}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796283588.9033017}
