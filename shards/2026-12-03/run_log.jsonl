@@ -1923,3 +1923,11 @@
 {"level":"INFO","msg":"new_pools pages=9 reached_prev=1 newest=2026-12-03T15:40:20Z","ts":1796312555.2359703}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796312565.1908398}
 {"level":"WARN","msg":"429 on multi_followup; backoff 30s","ts":1796312610.2291138}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 123, \"pump_events\": 0, \"run_log\": 9, \"wallet_events\": 0, \"watch_closed\": 23, \"watch_snapshots\": 103} pools_total=311751","ts":1796312641.482695}
+{"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-12-03T15:43:01Z","ts":1796312661.5410447}
+{"level":"INFO","msg":"CANDIDATE ACR / SOL GGEbvWE14XabQvbwrkPNGwQSJRYrKJmZKb1FMRC4KbGB venue=pumpswap age=3.91h mc=140515571 ath=140515571 tx24=2186 reserve=815129.5666 src=watch_refresh","ts":1796312672.0442185}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796312676.5217996}
+{"level":"INFO","msg":"LOGGED reserve_below_20k ZEC / BCAT CncHYATAZoXGQPG35e6a5wrimiK4z2ifLkB8BJGcsoHg venue=raydium mc=99467637.2990517 reserve=16664.9296","ts":1796312721.9655356}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796312736.555596}
+{"level":"INFO","msg":"CANDIDATE LMEOW / WBTC 5ZCKPK4iH6n1MdYWj7Addg4AmEUjgZEi49Yn3EB72ren venue=pumpswap age=1.20h mc=215039 ath=503884 tx24=23644 reserve=43885.3751 src=trending_5m","ts":1796312771.6147413}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796312786.5937629}
