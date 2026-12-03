@@ -323,3 +323,13 @@
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796265561.6756263}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796265606.6952207}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796265656.7107449}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 2, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 106, \"pump_events\": 0, \"run_log\": 9, \"wallet_events\": 2, \"watch_closed\": 5, \"watch_snapshots\": 90} pools_total=294197","ts":1796265688.256334}
+{"level":"INFO","msg":"new_pools pages=8 reached_prev=1 newest=2026-12-03T02:39:03Z","ts":1796265693.2798429}
+{"level":"INFO","msg":"CANDIDATE ZOTH / SOL 2GZAWvuxywCuo8jq1qoxb4M9CfS4X234spTs92K1A5Xe venue=pumpswap age=2.80h mc=465968 ath=465968 tx24=16876 reserve=120047.2318 src=trending_5m","ts":1796265703.2812386}
+{"level":"INFO","msg":"CANDIDATE XTEN / SOL D2zHBw8yWXvkQZ4LNudm9CwsWdcMbwdiv5D8xyjFUebu venue=pumpswap age=2.80h mc=424897 ath=424897 tx24=16639 reserve=113599.4606 src=trending_5m","ts":1796265703.2818499}
+{"level":"INFO","msg":"LOGGED reserve_below_20k TERMINUS / SOL EfkJxJutXYuR1hpgqr1aLeze77W4JC6NB88yXwbe9hwD venue=meteora-dlmm-pro mc=512579.647152705 reserve=10793.8052","ts":1796265703.2824664}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796265708.2725012}
+{"level":"INFO","msg":"CANDIDATE EXEN / SOL AKtp1HRnGKLkrb4Fy3MF5NUu9t4759REh5eCjxjSfUpD venue=pumpswap age=8.68h mc=103443129 ath=103443129 tx24=2171 reserve=717119.8373 src=trending_5m","ts":1796265748.32045}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796265758.294123}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796265803.3414304}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796265848.3618758}
