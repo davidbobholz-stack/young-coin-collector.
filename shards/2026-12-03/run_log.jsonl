@@ -716,3 +716,10 @@
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796276437.4054458}
 {"level":"INFO","msg":"STOP clean","ts":1796276445.4071572}
 {"level":"INFO","msg":"START pid=2472 pending_followups=413 overdue=1 run_seconds=14400.0 data=/home/runner/work/young-coin-collector./young-coin-collector./data-wt (overdue ones run now, flagged late)","ts":1796276478.8965623}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 1, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 0, \"pump_events\": 0, \"run_log\": 1, \"wallet_events\": 0, \"watch_closed\": 2, \"watch_snapshots\": 0} pools_total=298317","ts":1796276480.3816097}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796276505.448122}
+{"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-12-03T05:40:49Z","ts":1796276540.5852976}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796276567.7129536}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796276617.778034}
+{"level":"INFO","msg":"CANDIDATE USOI / SOL 5LXuRjcxgVxvUdarMbYD9kGNPnUTq8FAgMTcVApq2CaS venue=pumpswap age=10.69h mc=943208336 ath=943208336 tx24=2822 reserve=2133721.5186 src=trending_5m","ts":1796276647.9754736}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796276662.8433776}
