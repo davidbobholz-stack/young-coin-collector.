@@ -1063,3 +1063,10 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796287196.0130558}
 {"level":"INFO","msg":"new_pools pages=7 reached_prev=1 newest=2026-12-03T08:39:26Z","ts":1796287241.1206906}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796287258.2573369}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 2, \"ohlcv\": 285, \"pool_swaps\": 0, \"pools_seen\": 158, \"pump_events\": 0, \"run_log\": 7, \"wallet_events\": 0, \"watch_closed\": 4, \"watch_snapshots\": 32} pools_total=302331","ts":1796287289.9069767}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Buffett / SOL GCWzkzHPR2Ggf3DFbXQAmHehiXNX8ZHNZYS638nb1JV7 venue=pumpswap mc=643936626.7 reserve=5.011550334e-07","ts":1796287290.397298}
+{"level":"INFO","msg":"LOGGED reserve_below_20k TABHOARD / USDC 5NwcAUVehoxtETM9GPMzG9gazo5krdedjqsoT7wssJ7p venue=raydium mc=30100611.12 reserve=4.2279","ts":1796287308.890292}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796287331.3602312}
+{"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-12-03T08:42:27Z","ts":1796287376.431926}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796287391.4019141}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796287448.177879}
