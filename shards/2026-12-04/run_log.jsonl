@@ -1787,3 +1787,12 @@
 {"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-12-04T14:22:50Z","ts":1796394229.7700074}
 {"level":"WARN","msg":"429 on ohlcv_5m; backoff 30s","ts":1796394234.7650187}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796394284.7858932}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 3, \"ohlcv\": 1433, \"pool_swaps\": 0, \"pools_seen\": 138, \"pump_events\": 0, \"run_log\": 7, \"wallet_events\": 2, \"watch_closed\": 9, \"watch_snapshots\": 55} pools_total=344224","ts":1796394316.917024}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Suzy / SOL vpuw1H1Y2wMUwtiA9eo8jGaBa1cpznSig1ktX3Z28PA venue=meteora mc=408881.927868944 reserve=7861.3548","ts":1796394317.3019743}
+{"level":"INFO","msg":"LOGGED reserve_below_20k MUSK / SOL 54ucHhj5Van4udPZ169LPfcv36Hpta5KXJrnwAq2hxvx venue=pumpswap mc=249864349.2 reserve=0.0001915221096","ts":1796394322.455232}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Suzy / SOL 9JmUM8qjALgGf1jHMPbJrgiiX2MvVkaighsX648NV3La venue=meteora-dlmm-pro mc=431333.765875325 reserve=112.2457","ts":1796394322.4555829}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796394338.3163288}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796394386.166785}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796394431.1848192}
+{"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-12-04T14:25:38Z","ts":1796394461.2459848}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796394476.201519}
