@@ -1796,3 +1796,11 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796394431.1848192}
 {"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-12-04T14:25:38Z","ts":1796394461.2459848}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796394476.201519}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 69, \"pump_events\": 0, \"run_log\": 9, \"wallet_events\": 2, \"watch_closed\": 10, \"watch_snapshots\": 197} pools_total=344293","ts":1796394507.855274}
+{"level":"INFO","msg":"CANDIDATE DCTY / USDC 6cpRYDGdwERTpTisCL6xHiKm5GSr4rm1FHLfuRpf1mtS venue=raydium-clmm age=4.50h mc=32160087 ath=32268293 tx24=1007 reserve=31917816.3214 src=watch_refresh","ts":1796394508.2036493}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796394527.883547}
+{"level":"INFO","msg":"LOGGED reserve_below_20k SOLUMONS / SOL DgwCH5CeBktH2wj1mWtvaLkprU8htq9BvStZnLtujAdd venue=pumpswap mc=349775367.4 reserve=2.57049191681905e-07","ts":1796394557.9889848}
+{"level":"INFO","msg":"new_pools pages=2 reached_prev=1 newest=2026-12-04T14:27:57Z","ts":1796394567.9048486}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796394577.903409}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796394622.9253194}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796394667.948349}
