@@ -688,3 +688,9 @@
 {"level":"INFO","msg":"LOGGED reserve_below_20k MOOSUZY / SOL 9n5UzCbLynDu9uXkZNY4eMVZ8zVQVCa4SBWdXjxLyh6u venue=pumpswap mc=1501160551.8 reserve=0.0068","ts":1796362227.703865}
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796362247.2701347}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796362297.3006716}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 60, \"pump_events\": 0, \"run_log\": 7, \"wallet_events\": 0, \"watch_closed\": 6, \"watch_snapshots\": 147} pools_total=333039","ts":1796362328.5869267}
+{"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-12-04T05:29:57Z","ts":1796362333.6272361}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796362343.6161368}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796362388.6509092}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796362438.678826}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796362488.7240443}
