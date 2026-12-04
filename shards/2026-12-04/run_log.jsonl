@@ -1420,3 +1420,10 @@
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796383596.4954317}
 {"level":"INFO","msg":"LOGGED reserve_below_20k QRL / SOL 4tBQTme6qRHwytH785djZ53CuoiMmL2P9kZo5DZPgyMC venue=pumpswap mc=194714771656.215 reserve=0.0269","ts":1796383626.888187}
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796383641.5253358}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 41, \"pump_events\": 0, \"run_log\": 8, \"wallet_events\": 0, \"watch_closed\": 8, \"watch_snapshots\": 172} pools_total=340532","ts":1796383672.4592485}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796383687.4876552}
+{"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-12-04T11:27:19Z","ts":1796383727.5482118}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796383737.5212727}
+{"level":"INFO","msg":"LOGGED reserve_below_20k ACR / SOL GHrHGV21uRGCTamP756Gvp7vaQUEuqmyYHhHHFuL3hRQ venue=pumpswap mc=3194435087.81015 reserve=0.0268","ts":1796383772.8764796}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796383787.5537663}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796383837.5869052}
