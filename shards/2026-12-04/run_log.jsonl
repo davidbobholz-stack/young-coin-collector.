@@ -1615,3 +1615,11 @@
 {"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-12-04T13:00:22Z","ts":1796389362.4420555}
 {"level":"WARN","msg":"429 on ohlcv_5m; backoff 30s","ts":1796389367.4466662}
 {"level":"WARN","msg":"429 on ohlcv_1m; backoff 30s","ts":1796389417.4799652}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 2, \"ohlcv\": 817, \"pool_swaps\": 0, \"pools_seen\": 77, \"pump_events\": 0, \"run_log\": 9, \"wallet_events\": 4, \"watch_closed\": 5, \"watch_snapshots\": 13} pools_total=342486","ts":1796389448.636345}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796389463.676985}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796389508.7149389}
+{"level":"INFO","msg":"new_pools pages=7 reached_prev=1 newest=2026-12-04T13:03:13Z","ts":1796389553.7759109}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796389558.7452428}
+{"level":"INFO","msg":"CANDIDATE Suzy / SOL 8J8PNi7n269rFdxzyWzKDqgdT24tfrz38LBU38okTwWQ venue=pumpswap age=0.60h mc=372631 ath=478911 tx24=15248 reserve=43555.7181 src=trending_5m","ts":1796389593.7958117}
+{"level":"INFO","msg":"LOGGED reserve_below_20k BOOGIE / SOL BKyqxvbpJ3DTrN8iE4Ko97iZhT6zGmLUX6L8ckPkp9EE venue=pumpswap mc=2523856.294 reserve=0.001656629558","ts":1796389593.7962708}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796389608.7797048}
