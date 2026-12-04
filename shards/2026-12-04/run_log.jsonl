@@ -1551,3 +1551,10 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796387455.037692}
 {"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-12-04T12:28:39Z","ts":1796387485.0769708}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796387505.078042}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 2, \"ohlcv\": 1763, \"pool_swaps\": 0, \"pools_seen\": 52, \"pump_events\": 0, \"run_log\": 6, \"wallet_events\": 3, \"watch_closed\": 11, \"watch_snapshots\": 180} pools_total=341945","ts":1796387536.5056322}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796387556.5343597}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796387601.5646048}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796387646.5990376}
+{"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-12-04T12:31:57Z","ts":1796387686.6540477}
+{"level":"INFO","msg":"CANDIDATE FIGHT / SOL 9ZBVUvwRA8NCyB91YYAkTYvzXSGdNWGUiUC2KqdjZeLV venue=pumpswap age=6.22h mc=414497 ath=414497 tx24=34854 reserve=156753.2512 src=trending_5m","ts":1796387691.6584468}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796387696.6352847}
