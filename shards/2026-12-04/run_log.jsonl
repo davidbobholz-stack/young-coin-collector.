@@ -1355,3 +1355,13 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796381806.6067843}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796381856.6370623}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796381901.6655993}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 6, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 149, \"pump_events\": 0, \"run_log\": 5, \"wallet_events\": 0, \"watch_closed\": 9, \"watch_snapshots\": 20} pools_total=339915","ts":1796381932.5898116}
+{"level":"WARN","msg":"new_pools /new_pools?page=11 -> 401","ts":1796381937.6747658}
+{"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-12-04T10:45:12Z)","ts":1796381937.6748688}
+{"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-12-04T10:55:00Z","ts":1796381937.6749473}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796381947.6195185}
+{"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-12-04T10:58:36Z","ts":1796381992.656731}
+{"level":"WARN","msg":"429 on ohlcv_5m; backoff 30s","ts":1796381997.6493008}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796382047.6809535}
+{"level":"INFO","msg":"LOGGED reserve_below_20k WARNMEMO / USDC 7mh7CCVjNziQcNW1zsZKcc4dX6LwC6YbDV8nibzN6LE9 venue=raydium mc=563282.4688 reserve=14329.5114","ts":1796382088.1935422}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796382097.7181056}
