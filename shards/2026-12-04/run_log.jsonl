@@ -780,3 +780,10 @@
 {"level":"WARN","msg":"429 on multi_followup; backoff 30s","ts":1796365067.3208137}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796365117.3523035}
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796365162.3800256}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 6, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 73, \"pump_events\": 0, \"run_log\": 7, \"wallet_events\": 0, \"watch_closed\": 4, \"watch_snapshots\": 122} pools_total=333988","ts":1796365193.7194326}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Santa dog / SOL DCEURHgifsqUYRQ29AJznVrpEfvZMLoVgFQYp8nZ6Q61 venue=pumpswap mc=397853989.397854 reserve=2.694702005e-07","ts":1796365204.6182413}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796365208.750593}
+{"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-12-04T06:18:59Z","ts":1796365253.795796}
+{"level":"WARN","msg":"429 on ohlcv_5m; backoff 30s","ts":1796365258.7892544}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796365308.8967636}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796365358.930512}
