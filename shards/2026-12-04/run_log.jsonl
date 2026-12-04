@@ -1372,3 +1372,8 @@
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796382238.955789}
 {"level":"INFO","msg":"CANDIDATE Hanukkat / SOL DAGrtHBY1ce1rhXEjigZhLopEExEPSTCbgnoENN8p1sF venue=pumpswap age=0.71h mc=208965 ath=460514 tx24=8381 reserve=28700.137 src=trending_5m","ts":1796382269.0162964}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796382288.9853008}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 1, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 63, \"pump_events\": 0, \"run_log\": 7, \"wallet_events\": 0, \"watch_closed\": 16, \"watch_snapshots\": 63} pools_total=340055","ts":1796382319.897017}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796382339.9296587}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796382384.9588468}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796382429.9922495}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796382480.026767}
