@@ -2481,3 +2481,10 @@
 {"level":"WARN","msg":"429 on multi_followup; backoff 30s","ts":1796413724.3794942}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796413769.4456432}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796413814.5126352}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 137, \"pump_events\": 0, \"run_log\": 8, \"wallet_events\": 0, \"watch_closed\": 10, \"watch_snapshots\": 7} pools_total=353019","ts":1796413846.0815308}
+{"level":"INFO","msg":"new_pools pages=9 reached_prev=1 newest=2026-12-04T19:48:55Z","ts":1796413861.6994975}
+{"level":"WARN","msg":"429 on multi_followup; backoff 30s","ts":1796413871.9164717}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796413926.984093}
+{"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-12-04T19:50:04Z","ts":1796413962.0599566}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Burger / SOL 6LvpVCFpzEfPmuQmupHQVkozXoWnoCWJWt99foQtYVxQ venue=pumpswap mc=207195.7693 reserve=0.0063","ts":1796413980.3250663}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796413990.315027}
