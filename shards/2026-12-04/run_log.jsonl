@@ -2144,3 +2144,12 @@
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796404554.8927994}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796404604.9143488}
 {"level":"INFO","msg":"LOGGED reserve_below_20k Suzy / SOL D7eXaZL92iZWu44LHaJuT8cuN9T8D5PgCB7GQNZwVRxf venue=pumpswap mc=281223368.4 reserve=0.0064","ts":1796404655.2784472}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 85, \"pump_events\": 0, \"run_log\": 7, \"wallet_events\": 0, \"watch_closed\": 6, \"watch_snapshots\": 270} pools_total=348670","ts":1796404658.104782}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796404659.935466}
+{"level":"INFO","msg":"LOGGED reserve_below_20k LEADGOAT / USDC DFmn6uPqmqkiY4tqoFKVaK1i9YagbREVTgKVCPfbfhsf venue=raydium mc=607689.028 reserve=14870.0882","ts":1796404690.309673}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796404704.9517353}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796404749.9767914}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796404799.9958878}
+{"level":"WARN","msg":"new_pools /new_pools?page=11 -> 401","ts":1796404835.0641384}
+{"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-12-04T17:14:02Z)","ts":1796404835.0643811}
+{"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-12-04T17:17:31Z","ts":1796404835.064706}
