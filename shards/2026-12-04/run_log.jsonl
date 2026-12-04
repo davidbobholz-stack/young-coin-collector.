@@ -820,3 +820,12 @@
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796366227.4892452}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796366277.5211349}
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796366327.5639632}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 70, \"pump_events\": 0, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 8, \"watch_snapshots\": 84} pools_total=334358","ts":1796366358.8394668}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796366378.8672504}
+{"level":"INFO","msg":"new_pools pages=2 reached_prev=1 newest=2026-12-04T06:37:42Z","ts":1796366413.9047759}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796366423.899014}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796366468.9275877}
+{"level":"INFO","msg":"CANDIDATE CBUCKS / SOL 4bo2icfS8x2yKxQNKBGyxTBCqAbHcnGfxpQDEryUAj4a venue=raydium-clmm age=2.50h mc=521732 ath=560462 tx24=2894 reserve=51015.5833 src=watch_refresh","ts":1796366504.3179026}
+{"level":"INFO","msg":"LOGGED reserve_below_20k MINECRAFT2 / SOL CEdhjQw19W7iZUwnJGUayvfqzQe2wNiyo7ckUonRJYgY venue=pumpswap mc=303779848.5 reserve=2.491539336e-07","ts":1796366504.3183193}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Neuralink / SOL GudDjjr7JPMjRdmojG8UGmabNLEZkhmjEehA78itC6Qc venue=pumpswap mc=171356315.4 reserve=1.00816098e-06","ts":1796366509.3840935}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796366518.9581647}
