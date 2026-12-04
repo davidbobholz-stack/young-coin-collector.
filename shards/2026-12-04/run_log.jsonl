@@ -411,3 +411,9 @@
 {"level":"INFO","msg":"CANDIDATE QI / SOL BW6QDjTJVoAZ54niFH7Wr7fcKBWcx6VHpmESXJ8FguUp venue=pumpswap age=0.77h mc=2478122 ath=2478122 tx24=21773 reserve=114875.2185 src=trending_5m","ts":1796354389.0770001}
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796354399.0757847}
 {"level":"INFO","msg":"LOGGED reserve_below_20k QRL / SOL EkCzpi8c6Uj6wgYwxnnsshEtP6FmwHJjZpTYQSiD2sap venue=pumpswap mc=580436818474.8 reserve=0.0547","ts":1796354439.1121774}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 1, \"downtime\": 0, \"followup_results\": 3, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 60, \"pump_events\": 0, \"run_log\": 8, \"wallet_events\": 1, \"watch_closed\": 11, \"watch_snapshots\": 56} pools_total=329904","ts":1796354440.3623583}
+{"level":"INFO","msg":"CANDIDATE Jordglob / SOL 5rBbVuEK8WoTnodC6AkBatkQwLu1MSQwdUn5RPXPuxkC venue=pumpswap age=0.90h mc=5385124 ath=5385124 tx24=6264 reserve=160039.9808 src=trending_1h","ts":1796354449.110623}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796354454.1150875}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796354504.1474848}
+{"level":"WARN","msg":"429 on multi_followup; backoff 30s","ts":1796354549.1812632}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796354594.213408}
