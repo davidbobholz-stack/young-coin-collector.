@@ -1055,3 +1055,10 @@
 {"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-12-04T08:24:40Z","ts":1796372787.7807608}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796372807.7831454}
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796372857.8166692}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 2, \"ohlcv\": 478, \"pool_swaps\": 0, \"pools_seen\": 71, \"pump_events\": 0, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 5, \"watch_snapshots\": 177} pools_total=336880","ts":1796372889.309747}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796372904.3383658}
+{"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-12-04T08:26:37Z","ts":1796372939.3844833}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796372949.3750489}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796372999.402373}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Jesus / SOL 7iXcQELG1ysrF9r6nKQ4Yt8ZdaVzh6hoPy2KtJfTXYjh venue=meteora mc=280044.1664 reserve=15607.6637","ts":1796373044.678345}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796373054.431339}
