@@ -1365,3 +1365,10 @@
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796382047.6809535}
 {"level":"INFO","msg":"LOGGED reserve_below_20k WARNMEMO / USDC 7mh7CCVjNziQcNW1zsZKcc4dX6LwC6YbDV8nibzN6LE9 venue=raydium mc=563282.4688 reserve=14329.5114","ts":1796382088.1935422}
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796382097.7181056}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 3, \"ohlcv\": 756, \"pool_swaps\": 0, \"pools_seen\": 77, \"pump_events\": 0, \"run_log\": 10, \"wallet_events\": 0, \"watch_closed\": 9, \"watch_snapshots\": 89} pools_total=339992","ts":1796382128.8550193}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796382143.8882499}
+{"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-12-04T11:01:28Z","ts":1796382183.9216714}
+{"level":"WARN","msg":"429 on multi_followup; backoff 30s","ts":1796382188.9216723}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796382238.955789}
+{"level":"INFO","msg":"CANDIDATE Hanukkat / SOL DAGrtHBY1ce1rhXEjigZhLopEExEPSTCbgnoENN8p1sF venue=pumpswap age=0.71h mc=208965 ath=460514 tx24=8381 reserve=28700.137 src=trending_5m","ts":1796382269.0162964}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796382288.9853008}

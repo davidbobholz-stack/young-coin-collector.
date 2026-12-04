@@ -2067,7 +2067,7 @@
 {"attempts":1,"done_ts":1796371410.4250689,"due_ts":1796371364.2733562,"kind":"snapshot","label":"1h","next_try":1796371364.2733562,"pool":"6QBZTrQjWFe5o57yVivdHbjizXoWRV4pw5nZ9iCSgBby","state":"done"}
 {"attempts":0,"done_ts":null,"due_ts":1796454164.2733562,"kind":"snapshot","label":"24h","next_try":1796454164.2733562,"pool":"6QBZTrQjWFe5o57yVivdHbjizXoWRV4pw5nZ9iCSgBby","state":"pending"}
 {"attempts":0,"done_ts":null,"due_ts":1796540564.2733562,"kind":"snapshot","label":"48h","next_try":1796540564.2733562,"pool":"6QBZTrQjWFe5o57yVivdHbjizXoWRV4pw5nZ9iCSgBby","state":"pending"}
-{"attempts":0,"done_ts":null,"due_ts":1796382164.2733562,"kind":"snapshot","label":"4h","next_try":1796382164.2733562,"pool":"6QBZTrQjWFe5o57yVivdHbjizXoWRV4pw5nZ9iCSgBby","state":"pending"}
+{"attempts":1,"done_ts":1796382185.5304916,"due_ts":1796382164.2733562,"kind":"snapshot","label":"4h","next_try":1796382164.2733562,"pool":"6QBZTrQjWFe5o57yVivdHbjizXoWRV4pw5nZ9iCSgBby","state":"done"}
 {"attempts":0,"done_ts":null,"due_ts":1796454464.2733562,"kind":"ohlcv","label":"ohlcv24","next_try":1796454464.2733562,"pool":"6QBZTrQjWFe5o57yVivdHbjizXoWRV4pw5nZ9iCSgBby","state":"pending"}
 {"attempts":0,"done_ts":null,"due_ts":1796540864.2733562,"kind":"ohlcv","label":"ohlcv48","next_try":1796540864.2733562,"pool":"6QBZTrQjWFe5o57yVivdHbjizXoWRV4pw5nZ9iCSgBby","state":"pending"}
 {"attempts":1,"done_ts":1796240875.1829574,"due_ts":1796240747.0880806,"kind":"snapshot","label":"15m","next_try":1796240747.0880806,"pool":"6QMHKtrN8f6aqDphoFFcbYWAm7m2KwXyfFFRDUiA9bum","state":"done"}
@@ -5227,6 +5227,13 @@
 {"attempts":1,"done_ts":1795402916.058694,"due_ts":1795402791.1047094,"kind":"snapshot","label":"4h","next_try":1795402791.1047094,"pool":"DAFdkZDWht9t1Y52fcwwxYKyBTTpWp8M3H5Qz5EVprfg","state":"done"}
 {"attempts":1,"done_ts":1795475238.4139004,"due_ts":1795475091.1047094,"kind":"ohlcv","label":"ohlcv24","next_try":1795475091.1047094,"pool":"DAFdkZDWht9t1Y52fcwwxYKyBTTpWp8M3H5Qz5EVprfg","state":"done"}
 {"attempts":1,"done_ts":1795564471.3308303,"due_ts":1795561491.1047094,"kind":"ohlcv","label":"ohlcv48","next_try":1795561491.1047094,"pool":"DAFdkZDWht9t1Y52fcwwxYKyBTTpWp8M3H5Qz5EVprfg","state":"done"}
+{"attempts":0,"done_ts":null,"due_ts":1796383133.9540713,"kind":"snapshot","label":"15m","next_try":1796383133.9540713,"pool":"DAGrtHBY1ce1rhXEjigZhLopEExEPSTCbgnoENN8p1sF","state":"pending"}
+{"attempts":0,"done_ts":null,"due_ts":1796385833.9540713,"kind":"snapshot","label":"1h","next_try":1796385833.9540713,"pool":"DAGrtHBY1ce1rhXEjigZhLopEExEPSTCbgnoENN8p1sF","state":"pending"}
+{"attempts":0,"done_ts":null,"due_ts":1796468633.9540713,"kind":"snapshot","label":"24h","next_try":1796468633.9540713,"pool":"DAGrtHBY1ce1rhXEjigZhLopEExEPSTCbgnoENN8p1sF","state":"pending"}
+{"attempts":0,"done_ts":null,"due_ts":1796555033.9540713,"kind":"snapshot","label":"48h","next_try":1796555033.9540713,"pool":"DAGrtHBY1ce1rhXEjigZhLopEExEPSTCbgnoENN8p1sF","state":"pending"}
+{"attempts":0,"done_ts":null,"due_ts":1796396633.9540713,"kind":"snapshot","label":"4h","next_try":1796396633.9540713,"pool":"DAGrtHBY1ce1rhXEjigZhLopEExEPSTCbgnoENN8p1sF","state":"pending"}
+{"attempts":0,"done_ts":null,"due_ts":1796468933.9540713,"kind":"ohlcv","label":"ohlcv24","next_try":1796468933.9540713,"pool":"DAGrtHBY1ce1rhXEjigZhLopEExEPSTCbgnoENN8p1sF","state":"pending"}
+{"attempts":0,"done_ts":null,"due_ts":1796555333.9540713,"kind":"ohlcv","label":"ohlcv48","next_try":1796555333.9540713,"pool":"DAGrtHBY1ce1rhXEjigZhLopEExEPSTCbgnoENN8p1sF","state":"pending"}
 {"attempts":1,"done_ts":1795411951.3917575,"due_ts":1795411488.9095566,"kind":"snapshot","label":"15m","next_try":1795411488.9095566,"pool":"DB7iXnCocE7iw4CUuVSd7f2kD56wZSbkVwKXGZoSasT7","state":"done"}
 {"attempts":1,"done_ts":1795414199.8587277,"due_ts":1795414188.9095566,"kind":"snapshot","label":"1h","next_try":1795414188.9095566,"pool":"DB7iXnCocE7iw4CUuVSd7f2kD56wZSbkVwKXGZoSasT7","state":"done"}
 {"attempts":1,"done_ts":1795497042.39486,"due_ts":1795496988.9095566,"kind":"snapshot","label":"24h","next_try":1795496988.9095566,"pool":"DB7iXnCocE7iw4CUuVSd7f2kD56wZSbkVwKXGZoSasT7","state":"done"}
