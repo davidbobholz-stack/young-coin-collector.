@@ -2608,3 +2608,12 @@
 {"level":"INFO","msg":"LOGGED reserve_below_20k ACR / USDC 5LbMptgeHQJmhx7bFh9qjzKergWZAQRmiS3DCLA3dshp venue=orca mc=2865819.448 reserve=367.9102","ts":1796417582.4119804}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796417595.1750307}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796417640.2407243}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 66, \"pump_events\": 0, \"run_log\": 5, \"wallet_events\": 6, \"watch_closed\": 5, \"watch_snapshots\": 179} pools_total=354707","ts":1796417681.9761965}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796417695.30644}
+{"level":"WARN","msg":"new_pools /new_pools?page=11 -> 401","ts":1796417735.6355956}
+{"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-12-04T20:48:03Z)","ts":1796417735.6357894}
+{"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-12-04T20:51:36Z","ts":1796417735.6359687}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796417755.5956693}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796417805.6608467}
+{"level":"INFO","msg":"new_pools pages=9 reached_prev=1 newest=2026-12-04T20:54:26Z","ts":1796417845.8402872}
+{"level":"WARN","msg":"429 on multi_followup; backoff 30s","ts":1796417850.7262285}
