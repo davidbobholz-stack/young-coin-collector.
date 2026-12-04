@@ -563,3 +563,12 @@
 {"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-12-04T04:31:16Z","ts":1796358776.8768213}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796358786.814416}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796358836.8437426}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 144, \"pump_events\": 0, \"run_log\": 8, \"wallet_events\": 0, \"watch_closed\": 8, \"watch_snapshots\": 48} pools_total=331729","ts":1796358868.1020157}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796358888.1747904}
+{"level":"WARN","msg":"new_pools /new_pools?page=11 -> 401","ts":1796358933.2774634}
+{"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-12-04T04:31:16Z)","ts":1796358933.2776086}
+{"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-12-04T04:33:03Z","ts":1796358933.2777245}
+{"level":"WARN","msg":"429 on multi_followup; backoff 30s","ts":1796358938.2029986}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796358983.2344086}
+{"level":"INFO","msg":"CANDIDATE Bob / SOL 92ymgod6tawknn4ejxHfYZcwuLpfbSsiFQbF1TjyWuyA venue=pumpswap age=1.41h mc=267430 ath=432679 tx24=23870 reserve=39167.4138 src=trending_5m","ts":1796359013.2694905}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796359028.2778826}
