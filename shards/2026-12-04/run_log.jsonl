@@ -1153,3 +1153,10 @@
 {"level":"INFO","msg":"LOGGED reserve_below_20k RSA / SOL Bf7uYu1PXuJViq77dGs4hJ282VoLEELu5P1TietnLDc9 venue=pumpswap mc=39372338.8993723 reserve=1.543418194e-06","ts":1796375689.760126}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796375694.414573}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796375744.4503767}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 146, \"pump_events\": 0, \"run_log\": 7, \"wallet_events\": 0, \"watch_closed\": 7, \"watch_snapshots\": 132} pools_total=337843","ts":1796375775.7653892}
+{"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-12-04T09:14:54Z","ts":1796375785.8151488}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796375790.8023071}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796375835.8297613}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796375875.8654697}
+{"level":"INFO","msg":"CANDIDATE Jesus / SOL 3e8mgPvCQST7L355oTPVRpbbcZUQtChASVEU4rHjGvGE venue=pumpswap age=0.82h mc=334151 ath=437006 tx24=23820 reserve=37990.2829 src=trending_1h","ts":1796375916.002371}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796375925.898938}
