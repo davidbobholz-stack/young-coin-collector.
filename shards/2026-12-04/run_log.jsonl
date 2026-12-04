@@ -1588,3 +1588,11 @@
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796388548.0632658}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796388598.0953732}
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796388648.130263}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 1, \"downtime\": 0, \"followup_results\": 2, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 17, \"pump_events\": 0, \"run_log\": 6, \"wallet_events\": 1, \"watch_closed\": 10, \"watch_snapshots\": 108} pools_total=342303","ts":1796388679.1277673}
+{"level":"INFO","msg":"LOGGED reserve_below_20k JAGENT / SOL Btc8Eom7K2giyuEbpJu763LRsY82KhNSKBDV3NnFPK4f venue=pumpswap mc=346805.3241 reserve=12602.4824","ts":1796388679.4253783}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796388699.1701627}
+{"level":"INFO","msg":"CANDIDATE PQC / SOL DiVMqiLxUKdXuAAXTZBfu9gwJQpNnzFTsNY9dETdSBsV venue=pumpswap age=0.53h mc=1041347 ath=1041347 tx24=15985 reserve=46183.2587 src=trending_1h","ts":1796388729.2292473}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796388744.2089524}
+{"level":"INFO","msg":"LOGGED reserve_below_20k COTUS / SOL HzPbjFqFTP5TebAEjorFCUXSa9rVX3ePTDV24uCXxx8P venue=pumpswap mc=1123449346.2 reserve=0.0664","ts":1796388774.6705186}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796388789.2678893}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796388839.2989826}
