@@ -1002,3 +1002,10 @@
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796371275.6889102}
 {"level":"INFO","msg":"LOGGED reserve_below_20k Santa dog / SOL 7tZMWhQeDuUEhJgHAovZ7j5ESDafJWJRR6GZeSgU3Crn venue=pumpswap mc=1163974719.56397 reserve=8.16493012e-07","ts":1796371306.098078}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796371315.7223244}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 2, \"ohlcv\": 1318, \"pool_swaps\": 0, \"pools_seen\": 43, \"pump_events\": 0, \"run_log\": 7, \"wallet_events\": 4, \"watch_closed\": 8, \"watch_snapshots\": 144} pools_total=336221","ts":1796371347.4224734}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796371367.453745}
+{"level":"INFO","msg":"new_pools pages=8 reached_prev=1 newest=2026-12-04T08:00:48Z","ts":1796371407.5011637}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796371417.4872332}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Hanukkah / SOL Cpdnv82QDwvRhhZL84umxLob6cUieDKnr16zVcZNockG venue=pumpswap mc=1616645.696 reserve=0.0067","ts":1796371452.5493643}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796371462.514991}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796371507.5427978}
