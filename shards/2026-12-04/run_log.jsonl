@@ -1515,3 +1515,10 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796386488.150798}
 {"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-12-04T12:13:36Z","ts":1796386528.2007058}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796386538.1816747}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 46, \"pump_events\": 0, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 9, \"watch_snapshots\": 261} pools_total=341619","ts":1796386569.1906514}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796386584.2235897}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796386629.2890558}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796386679.3391786}
+{"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-12-04T12:16:39Z","ts":1796386719.3859496}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Lucy / SOL AzY7TaB3fBsxU5pJxYGCmPS17Ur5ifUiixGp8jJHWidc venue=pumpswap mc=255011.8746 reserve=0.0067","ts":1796386724.3740458}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796386734.3808339}
