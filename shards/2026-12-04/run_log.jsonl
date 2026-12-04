@@ -2119,3 +2119,10 @@
 {"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-12-04T17:00:01Z","ts":1796403789.2580047}
 {"level":"WARN","msg":"429 on ohlcv_5m; backoff 30s","ts":1796403799.1971166}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796403869.265835}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 8, \"ohlcv\": 1022, \"pool_swaps\": 0, \"pools_seen\": 166, \"pump_events\": 0, \"run_log\": 7, \"wallet_events\": 1, \"watch_closed\": 10, \"watch_snapshots\": 28} pools_total=348245","ts":1796403901.1871486}
+{"level":"INFO","msg":"new_pools pages=2 reached_prev=1 newest=2026-12-04T17:04:17Z","ts":1796403906.2197707}
+{"level":"WARN","msg":"429 on ohlcv_1m; backoff 30s","ts":1796403936.2597215}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796403991.5511718}
+{"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-12-04T17:06:17Z","ts":1796404046.6477597}
+{"level":"INFO","msg":"LOGGED reserve_below_20k ZAT / SOL 3ywsqVbqvHxG2114QxrNGGBJwCpEPxpkm3xsstGTWJNQ venue=pumpswap mc=2573808767.23388 reserve=69.027","ts":1796404061.585876}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796404076.5793715}
