@@ -1305,3 +1305,11 @@
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796380267.7309582}
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796380317.7614048}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796380367.8032904}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 5, \"pools_seen\": 81, \"pump_events\": 0, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 10, \"watch_snapshots\": 96} pools_total=339393","ts":1796380398.7210073}
+{"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-12-04T10:30:23Z","ts":1796380403.777621}
+{"level":"INFO","msg":"CANDIDATE Speter / SOL 5dHAHLmpXyoV8uGTwJhd4oQbAEiWZPatw2HtwnaWmBvW venue=pumpswap age=0.65h mc=298975 ath=524216 tx24=20057 reserve=25448.5647 src=trending_5m","ts":1796380413.9316409}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796380418.7515302}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796380463.7819085}
+{"level":"INFO","msg":"CANDIDATE Jesus / SOL HFqSgJSh8fcmv46Rq2rwfx48jVUhbg8rrPaTmznYzfke venue=pumpswap age=0.52h mc=460941 ath=460941 tx24=15013 reserve=41093.2268 src=trending_1h","ts":1796380498.8352048}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796380508.8140306}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796380558.8531122}
