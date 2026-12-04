@@ -194,3 +194,11 @@
 {"level":"INFO","msg":"new_pools pages=7 reached_prev=1 newest=2026-12-04T01:38:02Z","ts":1796348376.57257}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796348386.5649953}
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796348436.9010458}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 89, \"pump_events\": 0, \"run_log\": 7, \"wallet_events\": 1, \"watch_closed\": 8, \"watch_snapshots\": 159} pools_total=327792","ts":1796348468.5875328}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796348483.6186092}
+{"level":"INFO","msg":"new_pools pages=3 reached_prev=1 newest=2026-12-04T01:39:15Z","ts":1796348513.656952}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796348528.6510453}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796348578.6809928}
+{"level":"INFO","msg":"CANDIDATE Ibex / SOL 4Luso4AVAnCWwtjXvcy9J7WUqNqfstKHMvZHSw7fxjty venue=pumpswap age=0.65h mc=376397 ath=457654 tx24=15361 reserve=31193.952 src=trending_5m","ts":1796348614.0633101}
+{"level":"INFO","msg":"CANDIDATE USFF / SOL DsvPsmwNwkcASkrinn4w5CuVKgcrxiprA4xGskwd1UeR venue=pumpswap age=2.27h mc=142127711 ath=142127711 tx24=3273 reserve=833280.6373 src=trending_5m","ts":1796348618.7989416}
+{"level":"INFO","msg":"STOP clean","ts":1796348625.7633395}
