@@ -995,3 +995,10 @@
 {"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-12-04T07:45:08Z)","ts":1796371124.3622842}
 {"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-12-04T07:55:02Z","ts":1796371124.3623888}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796371134.3099892}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 7, \"ohlcv\": 13, \"pool_swaps\": 0, \"pools_seen\": 191, \"pump_events\": 0, \"run_log\": 8, \"wallet_events\": 0, \"watch_closed\": 4, \"watch_snapshots\": 28} pools_total=336178","ts":1796371165.5955348}
+{"level":"INFO","msg":"new_pools pages=2 reached_prev=1 newest=2026-12-04T07:56:07Z","ts":1796371170.630865}
+{"level":"WARN","msg":"429 on ohlcv_1m; backoff 30s","ts":1796371185.6251254}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796371230.656324}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796371275.6889102}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Santa dog / SOL 7tZMWhQeDuUEhJgHAovZ7j5ESDafJWJRR6GZeSgU3Crn venue=pumpswap mc=1163974719.56397 reserve=8.16493012e-07","ts":1796371306.098078}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796371315.7223244}
