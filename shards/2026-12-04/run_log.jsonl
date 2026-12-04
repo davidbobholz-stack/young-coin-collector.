@@ -829,3 +829,9 @@
 {"level":"INFO","msg":"LOGGED reserve_below_20k MINECRAFT2 / SOL CEdhjQw19W7iZUwnJGUayvfqzQe2wNiyo7ckUonRJYgY venue=pumpswap mc=303779848.5 reserve=2.491539336e-07","ts":1796366504.3183193}
 {"level":"INFO","msg":"LOGGED reserve_below_20k Neuralink / SOL GudDjjr7JPMjRdmojG8UGmabNLEZkhmjEehA78itC6Qc venue=pumpswap mc=171356315.4 reserve=1.00816098e-06","ts":1796366509.3840935}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796366518.9581647}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 1, \"downtime\": 0, \"followup_results\": 2, \"ohlcv\": 117, \"pool_swaps\": 0, \"pools_seen\": 32, \"pump_events\": 0, \"run_log\": 9, \"wallet_events\": 7, \"watch_closed\": 4, \"watch_snapshots\": 166} pools_total=334390","ts":1796366550.2939272}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796366575.3251095}
+{"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-12-04T06:41:49Z","ts":1796366610.3799536}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796366625.3681705}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796366670.4037201}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796366715.437426}
