@@ -2425,3 +2425,9 @@
 {"level":"INFO","msg":"new_pools pages=7 reached_prev=1 newest=2026-12-04T19:20:01Z","ts":1796412169.461027}
 {"level":"WARN","msg":"429 on ohlcv_5m; backoff 30s","ts":1796412179.4527237}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796412234.5197337}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 3, \"ohlcv\": 71, \"pool_swaps\": 5, \"pools_seen\": 143, \"pump_events\": 0, \"run_log\": 9, \"wallet_events\": 2, \"watch_closed\": 15, \"watch_snapshots\": 49} pools_total=352174","ts":1796412266.116878}
+{"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-12-04T19:22:03Z","ts":1796412276.1929097}
+{"level":"INFO","msg":"CANDIDATE JESUSINU / SOL B51ArLRVGxNbdXseFPxyq2mDs7ArYGaEhfoD8pGEEMgY venue=pumpswap age=0.68h mc=451030 ath=470752 tx24=11712 reserve=44202.8869 src=trending_5m","ts":1796412316.757109}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796412326.74711}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796412371.8139017}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796412416.878184}
