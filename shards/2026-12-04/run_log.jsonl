@@ -1990,3 +1990,9 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796399998.1381805}
 {"level":"INFO","msg":"new_pools pages=7 reached_prev=1 newest=2026-12-04T15:58:57Z","ts":1796400043.1688468}
 {"level":"WARN","msg":"429 on ohlcv_5m; backoff 30s","ts":1796400048.1668477}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 129, \"pump_events\": 0, \"run_log\": 9, \"wallet_events\": 0, \"watch_closed\": 9, \"watch_snapshots\": 23} pools_total=346516","ts":1796400079.7498815}
+{"level":"WARN","msg":"429 on ohlcv_1m; backoff 30s","ts":1796400104.7830253}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796400149.8024406}
+{"level":"INFO","msg":"new_pools pages=3 reached_prev=1 newest=2026-12-04T16:00:17Z","ts":1796400184.8291388}
+{"level":"INFO","msg":"CANDIDATE QI / SOL 8pc86J5Yw9M5o8pWPQmsYBZa1UAcyguf9zbhaDG9sLc3 venue=pumpswap age=1.99h mc=850669 ath=1150044 tx24=16516 reserve=26594.2721 src=trending_5m","ts":1796400194.9966793}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796400209.833726}
