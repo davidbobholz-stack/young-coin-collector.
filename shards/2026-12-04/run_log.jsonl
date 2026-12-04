@@ -244,3 +244,9 @@
 {"level":"INFO","msg":"CANDIDATE PQC / SOL A6Jvq9US8F7Tk1J6tTLC7RiHTvhZ7SKsTBZzi7H31Cvb venue=raydium-clmm age=1.43h mc=508014 ath=554113 tx24=1546 reserve=47724.1411 src=trending_5m","ts":1796349739.6305108}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796349749.6287766}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796349794.6585512}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 1, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 78, \"pump_events\": 0, \"run_log\": 7, \"wallet_events\": 0, \"watch_closed\": 8, \"watch_snapshots\": 128} pools_total=328222","ts":1796349825.9718816}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796349841.0025296}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796349896.0310786}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796349946.0604374}
+{"level":"INFO","msg":"new_pools pages=10 reached_prev=1 newest=2026-12-04T02:03:50Z","ts":1796349991.1113474}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796349996.099}
