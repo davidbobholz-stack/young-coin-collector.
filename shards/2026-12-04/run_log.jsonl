@@ -835,3 +835,10 @@
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796366625.3681705}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796366670.4037201}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796366715.437426}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 2, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 124, \"pump_events\": 0, \"run_log\": 6, \"wallet_events\": 2, \"watch_closed\": 5, \"watch_snapshots\": 134} pools_total=334514","ts":1796366746.7528532}
+{"level":"INFO","msg":"new_pools pages=3 reached_prev=1 newest=2026-12-04T06:43:34Z","ts":1796366751.7901223}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796366756.786718}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796366806.8169417}
+{"level":"INFO","msg":"CANDIDATE QEPE / SOL 9NDsHEKh8GAJ9MkeGCCPZxFXXvp5tXNBdsNNmKFjvXcB venue=raydium-clmm age=1.52h mc=554099 ath=554099 tx24=1703 reserve=51067.641 src=trending_5m","ts":1796366836.8678823}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796366856.84477}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796366901.8764603}
