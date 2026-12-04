@@ -2617,3 +2617,10 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796417805.6608467}
 {"level":"INFO","msg":"new_pools pages=9 reached_prev=1 newest=2026-12-04T20:54:26Z","ts":1796417845.8402872}
 {"level":"WARN","msg":"429 on multi_followup; backoff 30s","ts":1796417850.7262285}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 140, \"pump_events\": 0, \"run_log\": 9, \"wallet_events\": 0, \"watch_closed\": 11, \"watch_snapshots\": 20} pools_total=354847","ts":1796417882.2925215}
+{"level":"INFO","msg":"CANDIDATE MRV / SOL 8cHgUpWE5nbgEiNv13nSi2kE9L7vcAUsud7P6wwaEuih venue=pumpswap age=6.03h mc=404103 ath=404103 tx24=32522 reserve=150646.6939 src=trending_5m","ts":1796417892.5871685}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796417897.3621655}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796417937.4269886}
+{"level":"INFO","msg":"CANDIDATE QI / SOL 9yUAfPsPvPzTukGuGRaoth9bj81kBoowSJrhUSCMYud6 venue=meteora-damm-v2 age=1.31h mc=1461098 ath=1461098 tx24=8467 reserve=27822.1009 src=trending_5m","ts":1796417967.523923}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796417987.5029402}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796418037.569731}
