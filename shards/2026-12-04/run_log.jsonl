@@ -337,3 +337,10 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796352239.3190749}
 {"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-12-04T02:43:01Z","ts":1796352274.3734078}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796352294.3508668}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 6, \"ohlcv\": 208, \"pool_swaps\": 0, \"pools_seen\": 72, \"pump_events\": 0, \"run_log\": 7, \"wallet_events\": 2, \"watch_closed\": 10, \"watch_snapshots\": 74} pools_total=329211","ts":1796352326.1535878}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796352346.1820896}
+{"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-12-04T02:45:02Z","ts":1796352386.218484}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796352396.2166846}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Jordglob / SOL 9seF7bpF3GBTg5WYDh8cLJ1xpHTPwx4Ntd5Ap4tU4sbQ venue=pumpswap mc=524785.607965068 reserve=0.0068","ts":1796352431.2888181}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796352441.2490683}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796352486.2819448}
