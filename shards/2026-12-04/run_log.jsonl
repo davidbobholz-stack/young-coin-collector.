@@ -312,3 +312,9 @@
 {"level":"WARN","msg":"429 on ohlcv_5m; backoff 30s","ts":1796351483.1357515}
 {"level":"INFO","msg":"CANDIDATE Jordglob / SOL EsghL3sRhB8GjgjPV2Jv5hfmYjY5VskBR6s9Kf1pkLmR venue=pumpswap age=1.44h mc=415722 ath=415722 tx24=50201 reserve=49323.2811 src=trending_5m","ts":1796351523.172231}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796351528.1797998}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 1, \"downtime\": 0, \"followup_results\": 4, \"ohlcv\": 114, \"pool_swaps\": 0, \"pools_seen\": 69, \"pump_events\": 0, \"run_log\": 8, \"wallet_events\": 2, \"watch_closed\": 5, \"watch_snapshots\": 138} pools_total=328941","ts":1796351559.495831}
+{"level":"INFO","msg":"CANDIDATE HILLHOUSE / SOL 35HzHBN84RyyurrTUmj3oNdp4v99rZUB3rFxYY4LPngJ venue=pumpswap age=0.57h mc=419879 ath=419879 tx24=14639 reserve=27530.5137 src=trending_5m","ts":1796351565.1220644}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796351579.5273201}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796351634.55631}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796351684.5847924}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796351729.6165197}
