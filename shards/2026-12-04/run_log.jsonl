@@ -2015,3 +2015,11 @@
 {"level":"INFO","msg":"LOGGED reserve_below_20k Galactic / SOL GPaNJULBvrYAc7TBrPMHtL1Ef5w97UX8QnqfybfZqVGd venue=pumpswap mc=479274.866279275 reserve=1.299862643e-06","ts":1796400722.4468575}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796400747.115849}
 {"level":"WARN","msg":"429 on multi_watch; backoff 60s","ts":1796400777.1739645}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 93, \"pump_events\": 0, \"run_log\": 6, \"wallet_events\": 2, \"watch_closed\": 9, \"watch_snapshots\": 243} pools_total=346864","ts":1796400838.7921638}
+{"level":"INFO","msg":"CANDIDATE Suzy / SOL vpuw1H1Y2wMUwtiA9eo8jGaBa1cpznSig1ktX3Z28PA venue=meteora age=3.61h mc=322697 ath=408882 tx24=3127 reserve=24822.6606 src=watch_refresh","ts":1796400839.00818}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796400868.808818}
+{"level":"WARN","msg":"429 on new_pools; backoff 60s","ts":1796400898.8349848}
+{"level":"WARN","msg":"new_pools /new_pools?page=11 -> 401","ts":1796400983.8940449}
+{"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-12-04T16:10:00Z)","ts":1796400983.89421}
+{"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-12-04T16:13:07Z","ts":1796400983.8943596}
+{"level":"WARN","msg":"429 on multi_followup; backoff 30s","ts":1796400988.8561993}
