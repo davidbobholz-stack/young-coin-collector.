@@ -50,3 +50,11 @@
 {"level":"INFO","msg":"new_pools pages=10 reached_prev=1 newest=2026-12-04T00:22:11Z","ts":1796343938.6456578}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796343958.8169518}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796344008.845906}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 95, \"pool_swaps\": 0, \"pools_seen\": 131, \"pump_events\": 0, \"run_log\": 6, \"wallet_events\": 3, \"watch_closed\": 10, \"watch_snapshots\": 43} pools_total=326075","ts":1796344040.3319795}
+{"level":"INFO","msg":"new_pools pages=8 reached_prev=1 newest=2026-12-04T00:25:41Z","ts":1796344055.4546714}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796344063.9167755}
+{"level":"INFO","msg":"CANDIDATE SC / SOL 2Wikdu6nPB9pJigbbZxXuHVVAF7u9nkoGE8AU31zrYZc venue=pumpswap age=1.01h mc=1328062 ath=1328062 tx24=10167 reserve=30796.6759 src=trending_5m","ts":1796344098.978734}
+{"level":"INFO","msg":"CANDIDATE PQC Panic / SOL 2dXEYmGyvZ2ydU7ScKKHvnxo8GG6HtNhnS8RvVqmeu7N venue=pumpswap age=6.32h mc=402955 ath=402955 tx24=47271 reserve=223967.8422 src=trending_5m","ts":1796344103.9762564}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796344108.9486115}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796344153.9774973}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796344199.0060747}
