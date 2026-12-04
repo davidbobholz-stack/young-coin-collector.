@@ -1937,3 +1937,10 @@
 {"level":"WARN","msg":"429 on ohlcv_1m; backoff 30s","ts":1796398402.8222232}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796398466.2679605}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796398511.2879827}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 3, \"ohlcv\": 1136, \"pool_swaps\": 0, \"pools_seen\": 96, \"pump_events\": 0, \"run_log\": 5, \"wallet_events\": 0, \"watch_closed\": 6, \"watch_snapshots\": 27} pools_total=346021","ts":1796398543.2250502}
+{"level":"INFO","msg":"new_pools pages=7 reached_prev=1 newest=2026-12-04T15:32:16Z","ts":1796398548.2506866}
+{"level":"INFO","msg":"CANDIDATE Suzy / SOL BL3UEQdSgr5G5tuzahKFFezTR7CdRhFLScKAawrMGneo venue=pumpswap age=0.74h mc=781161 ath=781161 tx24=21993 reserve=33270.8551 src=trending_5m","ts":1796398568.6014342}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796398573.6004531}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796398618.618671}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796398668.6368508}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796398718.6561313}
