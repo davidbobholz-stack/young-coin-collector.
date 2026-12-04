@@ -716,3 +716,10 @@
 {"level":"INFO","msg":"new_pools pages=2 reached_prev=0 newest=2026-12-04T05:43:36Z","ts":1796363065.5043976}
 {"level":"INFO","msg":"STOP clean","ts":1796363065.5044885}
 {"level":"INFO","msg":"START pid=2343 pending_followups=501 overdue=1 run_seconds=14400.0 data=/home/runner/work/young-coin-collector./young-coin-collector./data-wt (overdue ones run now, flagged late)","ts":1796363096.5932791}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 1, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 0, \"pump_events\": 0, \"run_log\": 1, \"wallet_events\": 0, \"watch_closed\": 0, \"watch_snapshots\": 0} pools_total=333323","ts":1796363097.8097072}
+{"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-12-04T05:44:42Z","ts":1796363122.8620367}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796363127.8432667}
+{"level":"WARN","msg":"429 on trending; backoff 60s","ts":1796363157.878795}
+{"level":"INFO","msg":"CANDIDATE QEPE / SOL ARzTF2Xzjqkz1g6bm7j18xFEWPWkGw3X5vcvb7ND7Qrw venue=pumpswap age=0.73h mc=4877954 ath=4877954 tx24=5651 reserve=151004.0688 src=trending_5m","ts":1796363222.933557}
+{"level":"INFO","msg":"CANDIDATE ELON / SOL CPTCFBogVZGkqmb41myBxa47jxYxzXKDornKphG84Fvb venue=pumpswap age=0.66h mc=299220 ath=512648 tx24=15644 reserve=33603.8204 src=trending_5m","ts":1796363233.1550357}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796363247.9128633}
