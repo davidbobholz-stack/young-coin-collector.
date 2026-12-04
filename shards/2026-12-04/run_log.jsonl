@@ -2009,3 +2009,9 @@
 {"level":"INFO","msg":"new_pools pages=9 reached_prev=1 newest=2026-12-04T16:06:44Z","ts":1796400535.2881615}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796400540.229345}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796400595.4579015}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 93, \"pump_events\": 0, \"run_log\": 6, \"wallet_events\": 3, \"watch_closed\": 8, \"watch_snapshots\": 215} pools_total=346771","ts":1796400631.7862816}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796400671.8688536}
+{"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-12-04T16:10:00Z","ts":1796400701.9048269}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Galactic / SOL GPaNJULBvrYAc7TBrPMHtL1Ef5w97UX8QnqfybfZqVGd venue=pumpswap mc=479274.866279275 reserve=1.299862643e-06","ts":1796400722.4468575}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796400747.115849}
+{"level":"WARN","msg":"429 on multi_watch; backoff 60s","ts":1796400777.1739645}
