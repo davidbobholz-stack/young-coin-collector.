@@ -1146,3 +1146,10 @@
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796375497.9831326}
 {"level":"INFO","msg":"LOGGED reserve_below_20k STRK / USDC 5PUE55W93ARUv9HDTBQBbPSuW2pngW8GWxoqGQPDniXG venue=meteora-dlmm-pro mc=249010733.731716 reserve=246.9107","ts":1796375533.482334}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796375543.0160766}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 49, \"pump_events\": 0, \"run_log\": 7, \"wallet_events\": 3, \"watch_closed\": 2, \"watch_snapshots\": 239} pools_total=337697","ts":1796375574.3223765}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796375589.3512745}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796375639.3817163}
+{"level":"INFO","msg":"new_pools pages=9 reached_prev=1 newest=2026-12-04T09:12:20Z","ts":1796375684.4293993}
+{"level":"INFO","msg":"LOGGED reserve_below_20k RSA / SOL Bf7uYu1PXuJViq77dGs4hJ282VoLEELu5P1TietnLDc9 venue=pumpswap mc=39372338.8993723 reserve=1.543418194e-06","ts":1796375689.760126}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796375694.414573}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796375744.4503767}
