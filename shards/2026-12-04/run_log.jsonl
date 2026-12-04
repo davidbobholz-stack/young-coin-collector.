@@ -1528,3 +1528,11 @@
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796386830.4301972}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796386875.4658785}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796386915.4985476}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 1, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 21, \"pump_events\": 0, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 6, \"watch_snapshots\": 39} pools_total=341700","ts":1796386946.4280343}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796386966.4596612}
+{"level":"INFO","msg":"new_pools pages=7 reached_prev=1 newest=2026-12-04T12:20:04Z","ts":1796387001.5092044}
+{"level":"WARN","msg":"429 on ohlcv_1m; backoff 30s","ts":1796387016.5013747}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796387061.5321388}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Jesus / SOL GbbP5Wv5VYgkqVVJeSF8bHZrKnQkRXvqjfoBDJpoWWNi venue=meteora-damm-v2 mc=356115.7753 reserve=6.584809671e-05","ts":1796387091.8054006}
+{"level":"INFO","msg":"LOGGED reserve_below_20k SI / SOL 9XzxdRpBcsVY2AdxBLYj2iVSANxW3WVvThafSd2A3C9S venue=pumpswap mc=427703150.6 reserve=68.0677","ts":1796387091.8058069}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796387106.5637877}
