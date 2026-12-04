@@ -463,3 +463,9 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796355899.0089328}
 {"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-12-04T03:43:56Z","ts":1796355934.042858}
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796355954.050525}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 95, \"pump_events\": 0, \"run_log\": 7, \"wallet_events\": 0, \"watch_closed\": 8, \"watch_snapshots\": 166} pools_total=330589","ts":1796355985.3290606}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796356005.3865845}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Neuralink / SOL FKfpmuWXAinHPDJ9VDdXxWSdvaJrJ7BVXjzZ27zc7J79 venue=pumpswap mc=8571022.122 reserve=0.0137","ts":1796356040.4233446}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796356050.415832}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796356095.4430728}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796356135.477396}
