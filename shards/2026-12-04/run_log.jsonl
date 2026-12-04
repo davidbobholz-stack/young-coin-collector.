@@ -1703,3 +1703,10 @@
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796391914.6540604}
 {"level":"INFO","msg":"STOP clean","ts":1796391927.6563535}
 {"level":"INFO","msg":"START pid=2418 pending_followups=511 overdue=0 run_seconds=14400.0 data=/home/runner/work/young-coin-collector./young-coin-collector./data-wt (overdue ones run now, flagged late)","ts":1796391964.7812574}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 1, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 0, \"pump_events\": 0, \"run_log\": 1, \"wallet_events\": 0, \"watch_closed\": 0, \"watch_snapshots\": 0} pools_total=343399","ts":1796391966.2964423}
+{"level":"INFO","msg":"new_pools pages=2 reached_prev=1 newest=2026-12-04T13:44:34Z","ts":1796391971.3295465}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Suzy / SOL WqMVs99KARduuV6AKDrCz16sx2V4GKhyTze1PPYsAbL venue=pumpswap mc=260920.6428 reserve=18847.1275","ts":1796391981.4254565}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796391991.3187191}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796392026.3361244}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796392076.3587854}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796392126.3798227}
