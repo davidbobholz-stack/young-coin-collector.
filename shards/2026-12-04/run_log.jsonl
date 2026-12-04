@@ -2271,3 +2271,8 @@
 {"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-12-04T18:05:48Z)","ts":1796407950.8574772}
 {"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-12-04T18:09:24Z","ts":1796407950.8576546}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796407978.584808}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 80, \"pool_swaps\": 0, \"pools_seen\": 163, \"pump_events\": 0, \"run_log\": 8, \"wallet_events\": 0, \"watch_closed\": 14, \"watch_snapshots\": 17} pools_total=350235","ts":1796408010.2076073}
+{"level":"INFO","msg":"new_pools pages=7 reached_prev=1 newest=2026-12-04T18:11:38Z","ts":1796408025.328788}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Jesus / USDC 77pRtnSxhVJeFuVvRqTPHwnZqwd55udtAXEfruiA6fpM venue=meteora mc=1032487.805 reserve=3213.6835","ts":1796408064.4768302}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796408087.4856913}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796408154.3898687}
