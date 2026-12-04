@@ -2170,3 +2170,10 @@
 {"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-12-04T17:19:52Z)","ts":1796405172.5071294}
 {"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-12-04T17:23:29Z","ts":1796405172.5072844}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796405182.4682608}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 3, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 126, \"pump_events\": 0, \"run_log\": 8, \"wallet_events\": 0, \"watch_closed\": 8, \"watch_snapshots\": 12} pools_total=349049","ts":1796405214.067341}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796405229.087455}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796405279.1073227}
+{"level":"INFO","msg":"new_pools pages=9 reached_prev=1 newest=2026-12-04T17:25:48Z","ts":1796405314.1304464}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Suzy / SOL Ba6bYvg89YHVKkudiWopLfa2GNoSHH16aHrCcbfHAkFM venue=pumpswap mc=861386.3227 reserve=15471.9765","ts":1796405329.140903}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796405334.1259587}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796405384.1431463}
