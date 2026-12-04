@@ -1390,3 +1390,12 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796382827.0830364}
 {"level":"INFO","msg":"new_pools pages=10 reached_prev=1 newest=2026-12-04T11:11:27Z","ts":1796382862.142936}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796382877.1169262}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 138, \"pump_events\": 0, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 7, \"watch_snapshots\": 127} pools_total=340302","ts":1796382908.1169863}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796382923.1554163}
+{"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-12-04T11:14:14Z","ts":1796382963.1881557}
+{"level":"WARN","msg":"429 on multi_followup; backoff 30s","ts":1796382968.1875312}
+{"level":"INFO","msg":"LOGGED reserve_below_20k SI / SOL 8D6Smg4S6cSpdLhBkqRWFk3LaoSxYrZA4bAGUDEHiUYj venue=pumpswap mc=486694.9106 reserve=0.0067","ts":1796383013.57868}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Pois / SOL 9bdsRMZt3TyisS9nmT3hMAp4h4Qh4Cwnr18BZNaTYGCX venue=meteora-dlmm-pro mc=2772880.74608301 reserve=1217.9957","ts":1796383013.578945}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796383018.2485063}
+{"level":"INFO","msg":"LOGGED reserve_below_20k STC / SOL 7mT59qS3L2daiH2LF7uyE7K6ngR6mUTF1U5xby36jRHQ venue=pumpswap mc=392817501.4 reserve=3.42574638116023e-07","ts":1796383048.6150625}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796383068.2802906}
