@@ -369,3 +369,11 @@
 {"level":"WARN","msg":"429 on ohlcv_5m; backoff 30s","ts":1796353161.6561465}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796353206.6843407}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796353256.7354627}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 363, \"pool_swaps\": 0, \"pools_seen\": 96, \"pump_events\": 0, \"run_log\": 8, \"wallet_events\": 5, \"watch_closed\": 5, \"watch_snapshots\": 29} pools_total=329444","ts":1796353288.287472}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796353308.3178847}
+{"level":"INFO","msg":"new_pools pages=10 reached_prev=1 newest=2026-12-04T02:58:27Z","ts":1796353343.3642159}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796353360.9768157}
+{"level":"INFO","msg":"CANDIDATE SUZY / SOL BL6vf2rAhnfmEQabVEH3nCScX3fJmF8LzhDbBLPCUwaQ venue=pumpswap age=7.93h mc=285224 ath=454823 tx24=3276 reserve=39381.6462 src=trending_5m","ts":1796353391.1434793}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796353406.0076113}
+{"level":"INFO","msg":"LOGGED reserve_below_20k LOCKMOTH / USDC F69oBGYGAXmoqf7E4YGNAffn4vTPtMrWRsgY94Zk7T33 venue=raydium mc=590797.8676 reserve=14592.52","ts":1796353446.0427828}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796353451.0363028}
