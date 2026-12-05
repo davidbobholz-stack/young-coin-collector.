@@ -2229,3 +2229,10 @@
 {"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-12-05T18:45:48Z)","ts":1796496819.4620864}
 {"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-12-05T18:50:17Z","ts":1796496819.4622116}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796496839.3866317}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 2, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 148, \"pump_events\": 0, \"run_log\": 8, \"wallet_events\": 0, \"watch_closed\": 14, \"watch_snapshots\": 14} pools_total=383756","ts":1796496870.6579955}
+{"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-12-05T18:52:39Z","ts":1796496880.6805537}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796496895.6777973}
+{"level":"INFO","msg":"CANDIDATE QUANTONK / SOL GYkK5N1CSHVk6QJ5eRVL1D21ScLhXZZdYikPt4iSF56m venue=pumpswap age=3.56h mc=623547 ath=623547 tx24=6678 reserve=50672.6026 src=trending_5m","ts":1796496940.706438}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796496945.7008896}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796496990.7234974}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796497035.7415159}
