@@ -1226,3 +1226,14 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 60s","ts":1796466595.5203226}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796466685.5472763}
 {"level":"WARN","msg":"429 on new_pools; backoff 60s","ts":1796466715.572576}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 115, \"pump_events\": 0, \"run_log\": 5, \"wallet_events\": 0, \"watch_closed\": 8, \"watch_snapshots\": 15} pools_total=373101","ts":1796466776.8546846}
+{"level":"WARN","msg":"new_pools /new_pools?page=11 -> 401","ts":1796466782.0021605}
+{"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-12-05T10:20:12Z)","ts":1796466782.0022917}
+{"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-12-05T10:27:59Z","ts":1796466782.0024068}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796466806.8806493}
+{"level":"WARN","msg":"429 on new_pools; backoff 60s","ts":1796466836.9586751}
+{"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-12-05T10:30:52Z","ts":1796466902.4317565}
+{"level":"INFO","msg":"CANDIDATE ACR / SOL 4X5RwyJdBVPDhTeiyAb5MjF7K6UNJQAaCbJ6F9NfEQVc venue=pumpswap age=10.10h mc=2689079 ath=2701832 tx24=1074 reserve=101246.9894 src=watch_refresh","ts":1796466912.7470276}
+{"level":"INFO","msg":"CANDIDATE IRR / SOL 9m3MRns1nseTKBc9G79wTRqkrtiSYNYm339GEN4S2TP venue=pumpswap age=10.06h mc=1459378 ath=1462046 tx24=1193 reserve=74546.9674 src=watch_refresh","ts":1796466922.4194021}
+{"level":"INFO","msg":"CANDIDATE PCB / SOL DK1JwE1jxN5yHX94gMhpnjNqhzyJPLqmv2K7UJeprSYq venue=pumpswap age=10.01h mc=1958491 ath=1960650 tx24=1196 reserve=86054.0647 src=watch_refresh","ts":1796466922.4199307}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796466926.9883828}
