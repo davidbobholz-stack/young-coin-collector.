@@ -516,3 +516,11 @@
 {"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-12-05T04:07:36Z","ts":1796443784.2639434}
 {"level":"WARN","msg":"429 on ohlcv_1m; backoff 30s","ts":1796443806.1084166}
 {"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-12-05T04:09:54Z","ts":1796443868.091706}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 5, \"ohlcv\": 92, \"pool_swaps\": 0, \"pools_seen\": 129, \"pump_events\": 0, \"run_log\": 5, \"wallet_events\": 0, \"watch_closed\": 7, \"watch_snapshots\": 44} pools_total=365805","ts":1796443930.47861}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Jesus / SOL 2cPuTft45iGUQcPS2mCpp8bFcyPFWz7CZ2ELyHtqGqfw venue=pumpswap mc=1018888.778 reserve=0.0057","ts":1796443931.0352907}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Jesus / SOL C5PHjZpvQNCzt2KMfSXzxWjWxQP4zr2CGKhJf1JycDHU venue=pumpswap mc=1109413830.3 reserve=0.0057","ts":1796443996.725545}
+{"level":"INFO","msg":"LOGGED reserve_below_20k MURTIN / SOL fyz5emjTdBeNfZ6nMyemnDJc8U2rMfvt9KKnvBRkNfM venue=pumpswap mc=1322795516.7 reserve=0.0113","ts":1796443996.7259429}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796444033.2331834}
+{"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-12-05T04:11:40Z","ts":1796444068.2952213}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Jesus / SOL 55pHoxSoWWRejejVxZYoxRbRZ1un9yHUS8w4SJ2jYKqP venue=pumpswap mc=536188.9792 reserve=46.3967","ts":1796444091.5261245}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Intel AI / SOL 4KYpLEZ63mpC7MfuEd8nLwkLuZCRVaKZheqmPj4rQW43 venue=pumpswap mc=1673398380.2734 reserve=1.247044883e-06","ts":1796444091.526531}
