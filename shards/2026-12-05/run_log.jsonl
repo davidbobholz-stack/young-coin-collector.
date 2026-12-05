@@ -1421,3 +1421,9 @@
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796472418.802994}
 {"level":"INFO","msg":"CANDIDATE P=NIS / SOL 2P3Rh9YZPss7aNhQdNspD7QEfMjaDK24ui8aZt4zGAxF venue=pumpswap age=0.64h mc=4087196 ath=4087196 tx24=5354 reserve=126230.6106 src=trending_1h","ts":1796472448.8706703}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796472468.8292534}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 1, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 1, \"pump_events\": 0, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 8, \"watch_snapshots\": 122} pools_total=374763","ts":1796472500.3195715}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796472520.3477137}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796472565.3718784}
+{"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-12-05T12:07:04Z","ts":1796472605.4048107}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796472610.4020298}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796472655.4304807}
