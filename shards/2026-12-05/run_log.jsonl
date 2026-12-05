@@ -543,3 +543,11 @@
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796444770.904806}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796444828.1260736}
 {"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-12-05T04:26:01Z","ts":1796444863.2071319}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 2, \"ohlcv\": 377, \"pool_swaps\": 0, \"pools_seen\": 62, \"pump_events\": 0, \"run_log\": 6, \"wallet_events\": 3, \"watch_closed\": 7, \"watch_snapshots\": 105} pools_total=366175","ts":1796444889.2747355}
+{"level":"INFO","msg":"CANDIDATE VIDA / SOL 3EY9ExdSEghqoSLKBNbn1vEv6Gdo9hLyUrE2yF1arWnZ venue=pumpswap age=3.56h mc=27936461 ath=27936461 tx24=2355 reserve=334076.801 src=watch_refresh","ts":1796444889.7987213}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796444904.1768467}
+{"level":"INFO","msg":"LOGGED reserve_below_20k GangCat / SOL 8U3uBEX72EhcjUeYFjqEJ4KxNiwmPdBGXEZqeJVTLjFE venue=pumpswap mc=448777178.2 reserve=3.16511666642154e-07","ts":1796444934.8015249}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796444961.2801123}
+{"level":"INFO","msg":"LOGGED reserve_below_20k P=SSY / SOL HfdVrfvVK49fJxcqUpwkJ9BvQQf8iLAM8WM5MGzykgiX venue=pumpswap mc=237445.2058 reserve=0.0057","ts":1796444991.5233977}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796445006.321736}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796445056.3651404}
