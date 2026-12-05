@@ -2530,3 +2530,13 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796506074.4168103}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796506124.4505932}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796506169.514953}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 121, \"pump_events\": 0, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 19, \"watch_snapshots\": 67} pools_total=387400","ts":1796506200.8198164}
+{"level":"WARN","msg":"new_pools /new_pools?page=11 -> 401","ts":1796506205.909201}
+{"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-12-05T21:22:51Z)","ts":1796506205.9093535}
+{"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-12-05T21:26:45Z","ts":1796506205.9094722}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796506215.8443363}
+{"level":"INFO","msg":"CANDIDATE MEMESTONK / SOL 3QEjh8vMM5ohiKvoZ4zTuk3XXxxGT6dGYRwznktzENuM venue=pumpswap age=0.51h mc=426988 ath=426988 tx24=12843 reserve=42375.652 src=trending_5m","ts":1796506245.8780813}
+{"level":"INFO","msg":"CANDIDATE UNKN / SOL M2TDt7W1jr7AENNxoWrC2VbyXZtvjoCadt1DUhgcN4D venue=pumpswap age=0.68h mc=700438 ath=700438 tx24=20745 reserve=34755.9992 src=trending_5m","ts":1796506245.8786047}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796506255.8737543}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796506305.9596188}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796506350.9781325}
