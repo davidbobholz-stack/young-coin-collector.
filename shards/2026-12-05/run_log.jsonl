@@ -1056,3 +1056,14 @@
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796461126.0716605}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796461176.0986354}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796461221.12764}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 86, \"pump_events\": 0, \"run_log\": 5, \"wallet_events\": 0, \"watch_closed\": 13, \"watch_snapshots\": 14} pools_total=371635","ts":1796461252.6645765}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796461267.6954784}
+{"level":"WARN","msg":"new_pools /new_pools?page=11 -> 401","ts":1796461302.8893132}
+{"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-12-05T08:48:20Z)","ts":1796461302.8894958}
+{"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-12-05T08:58:24Z","ts":1796461302.8896937}
+{"level":"WARN","msg":"429 on ohlcv_1m; backoff 30s","ts":1796461317.7229338}
+{"level":"INFO","msg":"new_pools pages=2 reached_prev=1 newest=2026-12-05T09:00:00Z","ts":1796461357.7576656}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796461367.7524767}
+{"level":"INFO","msg":"LOGGED reserve_below_20k KINDELIA / SOL 8m9dKEMSsp9L1MURSgPeTXqTBwjMJWabu6GUkGfndeFH venue=pumpswap mc=253384.285653384 reserve=0.001488303856","ts":1796461408.1208928}
+{"level":"INFO","msg":"LOGGED reserve_below_20k BTC / SOL 2zE8zjXbAqzXcKMQgwBDCgeeac6bjj9kxxUrVkYG3NZb venue=pumpswap mc=224263610.1 reserve=1.92688400035053e-07","ts":1796461413.1617973}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796461417.7891192}
