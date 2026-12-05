@@ -2734,3 +2734,9 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796512163.2309115}
 {"level":"INFO","msg":"new_pools pages=2 reached_prev=1 newest=2026-12-05T23:06:59Z","ts":1796512193.2763426}
 {"level":"INFO","msg":"LOGGED reserve_below_20k ACR / USDC 2G2UgetckacoxNywpFbkrmd8FiTyYAfywP4dAMDKkrBn venue=meteora-damm-v2 mc=3219987.439 reserve=11425.9065","ts":1796512224.85771}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 174, \"pump_events\": 0, \"run_log\": 9, \"wallet_events\": 0, \"watch_closed\": 14, \"watch_snapshots\": 68} pools_total=389976","ts":1796512231.2107978}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796512266.7757702}
+{"level":"INFO","msg":"LOGGED reserve_below_20k HYPE / SOL 3tJY6q4QpKXxH4mFdHHFgYFZDDyn74XsMu5Y8DaYQ99Z venue=meteora-dlmm-pro mc=48707948.9456813 reserve=8544.4312","ts":1796512297.2053604}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796512330.313878}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796512375.3506212}
+{"level":"INFO","msg":"new_pools pages=10 reached_prev=1 newest=2026-12-05T23:10:57Z","ts":1796512415.4175029}
