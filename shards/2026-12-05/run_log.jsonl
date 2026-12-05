@@ -1596,3 +1596,11 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796477985.0652354}
 {"level":"INFO","msg":"new_pools pages=8 reached_prev=1 newest=2026-12-05T13:37:40Z","ts":1796478020.4062731}
 {"level":"WARN","msg":"429 on ohlcv_5m; backoff 30s","ts":1796478030.0901964}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 9, \"pool_swaps\": 0, \"pools_seen\": 109, \"pump_events\": 0, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 16, \"watch_snapshots\": 29} pools_total=376547","ts":1796478061.6949754}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796478076.724114}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796478116.7499638}
+{"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-12-05T13:40:57Z","ts":1796478156.7811244}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796478166.7789762}
+{"level":"INFO","msg":"LOGGED reserve_below_20k DIAMOND / SOL GvLLNNysxdLxox5bXhLsjTtdnWxp9YA2pBqeEdn2VfCv venue=pumpswap mc=266613334.2 reserve=2.146000471e-07","ts":1796478207.3579426}
+{"level":"INFO","msg":"LOGGED reserve_below_20k 988 / SOL 6X19bnNys5w9woGzNMHBf1k3VwSuXoJvjZLQM3bbGKyH venue=pumpswap mc=273386636.2 reserve=0.0054","ts":1796478207.358235}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796478216.8089283}
