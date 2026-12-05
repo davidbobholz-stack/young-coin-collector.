@@ -2131,3 +2131,11 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796494224.9603682}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796494269.980461}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796494320.0176713}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 2, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 107, \"pump_events\": 0, \"run_log\": 5, \"wallet_events\": 0, \"watch_closed\": 14, \"watch_snapshots\": 11} pools_total=382629","ts":1796494351.3970032}
+{"level":"INFO","msg":"new_pools pages=10 reached_prev=1 newest=2026-12-05T18:10:13Z","ts":1796494361.417936}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796494376.60264}
+{"level":"INFO","msg":"new_pools pages=1 reached_prev=1 newest=2026-12-05T18:10:49Z","ts":1796494406.6283538}
+{"level":"INFO","msg":"CANDIDATE Warren / USDC CaiUHWCenBeW5sQCYmXDe11qitrrMLVVhKqHuayQyYCG venue=raydium-clmm age=5.54h mc=32202225 ath=32305439 tx24=1007 reserve=32253557.1689 src=watch_refresh","ts":1796494411.9957027}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796494426.6197352}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796494477.1092236}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796494522.1298075}
