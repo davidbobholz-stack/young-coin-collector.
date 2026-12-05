@@ -2753,3 +2753,13 @@
 {"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-12-05T23:10:57Z)","ts":1796512762.012914}
 {"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-12-05T23:16:15Z","ts":1796512762.0130384}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796512792.177436}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 168, \"pump_events\": 0, \"run_log\": 8, \"wallet_events\": 0, \"watch_closed\": 10, \"watch_snapshots\": 18} pools_total=390263","ts":1796512823.4773676}
+{"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-12-05T23:18:35Z","ts":1796512828.5204747}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796512874.2103558}
+{"level":"INFO","msg":"CANDIDATE USAR / SOL 8bBzQHk2r3Aq2rKzfZf9RmmeckJcgwSA7SsKrf82k3yV venue=pumpswap age=9.91h mc=83706003 ath=83706003 tx24=2389 reserve=575335.423 src=watch_refresh","ts":1796512904.401638}
+{"level":"INFO","msg":"LOGGED reserve_below_20k POLYBEAR / SOL Gt5r3Na5xtH3J7SoveqyGoEWvcZ9swnW2xauJJiQ2J7w venue=pumpswap mc=309061238.6 reserve=2.26202952160154e-07","ts":1796512913.1942472}
+{"level":"INFO","msg":"LOGGED reserve_below_20k CIES / SOL H2VxCc6LZ2qCKUhFzg8qiT7iXWJorDvFBfwevzFxzdhz venue=pumpswap mc=314053612.371902 reserve=0.0056","ts":1796512913.1946716}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Quantum AI / SOL HTjiodo1Lbe6HLFLHz7CXhACXHe5V2dTpVsQroxd5GTC venue=pumpswap mc=240174695.7 reserve=1.941929605e-07","ts":1796512928.8019266}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796512942.7738674}
+{"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-12-05T23:19:59Z","ts":1796512982.8193345}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796512990.152863}
