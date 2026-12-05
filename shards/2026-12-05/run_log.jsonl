@@ -145,3 +145,10 @@
 {"level":"WARN","msg":"429 on ohlcv_5m; backoff 30s","ts":1796432625.8746822}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796432681.7583752}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796432728.8066738}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 4, \"ohlcv\": 844, \"pool_swaps\": 0, \"pools_seen\": 118, \"pump_events\": 0, \"run_log\": 9, \"wallet_events\": 1, \"watch_closed\": 6, \"watch_snapshots\": 32} pools_total=361267","ts":1796432760.360738}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796432775.3875935}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796432815.4186103}
+{"level":"INFO","msg":"new_pools pages=10 reached_prev=1 newest=2026-12-05T01:04:29Z","ts":1796432855.4598136}
+{"level":"INFO","msg":"CANDIDATE P=NIS / SOL HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB venue=pumpswap age=0.54h mc=557824 ath=557824 tx24=36738 reserve=53144.7576 src=trending_5m","ts":1796432862.257043}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796432867.2795284}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796432917.3095176}
