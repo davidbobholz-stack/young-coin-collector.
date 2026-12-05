@@ -1117,3 +1117,12 @@
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796462876.4142823}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796462926.4409425}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796462976.468895}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 1, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 97, \"pump_events\": 0, \"run_log\": 7, \"wallet_events\": 6, \"watch_closed\": 13, \"watch_snapshots\": 161} pools_total=372181","ts":1796463008.08322}
+{"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-12-05T09:28:01Z","ts":1796463008.1181612}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796463023.11417}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796463068.9102087}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796463120.706113}
+{"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-12-05T09:30:51Z","ts":1796463160.765931}
+{"level":"INFO","msg":"LOGGED reserve_below_20k FOILHAT / USDC 7x9idNLS4Sd92LRb1fQpiHTFuA7A6Y8jDm3QeAWggHzJ venue=raydium mc=584583.1788 reserve=14547.3892","ts":1796463171.270105}
+{"level":"INFO","msg":"LOGGED reserve_below_20k PORNHUB / SOL JrYojvseD4rrXtrH7Y1dwK5Fv6ip39356vcS3mhwEDn venue=pumpswap mc=303871869.1 reserve=2.241925723e-07","ts":1796463171.2705283}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796463175.7353706}
