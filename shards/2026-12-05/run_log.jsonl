@@ -756,3 +756,9 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796451882.0207663}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796451927.0488007}
 {"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-12-05T06:22:49Z","ts":1796451962.0816975}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 2, \"ohlcv\": 601, \"pool_swaps\": 0, \"pools_seen\": 66, \"pump_events\": 0, \"run_log\": 5, \"wallet_events\": 0, \"watch_closed\": 7, \"watch_snapshots\": 21} pools_total=368748","ts":1796451986.8023849}
+{"level":"WARN","msg":"429 on ohlcv_5m; backoff 30s","ts":1796451986.8344872}
+{"level":"INFO","msg":"new_pools pages=3 reached_prev=1 newest=2026-12-05T06:25:24Z","ts":1796452040.4349608}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796452059.185955}
+{"level":"INFO","msg":"LOGGED reserve_below_20k \u82f1\u4f1f\u8fbe / SOL APFbgTCB6k5ecaLetM2rNNyHQDNoBxG6C1SpiFFTkard venue=pumpswap mc=407749006.3 reserve=0.0057","ts":1796452111.8877482}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796452122.6702833}
