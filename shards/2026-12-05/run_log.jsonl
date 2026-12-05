@@ -293,3 +293,9 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796436906.5596297}
 {"level":"INFO","msg":"new_pools pages=8 reached_prev=1 newest=2026-12-05T02:13:18Z","ts":1796436951.604972}
 {"level":"WARN","msg":"429 on ohlcv_5m; backoff 30s","ts":1796436957.0122883}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 3, \"ohlcv\": 3660, \"pool_swaps\": 0, \"pools_seen\": 95, \"pump_events\": 0, \"run_log\": 8, \"wallet_events\": 4, \"watch_closed\": 15, \"watch_snapshots\": 12} pools_total=363057","ts":1796437012.557007}
+{"level":"WARN","msg":"429 on ohlcv_1m; backoff 30s","ts":1796437027.6021466}
+{"level":"INFO","msg":"new_pools pages=3 reached_prev=1 newest=2026-12-05T02:15:03Z","ts":1796437084.578655}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796437100.1490414}
+{"level":"INFO","msg":"LOGGED reserve_below_20k OPCAT / SOL 9VPhetozr1n3xfT9mjDuxGDKhEXBXzSAAq8WUhCLUBYY venue=pumpswap mc=2697076998.1 reserve=0.0661","ts":1796437130.3777783}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796437171.3102396}
