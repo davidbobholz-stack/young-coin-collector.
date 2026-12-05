@@ -1766,3 +1766,10 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796482965.67283}
 {"level":"INFO","msg":"new_pools pages=2 reached_prev=1 newest=2026-12-05T15:00:13Z","ts":1796483000.702835}
 {"level":"WARN","msg":"429 on ohlcv_1m; backoff 30s","ts":1796483010.7019837}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 2, \"ohlcv\": 190, \"pool_swaps\": 0, \"pools_seen\": 151, \"pump_events\": 0, \"run_log\": 9, \"wallet_events\": 1, \"watch_closed\": 11, \"watch_snapshots\": 14} pools_total=378242","ts":1796483042.0895212}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796483058.1914008}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796483098.2200503}
+{"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-12-05T15:02:16Z","ts":1796483149.1459105}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796483154.1500826}
+{"level":"INFO","msg":"LOGGED reserve_below_20k QUANTONK / SOL 6s8miQEr2nkvkJYvEygVbzAzYYqixFDicz7Lqn1SQKp6 venue=pumpswap mc=13982171247.5483 reserve=0.0498","ts":1796483189.251225}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796483204.1767201}
