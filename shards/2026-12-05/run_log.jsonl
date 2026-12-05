@@ -2459,3 +2459,10 @@
 {"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-12-05T20:44:15Z)","ts":1796504013.5442798}
 {"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-12-05T20:50:24Z","ts":1796504013.5443904}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796504035.4478233}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 38, \"pool_swaps\": 0, \"pools_seen\": 143, \"pump_events\": 0, \"run_log\": 8, \"wallet_events\": 0, \"watch_closed\": 20, \"watch_snapshots\": 17} pools_total=386648","ts":1796504068.1484916}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796504088.1677651}
+{"level":"INFO","msg":"new_pools pages=9 reached_prev=1 newest=2026-12-05T20:52:38Z","ts":1796504128.192939}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796504138.193584}
+{"level":"INFO","msg":"CANDIDATE UNKN / SOL GakDvwPnKfscqmvxShtqMUnNfxXRkHk7U88BEjsqz2w6 venue=meteora-damm-v2 age=0.53h mc=2626693 ath=4106586 tx24=29849 reserve=29063.8934 src=trending_5m","ts":1796504173.2134464}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796504183.2128768}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796504228.2341878}
