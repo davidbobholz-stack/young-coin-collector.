@@ -2809,3 +2809,10 @@
 {"level":"INFO","msg":"new_pools pages=7 reached_prev=1 newest=2026-12-05T23:38:39Z","ts":1796514076.7819672}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796514097.9190798}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796514144.8761175}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 111, \"pump_events\": 0, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 5, \"watch_snapshots\": 129} pools_total=390783","ts":1796514176.1643062}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796514191.2036705}
+{"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-12-05T23:41:29Z","ts":1796514226.2658606}
+{"level":"WARN","msg":"429 on multi_followup; backoff 30s","ts":1796514236.2405605}
+{"level":"INFO","msg":"CANDIDATE ACR / SOL GrgDKWHSkkzpF1Y3jBV5FFNEG82jSiF5iSPsU38KQ9vD venue=pumpswap age=8.86h mc=219099581 ath=219099581 tx24=2990 reserve=929626.0102 src=trending_5m","ts":1796514281.3058965}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796514286.2835853}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796514336.3273063}
