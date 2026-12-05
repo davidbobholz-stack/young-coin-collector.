@@ -853,3 +853,9 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796454957.2912762}
 {"level":"INFO","msg":"new_pools pages=3 reached_prev=1 newest=2026-12-05T07:14:21Z","ts":1796454987.3260977}
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796455040.3597713}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 1295, \"pool_swaps\": 0, \"pools_seen\": 36, \"pump_events\": 0, \"run_log\": 6, \"wallet_events\": 6, \"watch_closed\": 12, \"watch_snapshots\": 175} pools_total=369666","ts":1796455072.4356549}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796455107.5904613}
+{"level":"INFO","msg":"new_pools pages=3 reached_prev=1 newest=2026-12-05T07:16:54Z","ts":1796455142.6261013}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796455168.8265727}
+{"level":"INFO","msg":"CANDIDATE KINDELIA / SOL NprHVGu2tJ3gXAGfJqEuzjpNX3d6f14y2qvzuY5tx9f venue=pumpswap age=0.84h mc=743726570 ath=743726570 tx24=8032 reserve=39668.4616 src=trending_5m","ts":1796455213.48329}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796455223.379095}
