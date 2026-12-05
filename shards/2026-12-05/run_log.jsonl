@@ -1341,3 +1341,9 @@
 {"level":"INFO","msg":"new_pools pages=2 reached_prev=1 newest=2026-12-05T11:27:24Z","ts":1796470167.4704273}
 {"level":"INFO","msg":"LOGGED reserve_below_20k P=U55Y / SOL HRCMdr5BGbKfkYp4DRKo8urXN9FA1mr5kPLzWDdSrGU9 venue=pumpswap mc=221432728.8 reserve=0.0006524208149","ts":1796470172.928155}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796470177.4688635}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 46, \"pump_events\": 0, \"run_log\": 9, \"wallet_events\": 1, \"watch_closed\": 15, \"watch_snapshots\": 209} pools_total=374148","ts":1796470208.9607844}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796470223.9880211}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796470269.0234811}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796470319.057382}
+{"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-12-05T11:30:34Z","ts":1796470359.088088}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796470374.0850785}
