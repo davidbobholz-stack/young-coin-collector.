@@ -1583,3 +1583,10 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796477586.6554582}
 {"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-12-05T13:30:14Z","ts":1796477616.685706}
 {"level":"WARN","msg":"429 on multi_followup; backoff 30s","ts":1796477636.680689}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 3, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 69, \"pump_events\": 0, \"run_log\": 6, \"wallet_events\": 1, \"watch_closed\": 15, \"watch_snapshots\": 128} pools_total=376364","ts":1796477668.424763}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796477688.4531398}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796477738.479687}
+{"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-12-05T13:33:06Z","ts":1796477768.5121286}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796477783.5051076}
+{"level":"INFO","msg":"CANDIDATE USAR / SOL 8YbK9RdfVoT9vjr1btDZTpoPqLPeboJLycMt8GHkVMrn venue=pumpswap age=0.88h mc=26112052 ath=26112052 tx24=10703 reserve=314133.6485 src=trending_5m","ts":1796477813.5613406}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796477828.5381353}
