@@ -2784,3 +2784,13 @@
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796513482.0385547}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796513527.0784628}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796513577.1673527}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 72, \"pump_events\": 0, \"run_log\": 5, \"wallet_events\": 0, \"watch_closed\": 14, \"watch_snapshots\": 26} pools_total=390531","ts":1796513608.448767}
+{"level":"INFO","msg":"new_pools pages=8 reached_prev=1 newest=2026-12-05T23:31:05Z","ts":1796513618.5095844}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796513628.4893775}
+{"level":"INFO","msg":"LOGGED reserve_below_20k UNKN / SOL 2ypBVKA1XSnUj9WHPz9tK4D8vixw7zQ4a3PLjNFfpWuz venue=meteora-dlmm-pro mc=946117.7929 reserve=79.2046","ts":1796513658.9454155}
+{"level":"INFO","msg":"LOGGED reserve_below_20k UNKN / SOL GRREu4rpP1cokawaZNpZN6JMQRgTJa8fjYn84NdYagaT venue=meteora-dlmm-pro mc=2418889.005 reserve=49.2083","ts":1796513658.9457204}
+{"level":"INFO","msg":"LOGGED reserve_below_20k UNKN / SOL HxZGPDSHQUtWLhQqMQWYf2yrAVR2jHPVZ3bnXyjikzVv venue=meteora mc=944592.4277 reserve=621.1236","ts":1796513663.9713936}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796513678.5301714}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796513723.5689535}
+{"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-12-05T23:33:25Z","ts":1796513758.6297567}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796513770.2952018}
