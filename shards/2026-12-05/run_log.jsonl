@@ -2822,3 +2822,10 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796514477.695519}
 {"level":"INFO","msg":"new_pools pages=7 reached_prev=1 newest=2026-12-05T23:46:07Z","ts":1796514513.0882444}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796514527.7373497}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 122, \"pump_events\": 0, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 11, \"watch_snapshots\": 51} pools_total=390958","ts":1796514559.0161345}
+{"level":"INFO","msg":"new_pools pages=1 reached_prev=1 newest=2026-12-05T23:46:36Z","ts":1796514574.060636}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796514579.0544093}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796514624.0952947}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796514669.1361828}
+{"level":"INFO","msg":"LOGGED reserve_below_20k HUSHRING / USDC VnR4k7jAABcGWzG6Ts9XXpi7M2jmdZsFmCW4GJZdDFZ venue=raydium mc=690664.9622 reserve=15784.0747","ts":1796514699.6084943}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796514719.1772523}
