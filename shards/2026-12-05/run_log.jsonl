@@ -2771,3 +2771,11 @@
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796513148.264689}
 {"level":"INFO","msg":"LOGGED reserve_below_20k ACR / SOL Ami6UrcZHErEpNXwPpU1WhNLkjnNyNVM5vy7Ebzhk7Bn venue=pumpswap mc=121818635.847721 reserve=1.685061188e-05","ts":1796513178.6850784}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796513198.301262}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 22, \"pool_swaps\": 0, \"pools_seen\": 76, \"pump_events\": 0, \"run_log\": 8, \"wallet_events\": 1, \"watch_closed\": 8, \"watch_snapshots\": 282} pools_total=390403","ts":1796513229.6557934}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796513245.4192622}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796513290.4618292}
+{"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-12-05T23:26:26Z","ts":1796513320.5099196}
+{"level":"INFO","msg":"CANDIDATE Otto / SOL 2rj3pBWhMtskBP2e2vT2GH6ntSPb2JhBtQL5RuQWXivL venue=pumpswap age=0.77h mc=571573 ath=571573 tx24=12636 reserve=32025.8982 src=trending_5m","ts":1796513330.5115356}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796513335.5033293}
+{"level":"INFO","msg":"CANDIDATE D33P / SOL DgtF9gaDsPa4PWwyn29fqrCAHrDDLfXNuBjoRSEs4mVs venue=pumpswap age=0.59h mc=311693 ath=444555 tx24=11781 reserve=35375.9718 src=trending_5m","ts":1796513365.6080623}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796513385.543537}
