@@ -235,3 +235,12 @@
 {"level":"INFO","msg":"new_pools pages=2 reached_prev=0 newest=2026-12-05T01:45:05Z","ts":1796435236.2051375}
 {"level":"INFO","msg":"STOP clean","ts":1796435236.2052305}
 {"level":"INFO","msg":"START pid=2227 pending_followups=478 overdue=0 run_seconds=14400.0 data=/home/runner/work/young-coin-collector./young-coin-collector./data-wt (overdue ones run now, flagged late)","ts":1796435268.9404683}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 1, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 0, \"pump_events\": 0, \"run_log\": 1, \"wallet_events\": 0, \"watch_closed\": 1, \"watch_snapshots\": 0} pools_total=362371","ts":1796435270.1655295}
+{"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-12-05T01:45:30Z","ts":1796435290.2146435}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796435309.7144256}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796435349.753026}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796435399.7971494}
+{"level":"INFO","msg":"CANDIDATE P=NIS / SOL MSsrUTyzrBtnAWyCd98ekjnEeTBcN7cKnAHGAkHkrNJ venue=meteora age=1.02h mc=1352117 ath=1352117 tx24=3546 reserve=46707.0123 src=trending_5m","ts":1796435435.534269}
+{"level":"INFO","msg":"LOGGED reserve_below_20k P=NIS / SOL EZmA3C11oiMNjEc2pSVcV96pgMfF2veXYnhVUXe8oB2V venue=meteora-dlmm-pro mc=1415126.51230756 reserve=2688.8983","ts":1796435440.5079148}
+{"level":"INFO","msg":"CANDIDATE Jesus / SOL 4bqofMVNUJyiZKVDypFyqwBj3uvuS6WCwxA3q4U6nCTx venue=pumpswap age=1.01h mc=4110524 ath=4110524 tx24=5671 reserve=125984.5665 src=trending_5m","ts":1796435445.3728929}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796435454.8344538}
