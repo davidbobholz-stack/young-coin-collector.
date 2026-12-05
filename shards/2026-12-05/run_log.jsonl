@@ -774,3 +774,9 @@
 {"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-12-05T06:31:09Z","ts":1796452412.915279}
 {"level":"INFO","msg":"LOGGED reserve_below_20k JENSEN / SOL 8GMTnBhYhFQRzssvo8xk5REkpGrwv1FrJyaBvNDqxn8v venue=pumpswap mc=329814.0993 reserve=0.0982","ts":1796452423.3895333}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796452459.3239393}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 50, \"pump_events\": 0, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 6, \"watch_snapshots\": 176} pools_total=368906","ts":1796452550.4425085}
+{"level":"INFO","msg":"new_pools pages=3 reached_prev=1 newest=2026-12-05T06:35:03Z","ts":1796452560.48151}
+{"level":"INFO","msg":"LOGGED reserve_below_20k SAFEMOON / SOL 3qQFUjLi38gSZFEfH1UEcWfWE2AWhfkikKd85hT3FU1g venue=pumpswap mc=902798866.2 reserve=0.0058","ts":1796452586.6375244}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796452611.320259}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796452666.4137201}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796452716.4430087}
