@@ -1734,3 +1734,10 @@
 {"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-12-05T14:45:13Z","ts":1796481993.3583448}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796481998.358472}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796482043.3866024}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 2, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 83, \"pump_events\": 0, \"run_log\": 6, \"wallet_events\": 1, \"watch_closed\": 3, \"watch_snapshots\": 162} pools_total=378014","ts":1796482074.894241}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796482089.9222934}
+{"level":"INFO","msg":"new_pools pages=2 reached_prev=1 newest=2026-12-05T14:46:17Z","ts":1796482124.9590418}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796482139.949665}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796482194.980248}
+{"level":"INFO","msg":"LOGGED reserve_below_20k PumpMas / SOL Fi7jiShRfTxVR76pMrwKXcPv7Lr2UBtKwrTQRNF6XSqs venue=pumpswap mc=672673870.9 reserve=5.257798173e-07","ts":1796482240.041455}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796482245.0067992}
