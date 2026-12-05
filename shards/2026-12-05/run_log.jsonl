@@ -1904,3 +1904,10 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796487175.7260494}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796487225.7547107}
 {"level":"INFO","msg":"new_pools pages=10 reached_prev=1 newest=2026-12-05T16:10:51Z","ts":1796487255.8343365}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 3, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 151, \"pump_events\": 0, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 4, \"watch_snapshots\": 13} pools_total=379817","ts":1796487272.9726055}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796487281.6104062}
+{"level":"INFO","msg":"new_pools pages=3 reached_prev=1 newest=2026-12-05T16:12:58Z","ts":1796487311.6434429}
+{"level":"WARN","msg":"429 on ohlcv_1m; backoff 30s","ts":1796487329.751031}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796487388.9480627}
+{"level":"INFO","msg":"LOGGED reserve_below_20k LEAVING / SOL 7eUfGJZxWE74wGXC6Aqs58HZ2n62s36aXvXdJ2L6hmrA venue=pumpswap mc=1157365025.29764 reserve=0.0163","ts":1796487419.0815303}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796487457.4523616}
