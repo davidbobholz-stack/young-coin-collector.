@@ -633,3 +633,6 @@
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796447806.0426412}
 {"level":"INFO","msg":"LOGGED reserve_below_20k QUANDOM / SOL CNrDQxv6Hd2Z5Mfe4cvfe8t4ytLJ4dtgQTD2aAdS6VTL venue=pumpswap mc=241267615.4 reserve=0.0286","ts":1796447851.321378}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796447903.584857}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 2, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 69, \"pump_events\": 0, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 4, \"watch_snapshots\": 89} pools_total=367252","ts":1796447935.0156267}
+{"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-12-05T05:17:18Z","ts":1796447945.0650434}
+{"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-12-05T05:19:35Z","ts":1796448054.4881017}
