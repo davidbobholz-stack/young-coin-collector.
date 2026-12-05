@@ -2209,3 +2209,15 @@
 {"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-12-05T18:43:43Z","ts":1796496386.5268607}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796496406.524651}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796496456.5441806}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 72, \"pump_events\": 0, \"run_log\": 9, \"wallet_events\": 6, \"watch_closed\": 13, \"watch_snapshots\": 211} pools_total=383577","ts":1796496487.8517828}
+{"level":"INFO","msg":"new_pools pages=2 reached_prev=1 newest=2026-12-05T18:45:48Z","ts":1796496497.8876865}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796496502.8706992}
+{"level":"INFO","msg":"LOGGED reserve_below_20k RAREDIRT / USDC 31Tgj7sADxA9ht5QW5jR2SSUcxbWoNgfbRntS6LWruys venue=raydium mc=609603.5798 reserve=14911.4224","ts":1796496543.3582246}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796496547.8901005}
+{"level":"INFO","msg":"LOGGED reserve_below_20k QI / SOL FqUCk96NgLTDQqHxSXAbNbTcuSdQhpj4NAJ5ER8UXrad venue=pumpswap mc=507433080.5 reserve=3.971742237e-07","ts":1796496578.247103}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Democat / SOL 5QqmC17ADb12LbHo1aE51sKYQZAib9p2EzHL3k5Qb3r7 venue=pumpswap mc=545243150.7 reserve=4.154855824e-07","ts":1796496593.2830386}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Jansen / SOL 3mhmVPKkW3ReRqAhLLB9v5XPFjEyuY1tJJJSm3zU6LFx venue=pumpswap mc=14549108.37 reserve=0.4324","ts":1796496593.2833025}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796496597.9104924}
+{"level":"INFO","msg":"LOGGED reserve_below_20k WAGIE / SOL 5TxbHmC6TNZQEAEZHp3TxfDYgqZWXUnDFFyDVENPU5je venue=pumpswap mc=211450.7991 reserve=0.0224","ts":1796496633.217746}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Blep / SOL BuSpAhuX7UVFd85Kxh7kSXkWTrq13SLeQdq1x8X3R5C8 venue=pumpswap mc=1929158599.3 reserve=0.0168","ts":1796496633.2180166}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796496647.925633}
