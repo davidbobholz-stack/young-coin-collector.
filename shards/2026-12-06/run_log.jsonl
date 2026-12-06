@@ -1146,3 +1146,10 @@
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796549227.8518987}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796549277.8668282}
 {"level":"WARN","msg":"429 on multi_followup; backoff 30s","ts":1796549327.883377}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 0, \"pump_events\": 0, \"run_log\": 5, \"wallet_events\": 0, \"watch_closed\": 8, \"watch_snapshots\": 83} pools_total=403225","ts":1796549359.396598}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796549379.4112382}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796549424.4363534}
+{"level":"INFO","msg":"new_pools pages=7 reached_prev=1 newest=2026-12-06T09:28:05Z","ts":1796549454.4628396}
+{"level":"INFO","msg":"LOGGED reserve_below_20k FYRO / SOL GSk5a6yRFo7wP3wzRtBU6cGqfAjYKiQqF5EYFan8sR9p venue=pumpswap mc=1066808.175 reserve=0.2594","ts":1796549464.8299112}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796549469.4527655}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796549519.468767}
