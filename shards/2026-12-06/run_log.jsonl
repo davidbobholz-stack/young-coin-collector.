@@ -1371,3 +1371,13 @@
 {"level":"INFO","msg":"new_pools pages=8 reached_prev=1 newest=2026-12-06T11:14:03Z","ts":1796555802.3831215}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796555807.3818288}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796555857.3987508}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 80, \"pump_events\": 0, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 11, \"watch_snapshots\": 116} pools_total=405190","ts":1796555888.9673512}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796555903.9809504}
+{"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-12-06T11:16:55Z","ts":1796555939.0001295}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796555948.997358}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Quantum AI / SOL 4yqpZyTs3bYn5fcbzogrvet3jqfPS2SrCtSk3JTLYsvt venue=pumpswap mc=195797183.395797 reserve=1.846760348e-07","ts":1796555989.3532856}
+{"level":"INFO","msg":"LOGGED reserve_below_20k \u30af\u30de / SOL CqM2n8oS5frQArscDqSNJ4Fruwzm93FwJ8bMut13ax2E venue=pumpswap mc=201830065.324584 reserve=0.0003643921154","ts":1796555989.3540268}
+{"level":"INFO","msg":"LOGGED reserve_below_20k \u30af\u30de / SOL 8hL72MDt3iJAmT2L8B1gU8CJ1bkCXVmjSrEUyEtJCJ41 venue=pumpswap mc=8000611.80239321 reserve=15.3271","ts":1796555994.206039}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796555999.0134904}
+{"level":"INFO","msg":"new_pools pages=1 reached_prev=1 newest=2026-12-06T11:17:36Z","ts":1796556049.0746565}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796556054.0283806}
