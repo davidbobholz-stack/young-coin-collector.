@@ -2188,3 +2188,9 @@
 {"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-12-06T17:37:40Z","ts":1796578849.1661704}
 {"level":"INFO","msg":"LOGGED reserve_below_20k GNOCCHI / SOL 4VuhXHwa5hLrZrcKSci2G8ypK8Hmzps57J2B7216nxb6 venue=pumpswap mc=542437156.7 reserve=0.000541928030355176","ts":1796578854.5286477}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796578859.0617845}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 1, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 82, \"pump_events\": 0, \"run_log\": 10, \"wallet_events\": 0, \"watch_closed\": 19, \"watch_snapshots\": 70} pools_total=413413","ts":1796578890.5415092}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796578916.1914666}
+{"level":"INFO","msg":"new_pools pages=7 reached_prev=1 newest=2026-12-06T17:40:36Z","ts":1796578961.237917}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796578966.240339}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796579016.2821627}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796579061.3195527}
