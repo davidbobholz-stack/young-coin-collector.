@@ -2170,3 +2170,11 @@
 {"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-12-06T17:31:29Z","ts":1796578423.0216987}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796578428.0145583}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796578478.0565898}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 95, \"pump_events\": 0, \"run_log\": 9, \"wallet_events\": 0, \"watch_closed\": 6, \"watch_snapshots\": 137} pools_total=413272","ts":1796578509.5442681}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796578526.902002}
+{"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-12-06T17:33:23Z","ts":1796578561.9485884}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796578571.9450731}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796578616.9852605}
+{"level":"INFO","msg":"CANDIDATE ConConAI / SOL mQmFUdejK7SXmZNmRw7ULGhXPFCrV4oqUU18sCAU5og venue=pumpswap age=1.89h mc=1279339 ath=1279339 tx24=2022 reserve=73753.3761 src=watch_refresh","ts":1796578657.8959978}
+{"level":"INFO","msg":"LOGGED reserve_below_20k BOBBY / SOL E8v6qR99sKVCvyZT9v1WVEaGjYS78w7i65csF28jfGWm venue=pumpswap mc=312094505.1 reserve=2.356575067e-07","ts":1796578657.8968394}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796578667.4174204}
