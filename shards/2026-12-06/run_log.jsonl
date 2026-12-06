@@ -980,3 +980,10 @@
 {"level":"INFO","msg":"LOGGED reserve_below_20k TikTok / SOL 8pLiorjdqCuRNemQz5bgphnnJen3RjXXzYbYtrpfDeRj venue=pumpswap mc=396295214.696295 reserve=3.08498982e-07","ts":1796544456.8055892}
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796544466.4273415}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796544516.4432476}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 2, \"ohlcv\": 434, \"pool_swaps\": 0, \"pools_seen\": 48, \"pump_events\": 0, \"run_log\": 7, \"wallet_events\": 1, \"watch_closed\": 15, \"watch_snapshots\": 154} pools_total=401752","ts":1796544548.18396}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796544563.1996667}
+{"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-12-06T08:08:36Z","ts":1796544593.220909}
+{"level":"INFO","msg":"CANDIDATE QXM / SOL hSYPiehruupYbHk9usxZWG8iZwk566qu5ePmVrknw3W venue=pumpswap age=12.07h mc=368939 ath=508872 tx24=105534 reserve=41263.4004 src=trending_5m","ts":1796544603.3812523}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796544608.2147188}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796544658.2287161}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796544708.2761412}
