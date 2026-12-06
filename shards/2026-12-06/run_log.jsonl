@@ -545,3 +545,10 @@
 {"level":"INFO","msg":"LOGGED reserve_below_20k TRADER / SOL 9PGofjsgUJvseNKpeCjrnZs6sWsPpU4RV1WoVFo345M9 venue=pumpswap mc=936469654.8 reserve=0.0059","ts":1796531740.9178119}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796531757.5056002}
 {"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-12-06T04:34:39Z","ts":1796531797.5785449}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 2, \"ohlcv\": 1510, \"pool_swaps\": 0, \"pools_seen\": 78, \"pump_events\": 0, \"run_log\": 6, \"wallet_events\": 2, \"watch_closed\": 12, \"watch_snapshots\": 142} pools_total=397694","ts":1796531823.0114508}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796531830.4252212}
+{"level":"INFO","msg":"LOGGED reserve_below_20k TENDIES / NUG 8r981XWerMueK35u5c6gXNfHnbg256Eh7rcAoDjnznNR venue=raydium mc=293115.2727 reserve=8894.3547","ts":1796531865.7122948}
+{"level":"INFO","msg":"LOGGED reserve_below_20k TOLY / SOL 5vKmiSMQTmJjRszC32PJWp1L3QJK63fjcTUXPedBkMyu venue=pumpswap mc=345976893.8 reserve=2.929683345e-07","ts":1796531865.7135437}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796531925.615916}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796531970.6774871}
+{"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-12-06T04:38:15Z","ts":1796532000.7467334}
