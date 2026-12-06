@@ -973,3 +973,10 @@
 {"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-12-06T07:50:37Z)","ts":1796544324.9223235}
 {"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-12-06T08:02:13Z","ts":1796544324.9224923}
 {"level":"WARN","msg":"429 on ohlcv_5m; backoff 30s","ts":1796544329.831028}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 2, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 138, \"pump_events\": 0, \"run_log\": 8, \"wallet_events\": 0, \"watch_closed\": 16, \"watch_snapshots\": 20} pools_total=401704","ts":1796544361.3789904}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796544376.3957431}
+{"level":"INFO","msg":"new_pools pages=3 reached_prev=1 newest=2026-12-06T08:04:42Z","ts":1796544406.455445}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796544416.411044}
+{"level":"INFO","msg":"LOGGED reserve_below_20k TikTok / SOL 8pLiorjdqCuRNemQz5bgphnnJen3RjXXzYbYtrpfDeRj venue=pumpswap mc=396295214.696295 reserve=3.08498982e-07","ts":1796544456.8055892}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796544466.4273415}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796544516.4432476}
