@@ -903,3 +903,10 @@
 {"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-12-06T07:27:24Z","ts":1796542156.7519734}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796542161.7400196}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796542206.7570968}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 57, \"pool_swaps\": 0, \"pools_seen\": 54, \"pump_events\": 0, \"run_log\": 7, \"wallet_events\": 0, \"watch_closed\": 9, \"watch_snapshots\": 115} pools_total=400997","ts":1796542238.3334367}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796542258.3486617}
+{"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-12-06T07:29:31Z","ts":1796542298.3764524}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796542308.3675687}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796542358.3829806}
+{"level":"INFO","msg":"LOGGED reserve_below_20k APE / SOL 7ZPwA5THEDubtCJ6ewaitaK9PpJ4bnSrErLbwrh9ZwEz venue=pumpswap mc=341499161.1 reserve=3.000107043e-07","ts":1796542388.8408878}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796542403.3974948}
