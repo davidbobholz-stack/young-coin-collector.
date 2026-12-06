@@ -2147,3 +2147,11 @@
 {"level":"INFO","msg":"LOGGED reserve_below_20k Blip / SOL 9BwaX6w59gvBEnNqoN8TXR9rV28QMmAHEfKfuc4CpEZQ venue=meteora-dlmm-pro mc=669245.0904 reserve=10488.7226","ts":1796577836.7616856}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796577846.375412}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796577896.4148915}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 1, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 63, \"pump_events\": 0, \"run_log\": 9, \"wallet_events\": 1, \"watch_closed\": 7, \"watch_snapshots\": 145} pools_total=413017","ts":1796577927.8987312}
+{"level":"INFO","msg":"new_pools pages=3 reached_prev=1 newest=2026-12-06T17:23:20Z","ts":1796577943.2127068}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796577948.1868987}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796577998.2287314}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796578043.2683551}
+{"level":"INFO","msg":"CANDIDATE GNOCCHI / SOL CS4TNryjPota7PJ3TvmmU8ydAYHhHvsfStZ578BTrw1m venue=pumpswap age=0.95h mc=838519 ath=838519 tx24=15261 reserve=49575.1588 src=trending_5m","ts":1796578073.4068916}
+{"level":"INFO","msg":"CANDIDATE Nasduck / SOL FSBseRW4G4JF8EMvc5mirX1kQZtVnSi1z3ZKpS33kKXu venue=pumpswap age=0.80h mc=427567 ath=427567 tx24=11648 reserve=29366.8284 src=trending_5m","ts":1796578073.4080365}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796578088.3052394}
