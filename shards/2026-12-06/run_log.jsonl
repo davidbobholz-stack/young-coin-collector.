@@ -1442,3 +1442,9 @@
 {"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-12-06T11:49:38Z","ts":1796557895.459022}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796557905.455943}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796557950.4715736}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 70, \"pump_events\": 0, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 7, \"watch_snapshots\": 173} pools_total=405930","ts":1796557982.0458734}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796557997.0632463}
+{"level":"INFO","msg":"LOGGED reserve_below_20k QAURA / SOL EY3U4KKQ5PdZWJuyxkBud3WVkX8NMtQR1Kk9fucCrC31 venue=pumpswap mc=255793.7775 reserve=0.006","ts":1796558032.2037778}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796558037.0795088}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796558087.0966532}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796558137.1122365}
