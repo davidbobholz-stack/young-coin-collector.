@@ -2178,3 +2178,13 @@
 {"level":"INFO","msg":"CANDIDATE ConConAI / SOL mQmFUdejK7SXmZNmRw7ULGhXPFCrV4oqUU18sCAU5og venue=pumpswap age=1.89h mc=1279339 ath=1279339 tx24=2022 reserve=73753.3761 src=watch_refresh","ts":1796578657.8959978}
 {"level":"INFO","msg":"LOGGED reserve_below_20k BOBBY / SOL E8v6qR99sKVCvyZT9v1WVEaGjYS78w7i65csF28jfGWm venue=pumpswap mc=312094505.1 reserve=2.356575067e-07","ts":1796578657.8968394}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796578667.4174204}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 1, \"downtime\": 0, \"followup_results\": 3, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 59, \"pump_events\": 0, \"run_log\": 8, \"wallet_events\": 0, \"watch_closed\": 14, \"watch_snapshots\": 161} pools_total=413331","ts":1796578698.9048407}
+{"level":"INFO","msg":"CANDIDATE Blip / SOL A2f8cNCS1573K7P2emwYYG4kGUQKxYLqxDP1PPQcaz3C venue=meteora age=4.69h mc=633153 ath=633153 tx24=1875 reserve=24620.1463 src=watch_refresh","ts":1796578699.4925754}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796578718.9446902}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796578763.9818006}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796578809.021131}
+{"level":"WARN","msg":"new_pools /new_pools?page=11 -> 401","ts":1796578849.1658401}
+{"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-12-06T17:33:23Z)","ts":1796578849.1660378}
+{"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-12-06T17:37:40Z","ts":1796578849.1661704}
+{"level":"INFO","msg":"LOGGED reserve_below_20k GNOCCHI / SOL 4VuhXHwa5hLrZrcKSci2G8ypK8Hmzps57J2B7216nxb6 venue=pumpswap mc=542437156.7 reserve=0.000541928030355176","ts":1796578854.5286477}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796578859.0617845}
