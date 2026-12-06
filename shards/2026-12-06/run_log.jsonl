@@ -1231,3 +1231,9 @@
 {"level":"INFO","msg":"new_pools pages=3 reached_prev=1 newest=2026-12-06T10:04:53Z","ts":1796551598.5733588}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796551618.5692394}
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796551668.6175406}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 601, \"pool_swaps\": 0, \"pools_seen\": 91, \"pump_events\": 0, \"run_log\": 9, \"wallet_events\": 6, \"watch_closed\": 8, \"watch_snapshots\": 111} pools_total=403927","ts":1796551700.470792}
+{"level":"INFO","msg":"CANDIDATE Anthropic / SOL 7ZXKy27GnnomWqDXVnLtYU8SzMmFr6UR5gGYgMknP4ot venue=pumpswap age=0.66h mc=2073746 ath=2073746 tx24=2497 reserve=24854.9051 src=trending_5m","ts":1796551705.4945378}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796551720.4874656}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796551765.5018482}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796551810.5204542}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796551855.5338018}
