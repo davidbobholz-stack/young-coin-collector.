@@ -1713,3 +1713,12 @@
 {"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-12-06T13:50:00Z)","ts":1796565904.146518}
 {"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-12-06T14:01:50Z","ts":1796565904.1467218}
 {"level":"WARN","msg":"429 on ohlcv_5m; backoff 30s","ts":1796565909.0414073}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 3, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 130, \"pump_events\": 0, \"run_log\": 8, \"wallet_events\": 2, \"watch_closed\": 6, \"watch_snapshots\": 19} pools_total=408472","ts":1796565940.5162177}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796565960.5554385}
+{"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-12-06T14:04:01Z","ts":1796565990.601527}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Quantum AI / SOL 97AQpnEdTpJj6AKwmUgCSLtiQKZaqCxETBXXoMnbPM6m venue=pumpswap mc=90594940.8705949 reserve=9.085777456e-08","ts":1796565996.025836}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Wilbur / SOL EF3WAfv7L1KXJU3YPB9DwmWYz8LmTrpNkEtY96fyjngV venue=pumpswap mc=2548208.904 reserve=46.7935","ts":1796566001.073792}
+{"level":"INFO","msg":"LOGGED reserve_below_20k SATOSHI / SOL FUkgKjskVrhfkwpGVMit2hn6S21Xkp6rZtE8TxWTzptX venue=pumpswap mc=226549416.6 reserve=0.0122","ts":1796566001.0742013}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796566015.5928335}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796566065.6295764}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796566110.6700287}
