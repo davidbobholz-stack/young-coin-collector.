@@ -1818,3 +1818,10 @@
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796568715.1538324}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796568765.191895}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796568810.232807}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 83, \"pump_events\": 0, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 13, \"watch_snapshots\": 132} pools_total=409599","ts":1796568841.738684}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796568856.7766843}
+{"level":"INFO","msg":"new_pools pages=8 reached_prev=1 newest=2026-12-06T14:51:14Z","ts":1796568886.9139645}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796568896.8236763}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Orion / SOL Bnp6NKEP8zf7pwWZN1WBYnwRu16a9uWY2hDeUVSTHZtu venue=pumpswap mc=571061.311056464 reserve=18904.9975","ts":1796568932.0541725}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796568946.8669817}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796568996.9051888}
