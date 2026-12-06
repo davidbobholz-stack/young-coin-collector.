@@ -1762,3 +1762,8 @@
 {"level":"WARN","msg":"429 on multi_followup; backoff 30s","ts":1796567156.401681}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796567206.4407318}
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796567256.4802308}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 19, \"pump_events\": 0, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 13, \"watch_snapshots\": 90} pools_total=408943","ts":1796567287.9291406}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796567302.9665458}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796567348.0031335}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796567398.038825}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796567448.0770433}
