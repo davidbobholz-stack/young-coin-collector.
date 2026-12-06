@@ -1467,3 +1467,10 @@
 {"level":"WARN","msg":"new_pools coverage gap: 11 pages did not reach last newest (2026-12-06T11:49:38Z)","ts":1796558701.9524891}
 {"level":"INFO","msg":"new_pools pages=11 reached_prev=0 newest=2026-12-06T12:01:55Z","ts":1796558701.952641}
 {"level":"WARN","msg":"429 on ohlcv_5m; backoff 30s","ts":1796558706.8571746}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 127, \"pump_events\": 0, \"run_log\": 8, \"wallet_events\": 0, \"watch_closed\": 15, \"watch_snapshots\": 17} pools_total=406077","ts":1796558738.4150333}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796558758.4304695}
+{"level":"INFO","msg":"new_pools pages=4 reached_prev=1 newest=2026-12-06T12:04:34Z","ts":1796558798.453111}
+{"level":"WARN","msg":"429 on ohlcv_1m; backoff 30s","ts":1796558808.4502335}
+{"level":"INFO","msg":"LOGGED reserve_below_20k \u30af\u30de / SOL 3Q24KXy7TdkaCZpHVV4qAvL2eBp8bz2dRVcg5ghptJex venue=pumpswap mc=5159508873.0 reserve=0.006","ts":1796558848.8497887}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796558858.4669032}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796558903.4838922}
