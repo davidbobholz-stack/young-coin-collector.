@@ -1197,3 +1197,12 @@
 {"level":"INFO","msg":"new_pools pages=2 reached_prev=0 newest=2026-12-06T09:49:56Z","ts":1796550711.4745355}
 {"level":"INFO","msg":"STOP clean","ts":1796550711.4747016}
 {"level":"INFO","msg":"START pid=2436 pending_followups=372 overdue=0 run_seconds=14400.0 data=/home/runner/work/young-coin-collector./young-coin-collector./data-wt (overdue ones run now, flagged late)","ts":1796550745.5668373}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 1, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 0, \"pump_events\": 0, \"run_log\": 1, \"wallet_events\": 0, \"watch_closed\": 0, \"watch_snapshots\": 0} pools_total=403701","ts":1796550747.0735466}
+{"level":"INFO","msg":"new_pools pages=2 reached_prev=1 newest=2026-12-06T09:49:56Z","ts":1796550752.096329}
+{"level":"INFO","msg":"CANDIDATE \u30af\u30de / SOL 6b7qGsDUJRPHEVvxCfLTJCM9KZoVzWhuxYyss7YrX74D venue=pumpswap age=0.64h mc=450345 ath=450345 tx24=14617 reserve=38179.4747 src=trending_5m","ts":1796550757.0925264}
+{"level":"INFO","msg":"CANDIDATE SI / SOL 4A2AndmKMox8y2DRbGNqUBmFc7sffGyLzZZvB7qRuHt5 venue=pumpswap age=0.73h mc=274507 ath=427191 tx24=16561 reserve=28150.2748 src=trending_5m","ts":1796550767.2411292}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796550772.0910857}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796550822.111248}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796550867.1258733}
+{"level":"INFO","msg":"CANDIDATE MONERO / SOL AEEgRhhrLySNQ8mnhjuM14MWH43nKcATSyEZc4QYRnNL venue=raydium-clmm age=4.45h mc=2081413692 ath=2082352405 tx24=1163 reserve=1132941995.2105 src=trending_5m","ts":1796550902.7654824}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796550912.1450636}
