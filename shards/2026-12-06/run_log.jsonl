@@ -1938,3 +1938,10 @@
 {"level":"WARN","msg":"429 on ohlcv_5m; backoff 30s","ts":1796572027.1054585}
 {"level":"INFO","msg":"LOGGED reserve_below_20k ROBURT / SOL CMDTzpExbijJRdAYqxV44gHaq4m5yXgopkMWJ41HsJh5 venue=pumpswap mc=378590739.0 reserve=0.000614160742333172","ts":1796572067.5821896}
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796572077.1456778}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 18, \"pool_swaps\": 0, \"pools_seen\": 138, \"pump_events\": 0, \"run_log\": 7, \"wallet_events\": 0, \"watch_closed\": 5, \"watch_snapshots\": 67} pools_total=410822","ts":1796572108.6431837}
+{"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-12-06T15:47:06Z","ts":1796572123.6901882}
+{"level":"WARN","msg":"429 on multi_followup; backoff 30s","ts":1796572128.687583}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796572178.729675}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Blip / SOL A2f8cNCS1573K7P2emwYYG4kGUQKxYLqxDP1PPQcaz3C venue=meteora mc=465863.0241 reserve=17367.2838","ts":1796572219.2304623}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796572223.7671475}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796572268.8334558}
