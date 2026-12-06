@@ -2107,3 +2107,14 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796576868.0863385}
 {"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-12-06T17:07:08Z","ts":1796576913.1417642}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796576918.1264484}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 42, \"pool_swaps\": 0, \"pools_seen\": 142, \"pump_events\": 0, \"run_log\": 9, \"wallet_events\": 0, \"watch_closed\": 14, \"watch_snapshots\": 21} pools_total=412570","ts":1796576949.6049912}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Banana / SOL DB7ZG4TSpeiQ1fMg7etQKJQ2DaXC5APXuJ4Rami8f8x6 venue=pumpswap mc=2305366.64107336 reserve=0.0625","ts":1796576950.017698}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Mjolnir / SOL GAn78pLBHmMoXQSXkgAYH7yt2hnb4GyozSfzvCU2njss venue=pumpswap mc=435393.3518 reserve=1.712062759e-05","ts":1796576950.018247}
+{"level":"INFO","msg":"LOGGED reserve_below_20k MOONCOIN / SOL 8ErZZLLWJ3KiH59JLzp3XSJP8L5poXg1ut6iedZu91ig venue=pumpswap mc=238559281.8 reserve=2.11129755097352e-07","ts":1796576955.008753}
+{"level":"INFO","msg":"LOGGED reserve_below_20k CALIMERO / SOL BfZgoRsiaMi9zb8AdHNdrD59Qq8WzJth6Kzo3iz1E3fs venue=pumpswap mc=284596406.6 reserve=2.213990466e-07","ts":1796576955.0093129}
+{"level":"INFO","msg":"LOGGED reserve_below_20k MAO / SOL C5R8FMDFoMtfBzEaWTwsqpVm7tXhnygi4edjpcQCm8KA venue=pumpswap mc=350384703.6 reserve=3.15801776777743e-07","ts":1796576960.0432572}
+{"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796576964.6531844}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796577009.699003}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796577059.7418966}
+{"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-12-06T17:09:42Z","ts":1796577099.7998948}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796577114.8089118}
