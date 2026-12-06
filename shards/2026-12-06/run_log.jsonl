@@ -1498,3 +1498,12 @@
 {"level":"INFO","msg":"new_pools pages=1 reached_prev=1 newest=2026-12-06T12:17:01Z","ts":1796559600.5802999}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796559610.5769656}
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796559655.5946805}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 3, \"ohlcv\": 2016, \"pool_swaps\": 0, \"pools_seen\": 17, \"pump_events\": 0, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 18, \"watch_snapshots\": 119} pools_total=406373","ts":1796559687.9279406}
+{"level":"INFO","msg":"CANDIDATE ACR / SOL 9Arc97yv1dtMsnGubcLyoBsL5im4ScJkixjmmPDxJLmZ venue=pumpswap age=10.14h mc=651043035 ath=651043035 tx24=1262 reserve=1665633.6423 src=watch_refresh","ts":1796559703.3060918}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796559707.947961}
+{"level":"INFO","msg":"CANDIDATE ACR / SOL APBZubntb6kVH5ZiZDkfL8dXipeRJQR1pkcRtS9rDocT venue=pumpswap age=13.07h mc=91148251 ath=91148251 tx24=1739 reserve=622594.6504 src=watch_refresh","ts":1796559738.3437698}
+{"level":"INFO","msg":"CANDIDATE QAURA / SOL DtQmT979TdhRmYPKkD9qVd33PftJ37BGcWJt2URKQ2jX venue=raydium-clmm age=9.84h mc=528240 ath=528240 tx24=1089 reserve=49037.4454 src=watch_refresh","ts":1796559738.3444622}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796559757.96367}
+{"level":"INFO","msg":"new_pools pages=3 reached_prev=1 newest=2026-12-06T12:19:17Z","ts":1796559792.9843886}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796559802.9789934}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796559847.9971642}
