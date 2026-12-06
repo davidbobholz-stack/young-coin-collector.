@@ -824,3 +824,13 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796539846.9120004}
 {"level":"INFO","msg":"new_pools pages=6 reached_prev=1 newest=2026-12-06T06:49:24Z","ts":1796539886.9315937}
 {"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796539896.927316}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 2, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 72, \"pump_events\": 0, \"run_log\": 6, \"wallet_events\": 2, \"watch_closed\": 13, \"watch_snapshots\": 158} pools_total=400332","ts":1796539928.4973593}
+{"level":"INFO","msg":"CANDIDATE QRL / SOL BuDi3AGDnz2rQCocDL7yHgdkNVafZg7dpv53zSYuDPRf venue=pumpswap age=4.27h mc=1262326886 ath=1262326886 tx24=50773 reserve=160653.34 src=trending_5m","ts":1796539938.518409}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796539943.5129814}
+{"level":"INFO","msg":"CANDIDATE Pinu / SOL GHMdNxGAxi91Qggoyy8Koa53U6618LfQfm1sDp8cF975 venue=pumpswap age=1.12h mc=386228 ath=409932 tx24=32833 reserve=39707.5162 src=trending_5m","ts":1796539978.5621877}
+{"level":"INFO","msg":"CANDIDATE Pinu / SOL 9a6WfxidLXTxP2UzznbNntNQs5cx4i54hsYgxAwJ4aEF venue=pumpswap age=0.51h mc=404893 ath=404893 tx24=11540 reserve=43808.5938 src=trending_5m","ts":1796539978.5632937}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796539988.5315933}
+{"level":"INFO","msg":"LOGGED reserve_below_20k ZEC / SOL BzdnJMBNMrVBcyhzd3RPUasFym8vaM14ygEGkvsAcoFh venue=meteora-dlmm-pro mc=82897932.1397546 reserve=1103.1805","ts":1796540023.9813278}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796540038.5466566}
+{"level":"INFO","msg":"CANDIDATE OPCAT / SOL B5LHbasBcd25xv9sEum7Xtc1NaCeCvSycUuyAaxHiUYS venue=pumpswap age=10.17h mc=29346789 ath=29346789 tx24=1514 reserve=347226.498 src=trending_5m","ts":1796540084.027576}
+{"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796540088.5624804}
