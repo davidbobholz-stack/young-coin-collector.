@@ -1113,3 +1113,10 @@
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796548259.6222374}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796548314.6379416}
 {"level":"WARN","msg":"429 on trending; backoff 30s","ts":1796548364.6533787}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 1, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 85, \"pump_events\": 0, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 19, \"watch_snapshots\": 74} pools_total=402984","ts":1796548396.2002022}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796548416.21901}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796548461.2344549}
+{"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-12-06T09:13:08Z","ts":1796548496.2545953}
+{"level":"WARN","msg":"429 on ohlcv_1m; backoff 30s","ts":1796548506.2488778}
+{"level":"INFO","msg":"LOGGED reserve_below_20k QUAGBOB / SOL BCTDpcNdFgidGbzZrEDoj1ypKwe21XxPnm14RV3FPTwc venue=pumpswap mc=350517252.5 reserve=3.062032191e-07","ts":1796548551.6356497}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796548556.2642858}
