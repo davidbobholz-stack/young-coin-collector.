@@ -2138,3 +2138,12 @@
 {"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796577654.6763222}
 {"level":"INFO","msg":"new_pools pages=7 reached_prev=1 newest=2026-12-06T17:19:47Z","ts":1796577689.7187335}
 {"level":"WARN","msg":"429 on ohlcv_ath; backoff 30s","ts":1796577704.7152889}
+{"level":"INFO","msg":"checkpoint {\"candidates\": 0, \"downtime\": 0, \"followup_results\": 0, \"ohlcv\": 0, \"pool_swaps\": 0, \"pools_seen\": 87, \"pump_events\": 0, \"run_log\": 6, \"wallet_events\": 0, \"watch_closed\": 15, \"watch_snapshots\": 201} pools_total=412954","ts":1796577736.2278333}
+{"level":"INFO","msg":"CANDIDATE QST / SOL AV7iis8hYhmkQ7XNTr8m3PZigte8PHUatinjRweiN6XU venue=pumpswap age=10.23h mc=17168302 ath=17168302 tx24=1821 reserve=272902.383 src=watch_refresh","ts":1796577741.6740947}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796577756.265846}
+{"level":"WARN","msg":"429 on new_pools; backoff 30s","ts":1796577801.3037467}
+{"level":"INFO","msg":"new_pools pages=5 reached_prev=1 newest=2026-12-06T17:21:44Z","ts":1796577831.3515623}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Blip / SOL 4vRtj8J6bpacNX4uM3ZpfhuvMduugnEp2h7bv6Xe1H6x venue=orca mc=664199.0265 reserve=65.3222","ts":1796577836.7614071}
+{"level":"INFO","msg":"LOGGED reserve_below_20k Blip / SOL 9BwaX6w59gvBEnNqoN8TXR9rV28QMmAHEfKfuc4CpEZQ venue=meteora-dlmm-pro mc=669245.0904 reserve=10488.7226","ts":1796577836.7616856}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796577846.375412}
+{"level":"WARN","msg":"429 on multi_watch; backoff 30s","ts":1796577896.4148915}
